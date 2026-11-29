@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T13:59:10+00:00",
+ "updatedAt": "2026-11-29T14:01:26+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,13 +12,12 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "Inserm : <unknown>:7:2: mismatched tag",
-  "Inserm – salle de presse : <unknown>:7:2: mismatched tag",
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
+  "Google Actualités « post-partum étude » : <unknown>:2:252: not well-formed (invalid token)"
  ],
  "journal": [
-  "8 page(s) d'articles lue(s)",
-  "IA : 8 article(s) résumé(s) et commenté(s)"
+  "9 page(s) d'articles lue(s)",
+  "IA : 9 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -271,7 +270,11 @@
   "a-ac6321fdb3e5": "2026-11-15",
   "a-d2a8a3dde985": "2026-11-28",
   "a-441a36e1684e": "2026-11-28",
-  "a-730f6b2269e0": "2026-11-27"
+  "a-730f6b2269e0": "2026-11-27",
+  "a-147f3b5bb425": "2026-11-28",
+  "a-65f5a683f7dc": "2026-11-28",
+  "a-e87d728e2854": "2026-11-28",
+  "a-82875ae4ae85": "2026-11-28"
  },
  "articles": [
   {
@@ -671,6 +674,48 @@
     "Utilise ces informations pour proposer une écoute bienveillante autour des questionnements fréquents des premiers jours d'allaitement.",
     "Encourage les mères à verbaliser leurs difficultés de succion ou de production de lait sans jamais poser de diagnostic sur un éventuel engorgement pathologique.",
     "oriente immédiatement vers un médecin ou une consultante en lactation certifiée dès l'apparition de signes de mastite ou de douleur anormale."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-ecd905e8b63d",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement : Un soutien adéquat est nécessaire pour éviter une augmentation du stress post-partum.",
+   "source": "Vietnam.vn",
+   "date": "28 novembre 2026",
+   "sortDate": "2026-11-28",
+   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-can-ho-tro-dung-cach-tranh-gia-tang-ap-luc-sau-sinh",
+   "summary": "Un atelier organisé à Hanoï a mis en avant les bienfaits de l'allaitement tout en soulignant les difficultés maternelles face à la production de lait et au bien-être mental. Les experts rappellent l'importance des recommandations de l'OMS concernant les 1 000 premiers jours et l'allaitement exclusif pour soutenir la santé des mères et des nourrissons.",
+   "auto": true,
+   "addedAt": "2026-11-29T14:01:26+00:00",
+   "pageRead": true,
+   "points": [
+    "Valoriser l'écoute active autour du vécu émotionnel de l'allaitement pour prévenir le stress post-partum et la charge mentale des mères.",
+    "Soutenir les parents dans leurs choix d'alimentation du nourrisson en leur partageant les repères officiels de l'OMS sans aucune pression.",
+    "Orienter systématiquement vers des professionnels de santé qualifiés en lactation en cas de difficultés physiologiques ou de baisse de moral persistante."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-7b08dd4bfef1",
+   "category": "sci",
+   "priority": false,
+   "title": "La tendance à supprimer les tétées nocturnes pour aider les bébés à mieux dormir est-elle vraiment une bonne idée ?",
+   "source": "Vietnam.vn",
+   "date": "28 novembre 2026",
+   "sortDate": "2026-11-28",
+   "url": "https://www.vietnam.vn/fr/trao-luu-cat-cu-bu-dem-de-tre-ngu-ngon-hon-co-thuc-su-tot",
+   "summary": "Des experts réunis lors d'un séminaire ont rappelé les bienfaits majeurs du lait maternel pour le nourrisson et la mère, en s'appuyant sur les recommandations officielles. Ils soulignent que l'introduction précoce de compléments ou la suppression des tétées de nuit sans accompagnement risquent de perturber la stimulation et de diminuer la production lactée.",
+   "auto": true,
+   "addedAt": "2026-11-29T14:01:26+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les futurs parents sur la physiologie de la lactation et l'importance des tétées nocturnes pour maintenir la production de lait.",
+    "Proposer une écoute bienveillante aux mères fatiguées qui envisagent de modifier le rythme des tétées, sans juger leurs choix.",
+    "R rappeler aux parents que les questions médicales sur l'apurement de la lactation ou la diversification relèvent du médecin ou de la consultante en lactation."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1865,48 +1910,6 @@
    "enriched": true
   },
   {
-   "id": "a-7d197b303b06",
-   "category": "sci",
-   "priority": false,
-   "title": "Grossesse : cette vitamine jouerait un rôle dans le tempérament de votre bébé, selon une étude",
-   "source": "Parents.fr",
-   "date": "5 novembre 2026",
-   "sortDate": "2026-11-05",
-   "url": "https://www.parents.fr/actualites/grossesse/grossesse-cette-vitamine-pourrait-jouer-un-role-dans-le-temperament-de-votre-bebe-selon-une-etude-1159060",
-   "summary": "Une étude américaine menée auprès de 302 femmes enceintes suggère que la détresse psychologique durant la grossesse est liée à davantage de réactions émotionnelles négatives chez le nourrisson à 6 mois. Toutefois, les bébés dont les mères ont consommé des suppléments de vitamine C présentaient moins de ces réactions. Ce lien n'a pas été observé avec les apports de vitamine C provenant uniquement de l'alimentation.",
-   "auto": true,
-   "addedAt": "2026-11-05T12:59:33+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborde l'importance du bien-être émotionnel pendant la grossesse de manière bienveillante sans culpabiliser les parents.",
-    "Rappelle aux parents que toute supplémentation en vitamines relève strictement du domaine médical ou de la prescription par un professionnel de santé habilité.",
-    "Aide les parents à relativiser le tempérament de leur bébé à 6 mois en tenant compte de multiples facteurs environnementaux et émotionnels."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-60ea84b04e04",
-   "category": "sci",
-   "priority": false,
-   "title": "Allaitement maternel : l’association HANEN formule six recommandations pour mieux protéger les mères et les enfants",
-   "source": "La Presse de Tunisie",
-   "date": "5 novembre 2026",
-   "sortDate": "2026-11-05",
-   "url": "https://www.lapresse.tn/2026/11/05/allaitement-maternel-lassociation-hanen-formule-six-recommandations-pour-mieux-proteger-les-meres-et-les-enfants/",
-   "summary": "À l'occasion de sa 7e Journée nationale, l'Association HANEN a formulé six recommandations pour promouvoir l'allaitement maternel en Tunisie. Celles-ci insistent notamment sur la collaboration intersectorielle, la sensibilisation du grand public aux bienfaits du lait maternel et le renforcement de l'application du Code international de commercialisation des substituts du lait maternel.",
-   "auto": true,
-   "addedAt": "2026-11-05T12:59:33+00:00",
-   "pageRead": true,
-   "points": [
-    "Soutiens les mères dans leur projet d'allaitement en valorisant des pratiques fondées sur l'information et le contact peau à peau précoce.",
-    "Respecte scrupuleusement le Code international de l'OMS en ne recommandant aucune marque de substitut de lait maternel et en orientant vers des professionnels en cas de difficultés.",
-    "Offre une écoute attentive et inconditionnelle aux mères, quel que soit leur choix d'alimentation pour leur nourrisson."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-7ad1b5db309b",
    "category": "pol",
    "priority": false,
@@ -1923,6 +1926,27 @@
     "Informe les parents sur l'existence de ce congé et encourage-les à anticiper les démarches administratives dès la grossesse.",
     "Oriente les familles vers les organismes compétents ou les services RH pour toute question précise sur les durées et les droits.",
     "Rappelle que tu ne peux pas effectuer les démarches à leur place ni intervenir dans le calcul de leurs indemnités."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-a01b5fdfe7d9",
+   "category": "pol",
+   "priority": false,
+   "title": "\"On dégrade les services publics partout\" : près d'un millier de manifestants à Ancenis pour défendre la maternité menacée de fermeture",
+   "source": "France 3 Régions",
+   "date": "28 novembre 2026",
+   "sortDate": "2026-11-28",
+   "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/on-degrade-les-services-publics-partout-pres-de-500-manifestants-a-ancenis-pour-defendre-la-maternite-menacee-de-fermeture-3457625.html",
+   "summary": "Une manifestation a rassemblé environ 500 à 1 000 personnes à Ancenis pour protester contre la menace de fermeture de la maternité locale. Les participants et les familles soulignent l'importance de maintenir des structures de proximité pour garantir un suivi adapté et favoriser un post-partum serein.",
+   "auto": true,
+   "addedAt": "2026-11-29T14:01:26+00:00",
+   "pageRead": true,
+   "points": [
+    "Entendre l'anxiété et la colère des parents face à la raréfaction des structures de proximité et à l'allongement potentiel des trajets vers la maternité.",
+    "Offrir un espace de parole sécurisant pour que les futurs parents expriment leurs craintes liées à l'organisation de leur accouchement.",
+    "Rappeler aux familles que l'accompagnement doula est complémentaire au parcours de soins, sans se substituer aux choix des structures hospitalières."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3135,27 +3159,6 @@
    "enriched": true
   },
   {
-   "id": "a-9a17e296272c",
-   "category": "pol",
-   "priority": false,
-   "title": "Congé parental 2026 : conditions, durée et indemnisation CAF",
-   "source": "Aide-Sociale.fr",
-   "date": "16 novembre 2026",
-   "sortDate": "2026-11-16",
-   "url": "https://www.aide-sociale.fr/conge-parental-caf/",
-   "summary": "Le congé parental d'éducation permet aux salariés, fonctionnaires et indépendants de suspendre ou de réduire leur activité professionnelle jusqu'aux trois ans de l'enfant. Une compensation financière partielle, la PreParE versée par la CAF, peut être perçue sous certaines conditions, le congé devant toutefois être pris de manière continue.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe les parents sur l'existence du congé parental et des aides de la CAF pour qu'ils puissent anticiper l'organisation des premiers mois.",
-    "Aide les parents à verbaliser leurs choix et leurs doutes concernant la reprise du travail ou l'arrêt d'activité, sans jamais leur imposer de modèle.",
-    "R rappelle que tu ne te substitues pas aux organismes sociaux pour le calcul des droits ou l'attribution des prestations."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-8bfda04c8b8e",
    "category": "soc",
    "priority": false,
@@ -3172,6 +3175,27 @@
     "Écoute l'anxiété des parents face à l'éloignement des structures de naissance et valide leur besoin de sécurité et de proximité.",
     "Intègre dans ton accompagnement la réalité des modifications territoriales de l'offre de soins pour aider les familles à préparer leur trajet vers la maternité.",
     "Évite de prendre parti sur les décisions politiques de fermeture tout en soutenant l'expression du vécu émotionnel des parents."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-7a139965388e",
+   "category": "soc",
+   "priority": false,
+   "title": "Allaitement maternel : lever les inquiétudes pour aider les mères à soutenir leurs bébés en toute confiance.",
+   "source": "Vietnam.vn",
+   "date": "28 novembre 2026",
+   "sortDate": "2026-11-28",
+   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-go-nhung-noi-lo-de-me-vung-vang-dong-hanh-cung-con",
+   "summary": "Un événement récent a mis en lumière les principales difficultés rencontrées par les mères lors de l'allaitement, telles que le manque de lait, les engorgements ou la fatigue psychologique. Les intervenants ont rappelé que l'allaitement dépasse le simple choix nutritionnel et nécessite un accompagnement global incluant le cercle familial.",
+   "auto": true,
+   "addedAt": "2026-11-29T14:01:26+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder ouvertement avec les parents les difficultés fréquentes de l'allaitement pour déculpabiliser les mères dès le post-partum.",
+    "Soutenir la mise en place d'un réseau autour de la famille pour entourer la jeune mère dans son projet d'allaitement.",
+    "Orienter vers des professionnels de santé qualifiés en cas de douleur persistante, d'obstruction ou de baisse importante de lactation."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4384,27 +4408,6 @@
     "Aborder ouvertement la réalité physique du post-partum pour préparer les parents à ces éventuels désagréments dès la période prénatale.",
     "Conseiller des postures ergonomiques pour l'allaitement et le portage afin de limiter les tensions musculaires et articulaires, tout en validant leur inconfort.",
     "Recommander systématiquement une consultation médicale ou avec une sage-femme / kinésithérapeute en cas de douleurs persistantes, les problèmes physiques relevant strictement du soin."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-840544849fc5",
-   "category": "soc",
-   "priority": false,
-   "title": "Le parcours inspirant de Camille, atteinte d'un cancer du sein en pleine grossesse",
-   "source": "Franceinfo Santé",
-   "date": "29 octobre 2026",
-   "sortDate": "2026-10-29",
-   "url": "https://www.franceinfo.fr/sante/le-parcours-inspirant-de-camille-atteinte-d-un-cancer-du-sein-en-pleine-grossesse_8259536.html#xtor=RSS-3-%5Bgeneral%5D",
-   "summary": "Une jeune femme témoigne de son parcours après avoir été diagnostiquée d'un cancer du sein au cours de son premier trimestre de grossesse. Elle évoque la nécessité de suivre une chimiothérapie et de provoquer un accouchement prématuré pour entamer ses traitements de guérison, tout en soulignant la complexité du deuil d'un accouchement idéalisé.",
-   "auto": true,
-   "addedAt": "2026-10-30T11:15:49+00:00",
-   "pageRead": true,
-   "points": [
-    "Accueillir avec beaucoup d'empathie la détresse émotionnelle des parents traversant des situations de pathologie lourde pendant la grossesse.",
-    "Reconnaître la charge émotionnelle liée au deuil d'un accouchement physiologique lorsque la médicalisation s'impose d'urgence.",
-    "Maintenir fermement la limite de non-intervention médicale tout en assurant un soutien émotionnel inconditionnel face à la maladie."
    ],
    "summaryAI": true,
    "enriched": true
