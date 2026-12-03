@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T23:37:25+00:00",
+ "updatedAt": "2026-12-03T04:45:22+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "16 page(s) d'articles lue(s)",
-  "IA : 11 article(s) résumé(s) et commenté(s)"
+  "24 page(s) d'articles lue(s)",
+  "IA : 24 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -280,7 +280,17 @@
   "a-41a9f37e65e3": "2026-11-30",
   "a-d0a1355c8a03": "2026-11-29",
   "a-51f54fcae375": "2026-11-29",
-  "a-6afe8beca7a1": "2026-11-22"
+  "a-6afe8beca7a1": "2026-11-22",
+  "a-12b68b709165": "2026-12-02",
+  "a-b10f74b82288": "2026-11-30",
+  "a-a18f68fc2ff3": "2026-11-30",
+  "a-b9139be3a976": "2026-11-30",
+  "a-240c26319c60": "2026-11-30",
+  "a-8ded737abd6d": "2026-11-28",
+  "a-0c9d24f49677": "2026-11-27",
+  "a-c3d09c1a753d": "2026-11-27",
+  "a-35742ada80ce": "2026-11-24",
+  "a-db95e6301310": "2026-11-20"
  },
  "articles": [
   {
@@ -664,6 +674,132 @@
    "enriched": true
   },
   {
+   "id": "a-40590daff5fc",
+   "category": "sci",
+   "priority": false,
+   "title": "Les effets du \"cerveau de grossesse\" perdureraient plusieurs années après l'accouchement, révèle cette étude",
+   "source": "Magicmaman",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.magicmaman.com/les-effets-du-cerveau-de-grossesse-perdureraient-plusieurs-annees-apres-l-accouchement-revele-cette-etude,3788155.asp",
+   "summary": "Une étude présentée lors d'un congrès médical s'est intéressée aux modifications cérébrales survenant pendant la grossesse grâce à des IRM. Elle montre que si les plexus choroïdes retrouvent leur taille initiale après l'accouchement, certains espaces périvasculaires liés au drainage cérébral évoluent différemment et ces changements peuvent perdurer plusieurs années.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilise ces données scientifiques pour déculpabiliser les mères qui ressentent des modifications cognitives ou de la fatigue bien après l'accouchement.",
+    "Valorise l'écoute et la validation de leur vécu psychologique et physique sur le long terme sans chercher à l'expliquer médicalement.",
+    "Garde à l'esprit que ces recherches relèvent de la neurologie et de la physiologie, des domaines qui échappent totalement à ton champ d'intervention."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-0cb80304b631",
+   "category": "sci",
+   "priority": false,
+   "title": "POST-PARTUM : Toutes les femmes ne se sentent pas prêtes, mais pas de culpabilité !",
+   "source": "Santé log",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.santelog.com/actualites/post-partum-toutes-les-femmes-ne-se-sentent-pas-pretes-mais-pas-de-culpabilite",
+   "summary": "Une étude menée auprès de femmes en post-partum immédiat montre que le sentiment de se sentir prête à s'occuper seule de son nouveau-né dépend principalement de l'anxiété et de la flexibilité psychologique. Ce ressenti varie selon la perception qu'a la mère de ses propres ressources à un instant donné, indépendamment de sa douleur physique ou de son expérience.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Accueille sans jugement les doutes et l'anxiété des jeunes mères face aux soins du nouveau-né, même en l'absence de complications physiques.",
+    "Adapte ton accompagnement en proposant un soutien émotionnel renforcé qui valorise les ressources de la mère à son propre rythme.",
+    "Rappelle-toi que ton rôle est d'accompagner le bien-être émotionnel sans poser de diagnostic sur l'état anxieux ou psychologique de la parente."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-356200d54d03",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse et alcool : le mythe du petit verre sans danger",
+   "source": "Unidivers",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://unidivers.fr/grossesse-alcool-mythe-petit-verre/",
+   "summary": "Une campagne de santé publique rappelle qu'aucun seuil de consommation d'alcool n'est considéré comme sûr pendant la grossesse et réaffirme le principe du zéro alcool. Bien que la grande majorité de la population connaisse cette recommandation, une part non négligeable de personnes persiste à croire qu'un verre occasionnel reste inoffensif.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborde la question de la consommation d'alcool pendant la grossesse sous un angle informatif et préventif, en tenant compte de la pression sociale exercée par l'entourage.",
+    "Soutiens les futures mères dans leur démarche de refus de l'alcool lors d'événements festifs en renforçant leur confiance face aux injonctions extérieures.",
+    "Orientes toujours les parents vers les professionnels de santé ou les campagnes officielles pour toute question relative aux risques de l'alcool sur le fœtus."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-10b03cab1e48",
+   "category": "sci",
+   "priority": false,
+   "title": "Ernée. \"Notre objectif n'est pas de promouvoir ni d'idéaliser l'allaitement\" : des rencontres pour guider les futurs parents",
+   "source": "lecourrierdelamayenne.fr",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.lecourrierdelamayenne.fr/actualite-42465-ernee-notre-objectif-n-est-pas-de-promouvoir-ni-d-idealiser-l-allaitement-des-rencontres-pour-guider-les-futurs-parents",
+   "summary": "Une communauté professionnelle territoriale de santé dans le Nord-ouest mayennais propose des ateliers gratuits consacrés à l'allaitement, animés par des professionnels de santé. Ces rencontres visent à guider les futurs parents de manière neutre, sans idéaliser ni promouvoir obligatoirement cette pratique. L'initiative s'inscrit dans une démarche locale d'information et d'accompagnement à la parentalité.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Valorise une approche déculpabilisante de l'alimentation du nourrisson, qu'il s'agisse d'allaitement ou de biberon, à l'image de ces ateliers neutres.",
+    "Oriente les parents vers ces espaces locaux d'information pour compléter ton accompagnement émotionnel par des ressources de santé de terrain.",
+    "Oriente systématiquement vers les professionnels de santé référents (médecins, sages-femmes, kinésithérapeutes) pour toute question médicale ou technique sur l'allaitement."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-cd08ec5fca03",
+   "category": "sci",
+   "priority": false,
+   "title": "Le SPF Santé publique veut généraliser le label Hôpital Ami des Bébés aux maternités",
+   "source": "Le Spécialiste",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.lespecialiste.be/fr/actualites/le-spf-sante-publique-veut-generaliser-le-label-hopital-ami-des-bebes-aux-maternites.html",
+   "summary": "À l'occasion des vingt ans de l'Initiative Hôpital Ami des Bébés en Belgique, les autorités souhaitent généraliser ce label aux maternités. Ce projet promeut des pratiques fondées sur la science, telles que le contact peau à peau, la proximité entre la mère et l'enfant, ainsi qu'un soutien adapté à l'alimentation du nouveau-né, quel que soit le choix des parents.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Appuie-toi sur les principes de l'IHAB (peau à peau, proximité) pour rassurer les parents sur les pratiques physiologiques validées scientifiquement.",
+    "Renforce l'information des parents sur le respect de leurs choix concernant l'alimentation de leur nouveau-né, qu'ils optent pour l'allaitement ou non.",
+    "Garde à l'esprit que tu ne remplaces pas les protocoles hospitaliers, mais tu peux aider les parents à s'approprier ces bonnes pratiques pour leur retour à la maison."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-e8178b3df857",
+   "category": "sci",
+   "priority": false,
+   "title": "20 ans de l’IHAB en Belgique : mieux accompagner l’allaitement et favoriser les pratiques respectueuses du nouveau-né et des mères",
+   "source": "Belga Share",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.belgashare.be/fr/newsrooms/85/press-releases/39351/20-ans-de-lihab-en-belgique-mieux-accompagner-lallaitement-et-favoriser-les-pratiques-respectueuses-du-nouveau-ne-et-des-meres/",
+   "summary": "Les institutions fédérales belges dressent le bilan des vingt ans de l'Initiative Hôpital Ami des Bébés et fixent leurs priorités pour l'avenir. Les axes principaux consistent à étendre ces critères de qualité à un plus grand nombre de maternités, à améliorer le soutien aux familles après le retour au domicile et à renforcer la formation des professionnels. L'objectif est de garantir des pratiques respectueuses du nouveau-né et des mères.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Prépare les parents à la transition délicate du retour à domicile en renforçant ton écoute et ton soutien pratique durant le post-partum.",
+    "Intègre dans ton accompagnement les notions de bientraitance et de respect du rythme du nouveau-né mises en avant par les standards de l'IHAB.",
+    "Oriente les familles vers les réseaux de professionnels formés lorsque le suivi à domicile nécessite des compétences médicales ou de lactation spécifiques."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-b4b3f5921de7",
    "category": "sci",
    "priority": false,
@@ -756,24 +892,38 @@
    "date": "30 novembre 2026",
    "sortDate": "2026-11-30",
    "url": "https://ma-clinique.fr/la-grossesse-modifie-le-systeme-delimination-des-dechets-du-cerveau-pendant-des-annees-apres-la-naissance",
-   "summary": "La grossesse peut modifier la façon dont les fluides circulent dans le cerveau, et les modifications apportées au système de « élimination des déchets » du cerveau peuvent durer longtemps après la naissance du bébé. Les résultats d’une nouvelle étude, qui seront présentés aujourd’hui lors de la réunion annuelle de la Radiological Society of North America (RSNA), […]",
+   "summary": "Une étude par IRM montre que la grossesse modifie temporairement le système d'élimination des déchets du cerveau en agissant sur le plexus choroïde et les canaux périvasculaires. Ces modifications de structure et de circulation des fluides peuvent persister jusqu'à deux ans après l'accouchement.",
    "auto": true,
    "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Valider auprès des mères que la fatigue cognitive ou les changements ressentis après l'accouchement ont une base physiologique réelle.",
+    "Rappeler que ces modifications cérébrales font partie des adaptations naturelles à long terme de la maternité sans chercher à interpréter les images médicales.",
+    "Soutenir le repos des jeunes mères en tenant compte de ces adaptations physiologiques durables dans le cerveau."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
-   "id": "a-c1e297997423",
+   "id": "a-6982c66e7e69",
    "category": "sci",
    "priority": false,
-   "title": "Endométriose : pourquoi la grossesse n'est pas une solution miracle selon une étude",
-   "source": "Parents.fr",
+   "title": "La maternité de Salon-de-Provence reconnue pour ses pratiques de soins",
+   "source": "mesinfos",
    "date": "30 novembre 2026",
    "sortDate": "2026-11-30",
-   "url": "https://www.parents.fr/grossesse/sante/maladies/tomber-enceinte-pour-guerir-son-endometriose-elles-racontent-pourquoi-la-maternite-narrange-pas-toujours-la-maladie-1162270",
-   "summary": "Tomber enceinte pour guérir l'endométriose ? Découvrez les témoignages bouleversants de femmes qui révèlent pourquoi la maternité ne résout pas toujours tout.",
+   "url": "https://mesinfos.fr/13300-salon-de-provence/la-maternite-de-salon-de-provence-reconnue-pour-ses-pratiques-de-soins-344086.html",
+   "summary": "La maternité de l'hôpital de Salon-de-Provence a renouvelé son obtention du label Initiative Hôpital Ami des Bébés, qui valorise l'engagement pour le bien-être périnatal. Cette labellisation repose sur la formation homogène de l'ensemble du personnel, la promotion de la visite prénatale et des ateliers de parentalité, ainsi que sur l'implication active des deux parents dès les premiers gestes du nouveau-né.",
    "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "S'informer sur les critères du label IHAB pour mieux orienter les parents vers des structures hospitalières bienveillantes et respectueuses de la physiologie.",
+    "Valoriser dans sa pratique l'autonomie et la place active des deux co-parents, notamment autour des premiers soins du bébé comme le bain.",
+    "Rappeler aux parents l'importance de se projeter en amont en visitant les maternités et en participant à des ateliers de préparation adaptés."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-9fffb9289fea",
@@ -1777,127 +1927,64 @@
    "enriched": true
   },
   {
-   "id": "a-4adf33f932ff",
-   "category": "sci",
+   "id": "a-ad61ffe0c723",
+   "category": "pol",
    "priority": false,
-   "title": "La dépression post-partum : comprendre et en parler en replay - De l'autre côté du miroir",
-   "source": "France TV",
-   "date": "13 novembre 2026",
-   "sortDate": "2026-11-13",
-   "url": "https://www.france.tv/mieux/de-l-autre-cote-du-miroir/8988733-la-depression-post-partum-comprendre-et-en-parler.html",
-   "summary": "Cette émission aborde la question de la dépression post-partum et propose des clés pour mieux comprendre cette épreuve psychologique et en parler librement. Elle s'inscrit dans une démarche d'information et de sensibilisation autour de la santé mentale des jeunes parents.",
+   "title": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+   "source": "Franceinfo Santé",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "L'Assemblée nationale a adopté en première lecture une proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies (DPI-A) dans le cadre de la PMA. Ce test génétique permet de vérifier le nombre de chromosomes des embryons avant leur transfert afin de limiter les fausses couches précoces. Le texte doit désormais être examiné par le Sénat.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
+   "addedAt": "2026-12-03T04:45:22+00:00",
    "pageRead": true,
    "points": [
-    "Intégrer la prévention et le repérage de la détresse psychique dans les discussions prénatales pour préparer le couple au post-partum.",
-    "Valider sans jugement la palette d'émotions traversées par les parents lors des premiers mois sans minimiser leur vécu.",
-    "Orienter immédiatement vers des professionnels de santé qualifiés dès l'apparition de signes de dépression post-partum, la doula n'ayant pas de rôle thérapeutique."
+    "Cette information permet de comprendre les évolutions législatives et médicales autour de la fertilité et du parcours de PMA que traversent certains parents.",
+    "Tu peux offrir un espace d'écoute bienveillant aux couples confrontés aux épreuves de la PMA et aux fausses couches à répétition, sans émettre d'avis sur les choix médicaux.",
+    "Rappelle aux parents que tu ne te substitues pas aux équipes médicales qui réalisent ces examens et analyses génétiques."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-f68c21bf685c",
-   "category": "sci",
+   "id": "a-b88676317b67",
+   "category": "pol",
    "priority": false,
-   "title": "Elle a mis au monde près de 2 000 bébés. L’épidémie de rougeole a changé sa vision des vaccins",
-   "source": "Mezha.net",
-   "date": "12 novembre 2026",
-   "sortDate": "2026-11-12",
-   "url": "https://mezha.net/fr/news/mezha-f307768e5f909bdec8c9b312_elle-a-mis-au-monde-pres/",
-   "summary": "Une sage-femme expérimentée de Pennsylvanie a revu sa position sur la vaccination après avoir été confrontée à une épidémie de rougeole, alors que la législation locale ne lui permet pas d'administrer elle-même des vaccins. Cet événement illustre l'évolution possible des croyances personnelles face à la réalité sanitaire de terrain.",
+   "title": "\"On nous a abandonnées\" : des salariées mobilisées contre la fermeture de la maternité du Fief de Grimoire à Poitiers",
+   "source": "Radio France",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.radiofrance.fr/ici/podcasts/l-info-d-ici-ici-poitou/on-nous-a-abandonnees-des-salariees-mobilisees-contre-la-fermeture-de-la-maternite-du-fief-de-grimoire-a-poitiers-6674287",
+   "summary": "Des salariées de la clinique du Fief de Grimoire à Poitiers se sont mobilisées pour protester contre la fermeture de leur maternité prévue en septembre 2027. Cette décision réduira l'offre de soins locale, ne laissant que le CHU de Poitiers et la maternité de Châtellerault pour les accouchements dans le secteur. Les professionnelles expriment leur tristesse et leur inquiétude quant à leur avenir professionnel face à cette restructuration.",
    "auto": true,
-   "addedAt": "2026-11-12T13:37:31+00:00",
+   "addedAt": "2026-12-03T04:45:22+00:00",
    "pageRead": true,
    "points": [
-    "Accueillir les questionnements des parents sur la santé et la prévention sans jugement, en restant dans une posture d'écoute neutre.",
-    "Respecter strictement son rôle non médical en évitant de donner un avis personnel sur la vaccination.",
-    "Orienter systématiquement les familles vers les professionnels de santé habilités (médecins, sages-femmes, PMI) pour toute question médicale ou vaccinale."
+    "Informe-toi sur la carte des maternités de ta région pour orienter au mieux les parents en cas de fermeture de structures de proximité.",
+    "Accueille avec empathie les inquiétudes des parents face à la diminution des lieux de naissance disponibles et au sentiment d'isolement territorial.",
+    "Rappelle ton rôle de soutien non médical tout en restant vigilante sur les choix d'orientation des familles vers les structures médicales restantes."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-201babd727f8",
-   "category": "sci",
+   "id": "a-cd6b9ef397dd",
+   "category": "pol",
    "priority": false,
-   "title": "Grossesse : cette habitude professionnelle aurait un impact sur le développement de l’enfant, selon une étude",
-   "source": "Parents.fr",
-   "date": "11 novembre 2026",
-   "sortDate": "2026-11-11",
-   "url": "https://www.parents.fr/actualites/grossesse/grossesse-cette-habitude-professionnelle-aurait-un-impact-sur-le-developpement-de-lenfant-selon-une-etude-1159345",
-   "summary": "Une étude japonaise menée auprès de plus de 31 000 mères suggère que le travail de nuit prolongé pendant la grossesse pourrait être associé à une augmentation des difficultés de développement chez l'enfant à l'âge de 4 ans. Les écarts observés concernent principalement la communication, la motricité fine et les capacités sociales. Il s'agit d'une augmentation du risque relatif et non de la proportion globale d'enfants touchés.",
+   "title": "\"On ne va pas se laisser faire\" : le personnel de la maternité du Fief de Grimoire dénonce sa fermeture prochaine",
+   "source": "lanouvellerepublique.fr",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.lanouvellerepublique.fr/poitiers/on-ne-va-pas-se-laisser-faire-le-personnel-de-la-maternite-du-fief-de-grimoire-denonce-sa-fermeture-prochaine-1796219840",
+   "summary": "Le personnel de la maternité du Fief de Grimoire à Poitiers a réalisé un débrayage pour contester la fermeture de l'établissement programmée pour septembre 2027. Des sages-femmes et des auxiliaires de puériculture ayant de longues années d'ancienneté expriment leur incompréhension et leur tristesse face à la fin de cette structure de proximité. La mobilisation met en lumière l'impact de ces fermetures sur les équipes soignantes et l'organisation locale des naissances.",
    "auto": true,
-   "addedAt": "2026-11-11T12:32:52+00:00",
+   "addedAt": "2026-12-03T04:45:22+00:00",
    "pageRead": true,
    "points": [
-    "Aborder la question de la fatigue professionnelle et des horaires atypiques avec empathie lors des entretiens prénataux pour offrir un espace d'écoute aux mères concernées.",
-    "Aider les parents à verbaliser leur charge mentale et leurs inquiétudes face aux rythmes de travail intenses, sans jamais porter de jugement médical.",
-    "Re rappeler que ces données statistiques ne constituent en rien une fatalité individuelle et orienter vers les professionnels de santé pour toute question médicale."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-acf16666fd5a",
-   "category": "sci",
-   "priority": false,
-   "title": "Formation pour actualiser les connaissances des sages-femmes de village en 2026",
-   "source": "Vietnam.vn",
-   "date": "11 novembre 2026",
-   "sortDate": "2026-11-11",
-   "url": "https://www.vietnam.vn/fr/tap-huan-cap-nhat-kien-thuc-cho-co-do-thon-ban-nam-2026",
-   "summary": "Une session de formation destinée à des sages-femmes locales vise à actualiser leurs compétences en matière de suivi de grossesse, de repérage des signes d'alerte et de prise en charge des soins maternels et néonatals en zone rurale.",
-   "auto": true,
-   "addedAt": "2026-11-12T13:37:31+00:00",
-   "pageRead": true,
-   "points": [
-    "Souligner l'importance pour les parents de connaître les signes d'alerte de la grossesse et du post-partum pour lesquels une consultation médicale s'impose.",
-    "Encourager les familles à maintenir un lien étroit avec les professionnels de santé référents de leur territoire pour un suivi de qualité.",
-    "S'interdire tout acte d'examen clinique ou de diagnostic, et orienter systématiquement les parents vers les professionnels formés en cas de doute."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-15a1b554c868",
-   "category": "sci",
-   "priority": false,
-   "title": "Dépression post-partum des pères : pourquoi passe-t-elle encore inaperçue ?",
-   "source": "Parents.fr",
-   "date": "11 novembre 2026",
-   "sortDate": "2026-11-11",
-   "url": "https://www.parents.fr/etre-parent/papa/psycho-papa/depression-post-partum-des-peres-pourquoi-passe-t-elle-encore-inapercue-1159293",
-   "summary": "La dépression post-partum touche également les pères, mais elle se manifeste souvent différemment que chez les mères par de l'impulsivité, de la colère ou des conduites d'évitement. Ce trouble survient généralement plus tardivement, entre six mois et un an après la naissance, et peut être lié à la santé psychologique de la mère.",
-   "auto": true,
-   "addedAt": "2026-11-12T13:37:31+00:00",
-   "pageRead": true,
-   "points": [
-    "Pensez à inclure systématiquement le second parent dans vos échanges et à vous enquérir de son état émotionnel au fil des mois.",
-    "Gardez en tête que chez les hommes, la détresse psychologique peut prendre la forme de colères ou de repli plutôt que de tristesse apparente.",
-    "Orientez rapidement vers des professionnels de santé adaptés dès que vous observez des signes de souffrance psychique chez l'un ou l'autre des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-05634dae9145",
-   "category": "sci",
-   "priority": false,
-   "title": "Des membres de la SOGC plaident pour un meilleur suivi postpartum dans Le Devoir",
-   "source": "SOGC",
-   "date": "11 novembre 2026",
-   "sortDate": "2026-11-11",
-   "url": "https://sogc.org/fr/fr/content/featured-news/Des-membres-de-la-SOGC-plaident-pour-un-meilleur-suivi-postpartum-dans-Le-Devoir.aspx",
-   "summary": "Des professionnels de la santé soulignent la nécessité d'améliorer le suivi médical et global des parents après la naissance. Cet enjeu met en lumière les besoins souvent négligés de la période du post-partum.",
-   "auto": true,
-   "addedAt": "2026-11-22T13:10:15+00:00",
-   "pageRead": true,
-   "points": [
-    "Rappeler aux parents l'importance cruciale de planifier leur accompagnement et leur repos durant les semaines suivant l'accouchement.",
-    "Offrir une écoute attentive sur le vécu émotionnel et physique du post-partum, tout en encourageant les familles à consulter les professionnels de santé adaptés.",
-    "Maintenir strictement sa posture non médicale en orientant vers le corps médical pour tout symptôme ou question clinique."
+    "Discute avec les parents de l'importance de se projeter tôt sur leur lieu de naissance face aux incertitudes liées aux fermetures de maternités.",
+    "Soutiens l'expression émotionnelle des familles qui se sentent touchées par la raréfaction des structures de soins à taille humaine.",
+    "Maintiens une posture neutre sur les décisions politico-sanitaires tout en validant le vécu et le stress que cela peut générer chez les futurs parents."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1945,20 +2032,6 @@
    "enriched": true
   },
   {
-   "id": "a-b10f74b82288",
-   "category": "pol",
-   "priority": false,
-   "title": "« L’amorce d’une mobilisation importante » : à Landerneau, élus, personnel et habitants s’unissent pour sauver de « leur » maternité",
-   "source": "Ouest-France",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://www.ouest-france.fr/sante/hopital/lamorce-dune-mobilisation-importante-a-landerneau-elus-personnel-et-habitants-sunissent-pour-la-survie-de-leur-maternite-89e1cac6-ecc3-11f1-bb2d-c71dc7920c2a",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true
-  },
-  {
    "id": "a-a5b15f395ac4",
    "category": "pol",
    "priority": false,
@@ -1967,24 +2040,17 @@
    "date": "30 novembre 2026",
    "sortDate": "2026-11-30",
    "url": "https://hitwest.ouest-france.fr/la-maternite-de-landerneau-menacee-a-son-tour-soignants-elus-habitants-se-mobilisent",
-   "summary": "Après Guingamp dans les Côtes d'Armor, et Ancenis en Loire-Atlantique, la maternité de Landerneau, dans le Finistère, est à son tour menacée de fermeture. Les accouchements y sont suspendus depuis quelques jours, faute de médecins pédiatres en nombre suffisant pour prendre en charge les urgences néonatales.",
+   "summary": "La maternité de Landerneau fait face à une suspension temporaire de ses accouchements en raison d'un manque de pédiatres pour assurer les urgences. Cette situation suscite l'inquiétude des habitants et des élus locaux quant à l'avenir de l'offre de soins de proximité.",
    "auto": true,
    "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-a18f68fc2ff3",
-   "category": "pol",
-   "priority": false,
-   "title": "Dossier Il y a 40 ans, le 30 novembre 1986 : la maternité de Château-du-Loir fermait définitivement ses portes",
-   "source": "Actu.fr",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://actu.fr/dossier/il-y-a-40-ans-le-30-novembre-1986-la-maternite-de-chateau-du-loir-fermait-definitivement-ses-portes_65118301.html",
-   "summary": "Le Petit Courrier sort ses archives à l'occasion des 40 ans de la fermeture de la maternité de Château-du-Loir (Sarthe). Nous avons retrouvé des témoins-clés.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Prendre en compte l'anxiété accrue des parents face à l'éloignement des structures de naissance et à la fermeture de maternités proches.",
+    "Discuter avec les familles des plans de naissance alternatifs et des temps de trajet pour rejoindre une autre maternité en cas d'urgence.",
+    "S'abstenir de tout commentaire politique sur la gestion des hôpitaux publics tout en validant le stress logistique des futurs parents."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-7ad1b5db309b",
@@ -2066,6 +2132,27 @@
     "Informer les parents suivis dans votre secteur des actualités locales concernant l'ouverture ou la fermeture potentielle des structures de naissance pour les aider à anticiper leur projet.",
     "Soutenir l'expression des inquiétudes des couples face à l'instabilité de l'offre de soins périnataux près de chez eux, tout en restant neutre sur les décisions administratives.",
     "Reconnaître strictement ses limites en ne prenant pas position sur les aspects administratifs ou médicaux des recrutements hospitaliers, et renvoyer vers les réseaux de périnatalité officiels."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-6f9498df49c2",
+   "category": "pol",
+   "priority": false,
+   "title": "La maternité de Mont-Saint-Martin peut-elle encore être sauvée après une réunion encourageante au ministère de la Santé",
+   "source": "France 3 Régions",
+   "date": "27 novembre 2026",
+   "sortDate": "2026-11-27",
+   "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/la-maternite-de-mont-saint-martin-peut-elle-encore-etre-sauvee-apres-une-reunion-encourageante-au-ministere-de-la-sante-3457022.html",
+   "summary": "Une réunion au ministère de la Santé concernant la maternité de Mont-Saint-Martin a permis de rassurer les élus locaux quant à son avenir. L'Agence Régionale de Santé a indiqué que le seuil de trois cents naissances par an ne constituait pas un critère de fermeture pour cet établissement.",
+   "auto": true,
+   "addedAt": "2026-12-03T04:45:22+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents l'importance de s'informer sur l'accès aux structures de soins locales et sur les actualités des maternités de leur secteur.",
+    "Accueillir l'éventuelle anxiété des futurs parents face aux menaces de fermeture de structures de proximité sans relayer de rumeurs médicales.",
+    "Rappeler aux familles que les choix d'organisation hospitalière relèvent des politiques de santé publique et non du rôle d'accompagnement de la doula."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3089,48 +3176,6 @@
    "enriched": true
   },
   {
-   "id": "a-99f7347bda6a",
-   "category": "pol",
-   "priority": false,
-   "title": "Les sages-femmes souhaitent aider à désengorger les soins périnataux",
-   "source": "Radio-Canada",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://ici.radio-canada.ca/article/info/2301388/sage-femme-penurie-perinatalite-maternite-drummondville",
-   "summary": "Face aux difficultés d'accès aux soins périnataux et au manque de effectifs, les sages-femmes revendiquent une plus grande place dans l'organisation du système de santé. De nouvelles lois élargissent progressivement leurs compétences, notamment en matière de contraception et de santé sexuelle. Ces évolutions visent à répondre aux besoins croissants des familles tout en valorisant l'expérience des praticiennes.",
-   "auto": true,
-   "addedAt": "2026-11-18T13:44:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les parents sur l'élargissement des compétences des sages-femmes pour les encourager à solliciter ces professionnels de santé pour leur suivi global.",
-    "Soutenir la collaboration pluridisciplinaire en valorisant le rôle pivot des sages-femmes auprès des familles en période périnatale.",
-    "Ne jamais poser de diagnostic ni donner d'avis médical, mais encourager les parents à se tourner vers les sages-femmes pour toute question relative à leur santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-f148192225c0",
-   "category": "pol",
-   "priority": false,
-   "title": "La maternité de Mont-Saint-Martin fermera le 12 décembre",
-   "source": "L'essentiel",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://www.lessentiel.lu/fr/story/meurthe-et-moselle-la-maternite-de-mont-saint-martin-fermera-le-12-decembre-103669690",
-   "summary": "La maternité de Mont-Saint-Martin fermera ses portes en raison d'une pénurie de personnel médical et d'une baisse des naissances, malgré les mobilisations locales. Les familles devront se tourner vers des structures situées à une cinquantaine de kilomètres, ce qui inquiète les professionnels quant à la sécurité des prises en charge. Cette fermeture s'inscrit dans un contexte national de réduction du nombre de maternités en France depuis plusieurs années.",
-   "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les parents de la région sur les alternatives de proximité et l'éloignement des structures de recours.",
-    "Ouvrir un espace de parole pour exprimer les inquiétudes face aux déserts médicaux périnataux.",
-    "Rappeler aux parents que la doula ne remplace pas le suivi médical d'urgence malgré l'allongement des trajets."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-b79581025af3",
    "category": "soc",
    "priority": false,
@@ -3168,6 +3213,27 @@
     "Valider auprès des parents la réalité de la fatigue et des nuits hachées pendant les premières semaines avec un nouveau-né.",
     "Offrir un espace d'écoute inconditionnel pour exprimer à la fois la joie et l'épuisement propres au post-partum.",
     "Ne pas banaliser la fatigue excessive et savoir orienter vers un professionnel de santé si l'épuisement devient trop lourd."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-c1e297997423",
+   "category": "soc",
+   "priority": false,
+   "title": "Endométriose : pourquoi la grossesse n'est pas une solution miracle selon une étude",
+   "source": "Parents.fr",
+   "date": "30 novembre 2026",
+   "sortDate": "2026-11-30",
+   "url": "https://www.parents.fr/grossesse/sante/maladies/tomber-enceinte-pour-guerir-son-endometriose-elles-racontent-pourquoi-la-maternite-narrange-pas-toujours-la-maladie-1162270",
+   "summary": "Plusieurs témoignages et études scientifiques rappellent que conseiller une grossesse pour guérir l'endométriose est une idée reçue erronée et douloureuse. La maternité n'apporte au mieux qu'un répit temporaire et ne constitue pas un traitement médical efficace contre cette maladie.",
+   "auto": true,
+   "addedAt": "2026-12-01T23:37:25+00:00",
+   "pageRead": true,
+   "points": [
+    "Offrir un espace d'écoute bienveillant aux femmes souffrant d'endométriose qui subissent des pressions médicales ou familiales autour de la maternité.",
+    "Aider les parents à exprimer leurs vécus et leurs déceptions si la grossesse n'a pas amélioré leurs symptômes physiques.",
+    "Ne jamais conforter l'idée qu'un projet parental puisse être une solution thérapeutique et réorienter vers des professionnels de santé spécialisés."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4359,27 +4425,6 @@
     "Repérez ce type d'événement local pour tisser un réseau avec d'autres professionnels de la périnatalité et orienter les parents vers des ressources de proximité.",
     "Suggérez aux parents accompagnés de participer à des ateliers pratiques pour consolider leur confiance dans les gestes du quotidien avec leur nouveau-né.",
     "Rappelez que ces salons proposent des espaces d'information et de soutien, tout en maintenant une distinction claire avec les consultations et les suivis de santé obligatoires."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2bc934f6a6b0",
-   "category": "soc",
-   "priority": false,
-   "title": "Psychose post-partum : des femmes touchées racontent le cauchemar qui a suivi leur accouchement",
-   "source": "blue News",
-   "date": "31 octobre 2026",
-   "sortDate": "2026-10-31",
-   "url": "https://www.bluewin.ch/fr/lifestyle-et-tendances/j-avais-l-impression-d-etre-prisonniere-d-un-cauchemar-li.3655999",
-   "summary": "Une mère témoigne de son expérience de la psychose post-partum, un trouble grave et méconnu survenant après l'accouchement, qui a tardé à être diagnostiqué. Des organisations spécialisées proposent désormais des outils d'information et un soutien par les pairs pour aider les familles concernées.",
-   "auto": true,
-   "addedAt": "2026-11-01T11:44:59+00:00",
-   "pageRead": true,
-   "points": [
-    "Sensibiliser les parents, dès le prénatal, à l'existence de troubles psychiques post-partum allant au-delà du baby-blues classique.",
-    "Être attentive aux signes de fatigue extrême ou de rupture avec la réalité chez les jeunes mères pour orienter rapidement vers des professionnels de santé mentale.",
-    "Connaître les réseaux d'accompagnement par les pairs pour briser l'isolement des familles, tout en gardant à l'esprit qu'un diagnostic médical est indispensable."
    ],
    "summaryAI": true,
    "enriched": true
