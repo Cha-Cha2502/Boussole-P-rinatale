@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T04:45:22+00:00",
+ "updatedAt": "2026-12-04T05:49:12+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "24 page(s) d'articles lue(s)",
-  "IA : 24 article(s) résumé(s) et commenté(s)"
+  "15 page(s) d'articles lue(s)",
+  "IA : 15 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -290,7 +290,11 @@
   "a-0c9d24f49677": "2026-11-27",
   "a-c3d09c1a753d": "2026-11-27",
   "a-35742ada80ce": "2026-11-24",
-  "a-db95e6301310": "2026-11-20"
+  "a-db95e6301310": "2026-11-20",
+  "a-9364360be977": "2026-12-03",
+  "a-c99dbddc8ddb": "2026-12-03",
+  "a-6baecc719eb8": "2026-12-02",
+  "a-afd332489d4f": "2026-11-30"
  },
  "articles": [
   {
@@ -671,6 +675,27 @@
     "Encourager systématiquement les parents à profiter des ressources médicales publiques existantes, comme l'entretien prénatal précoce.",
     "Respecter strictement la limite de la profession en rappelant qu'aucun acte ou avis médical ne relève de l'accompagnement de la doula."
    ],
+   "enriched": true
+  },
+  {
+   "id": "a-b74750fb70d3",
+   "category": "sci",
+   "priority": false,
+   "title": "Enceinte et alcool : \"pendant la grossesse, il n'y a pas de petit verre\", voici les risques pour le fœtus",
+   "source": "Journal des Femmes",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.journaldesfemmes.fr/maman/guide-grossesse/1132555-grossesse-alcool-syndrome-alcoolisation-foetale/",
+   "summary": "Santé publique France et le ministère de la Santé rappellent la règle du zéro alcool pendant la grossesse, soulignant qu'aucun seuil de consommation n'est sans danger pour le fœtus. L'alcool traverse le placenta et constitue la première cause évitable de handicap mental d'origine non génétique chez l'enfant. Les troubles causés, incluant le syndrome d'alcoolisation fœtale, entraînent des atteintes irréversibles.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Transmets l'information officielle sur l'absence de risque zéro avec l'alcool de manière bienveillante et sans culpabilisation.",
+    "Soutiens les parents dans l'adoption d'un mode de vie protecteur pour le fœtus tout au long de la grossesse.",
+    "oriente vers le corps médical ou des structures spécialisées en cas de difficulté avec l'addiction à l'alcool."
+   ],
+   "summaryAI": true,
    "enriched": true
   },
   {
@@ -1906,22 +1931,148 @@
    "enriched": true
   },
   {
-   "id": "a-1800a7d4f58d",
-   "category": "sci",
+   "id": "a-0c145455f97d",
+   "category": "pol",
    "priority": false,
-   "title": "Maca et fertilité : aide-t-elle vraiment à tomber enceinte ?",
-   "source": "Darwin Nutrition",
-   "date": "13 novembre 2026",
-   "sortDate": "2026-11-13",
-   "url": "https://www.darwin-nutrition.fr/conseils/maca-fertilite/",
-   "summary": "La maca, un tubercule andin souvent consommé comme complément pour stimuler la fertilité, possède des effets encore incertains chez l'humain selon les recherches scientifiques actuelles. Si certaines études suggèrent un impact potentiel sur la qualité du sperme, les preuves définitives manquent pour valider son efficacité.",
+   "title": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons",
+   "source": "Franceinfo Santé",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "Une proposition de loi visant à autoriser en France le diagnostic préimplantatoire des aneuploïdies (DPI-A) a été adoptée en première lecture par les députés. Cet examen génétique, réalisé sur les embryons lors d'un parcours de PMA, permet de vérifier le nombre de chromosomes avant l'implantation. Son objectif est de limiter les échecs d'implantation et les interruptions précoces de grossesse.",
    "auto": true,
-   "addedAt": "2026-11-16T13:27:33+00:00",
+   "addedAt": "2026-12-04T05:49:12+00:00",
    "pageRead": true,
    "points": [
-    "Discuter de l'utilisation des compléments alimentaires avec recul, en informant les parents des limites des études scientifiques actuelles.",
-    "Inviter les couples à échanger avec un professionnel de santé qualifié avant d'entamer une cure de compléments pour la fertilité.",
-    "Rappeler son rôle non médical : ne pas recommander de dosages ni valider de traitements naturels pour concevoir."
+    "Informe-toi sur ce débat législatif pour comprendre le parcours émotionnel complexe des parents confrontés à des fausses couches répétées.",
+    "Valide la souffrance de ces couples tout en évitant d'émettre un avis sur la pertinence médicale de ce type de test génétique.",
+    "Oriente les parents vers des professionnels de santé spécialisés ou des groupes de parole adaptés pour le deuil périnatal et les parcours de PMA."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-ca18ffdbbc40",
+   "category": "pol",
+   "priority": false,
+   "title": "L'Assemblée nationale vote l'autorisation, dans certains cas, du DPI-A, un dépistage des anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+   "source": "Franceinfo Santé",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "L'Assemblée nationale a voté en première lecture l'autorisation encadrée du DPI-A, un test génétique réalisé sur des embryons en FIV pour dépister les anomalies chromosomiques. Ce dispositif vise à réduire les fausses couches précoces et les échecs de grossesse en évitant le transfert d'embryons porteurs d'anomalies incompatibles avec la vie. Le texte doit désormais être examiné par le Sénat.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Reste à l'écoute des questions des parents sur les nouveautés législatives encadrant l'assistance médicale à la procréation.",
+    "Maintiens une posture d'écoute neutre sans prendre position sur les choix de dépistage génétique des embryons.",
+    "Rappelle ton rôle de soutien non médical face à la charge émotionnelle des parcours d'AMP."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-a4be75494de6",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance : comment prendre le deuxième mois après un changement d’ employeur",
+   "source": "Hassan KOHEN",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://kohenavocats.com/conge-supplementaire-naissance-changement-employeur-deuxieme-mois/",
+   "summary": "Un changement d'employeur n'annule pas les droits au congé supplémentaire de naissance et le solde des périodes de congé peut être pris selon un cadre réglementaire précis. Le Code du travail et les décrets récents encadrent les démarches d'information auprès du nouvel employeur et le maintien des indemnités journalières. Les salariés doivent respecter des formalités écrites pour faire valoir la période restante de leur congé.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Aide les co-parents à identifier leurs droits administratifs et sociaux pour mieux anticiper leur présence auprès du nouveau-né.",
+    "Offre un espace d'écoute sur la charge mentale administrative que représente l'arrivée d'un enfant et la gestion professionnelle.",
+    "Incite les parents à se tourner vers les ressources humaines ou les services juridiques compétents pour les démarches sur l'emploi."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-5ff990a4c50e",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance : jusqu’à deux mois indemnisés, les conditions d’accès en 2027",
+   "source": "Europe Infos",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.europe-infos.fr/actualites/12369/conge-supplementaire-de-naissance-jusqu-a-deux-mois-indemnises-les-conditions-d-acces-en-2027/",
+   "summary": "Un nouveau congé supplémentaire de naissance indemnisé, pouvant aller jusqu'à deux mois, sera mis en place à partir de 2027 pour les naissances et les adoptions. Ce dispositif vise à prolonger la présence des parents auprès du nouveau-né tout en limitant l'impact financier, dans un contexte de baisse de la natalité. Il s'adresse aux parents actifs et s'articule directement à la suite des congés maternité ou paternité usuels.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Informe-toi sur ce dispositif à venir pour pouvoir orienter les parents vers les sources officielles et les aider à anticiper l'organisation de leur post-partum.",
+    "Aborde la question de la reprise du travail et du temps partagé avec le co-parent lors de vos discussions sur l'organisation des premiers mois.",
+    "Rappelle aux parents que tu ne gères pas les aspects administratifs ou l'indemnisation financière, qui relèvent des organismes sociaux."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-f07734a3e8a1",
+   "category": "pol",
+   "priority": false,
+   "title": "Présidentielle 2027 : petites maternités, liberté d’installation des médecins… les dossiers qui attendent les candidats",
+   "source": "Sud Ouest",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.sudouest.fr/sante/presidentielle-2027-petites-maternites-liberte-d-installation-des-medecins-les-dossiers-qui-attendent-les-candidats-31774063.php",
+   "summary": "Les discussions autour de l'élection présidentielle de 2027 mettent en lumière des tensions sur la gestion des déserts médicaux et la possible fermeture de petites maternités en raison d'une pénurie de personnel. Des divergences apparaissent entre les représentants politiques quant à la centralisation des plateaux d'accouchement et la régulation de l'installation des médecins. Les sociétés savantes alertent sur les risques liés au manque d'effectifs dans les services de naissance.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Sois à l'écoute des inquiétudes des futurs parents concernant l'accès aux structures de soins et la fermeture potentielle de maternités locales.",
+    "Aide les parents à formaliser leur projet de naissance tout en les préparant à d'éventuels transferts vers d'autres établissements selon la réalité des services.",
+    "Garde bien ta place de soutien non médical et évite de prendre position sur les choix politiques de réorganisation sanitaire ou de fermeture d'hôpitaux."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-060e4d0da92b",
+   "category": "pol",
+   "priority": false,
+   "title": "Avenant 8 des sages-femmes libérales : tarifs, ménopause, PDSA et numérique en débat",
+   "source": "Caducée.net",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.caducee.net/actualite-medicale/17012/avenant-8-des-sages-femmes-liberales-tarifs-menopause-pdsa-et-numerique-en-debat.html",
+   "summary": "Des négociations sont en cours entre l'Assurance maladie et les syndicats de sages-femmes libérales pour revaloriser les tarifs des consultations, des actes et des indemnités de déplacement. Les discussions portent également sur la création d'une consultation longue dédiée à la ménopause et sur l'amélioration des conditions d'exercice de la profession. L'objectif affiché est de mieux reconnaître les compétences des sages-femmes et d'harmoniser leur rémunération avec celle des médecins.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilise ces informations pour valoriser le rôle clé des sages-femmes libérales dans le parcours de soin périnatal auprès des familles.",
+    "Encourage les parents à s'adresser à leur sage-femme pour toute question de santé, de suivi gynécologique ou postnatal.",
+    "Rappelle que tu ne te prononces pas sur les aspects tarifaires, conventionnels ou syndicaux de la profession médicale et maïeutique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-17b3279ff13c",
+   "category": "pol",
+   "priority": false,
+   "title": "La reine Mathilde découvre l’initiative Hôpital Ami des Bébés",
+   "source": "Histoires Royales",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://histoiresroyales.fr/reine-mathilde-decouvre-initiative-hopital-ami-des-bebes/",
+   "summary": "La reine Mathilde de Belgique a visité un hôpital labellisé Initiateur Hôpital Ami des Bébés afin de s'informer sur cet accompagnement de qualité. Ce label, soutenu par l'OMS et l'UNICEF, vise à encourager l'allaitement maternel, le contact peau à peau et le lien précoce dès la naissance. Des rencontres ont eu lieu avec des équipes soignantes et des mères pour valoriser ces pratiques favorisant le bien-être des nourrissons.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Vous pouvez informer les parents sur l'existence de labels de qualité comme l'IHAB dans les maternités pour les aider à choisir leur lieu d'accouchement en fonction de leurs valeurs.",
+    "Encouragez les discussions autour du contact peau à peau et de l'allaitement en s'appuyant sur ces recommandations internationales validées par les professionnels de santé.",
+    "Rappelez que le choix du type d'alimentation et des soins médicaux du nouveau-né relève entièrement de l'équipe médicale et des souhaits éclairés des parents."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3032,145 +3183,43 @@
    "enriched": true
   },
   {
-   "id": "a-9c89da58dd9b",
-   "category": "pol",
+   "id": "a-17ccd29026bb",
+   "category": "soc",
    "priority": false,
-   "title": "Maternité d’Ancenis : manifestation le 28 novembre à 10 h pour défendre l’hôpital",
-   "source": "https://infos-media-nantes.fr/",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://infos-media-nantes.fr/maternite-ancenis-centre-perinatalite-projet-inquietudes-novembre-2026/",
-   "summary": "Un appel à manifestation est lancé par des soignants et des syndicats pour défendre l'hôpital et la maternité d'Ancenis. Cette mobilisation témoigne des inquiétudes persistantes concernant l'avenir de l'offre de soins périnataux dans cette zone.",
+   "title": "Maternité, accouchement : le CHU de Saint-Etienne et du Puy-en-Velay s'associent, voici les changements",
+   "source": "Actu.fr",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://actu.fr/auvergne-rhone-alpes/saint-etienne_42218/maternite-accouchement-le-chu-de-saint-etienne-et-du-puy-en-velay-s-associent-voici-les-changements_65131556.html",
+   "summary": "Face à un départ médical fragilisant l'équipe de pédiatrie du CHU du Puy-en-Velay, une fédération médicale inter-hospitalière a été créée avec le CHU de Saint-Étienne. Cet accord de coopération vise à garantir la continuité et la qualité des soins en périnatalité dans les territoires concernés. Il permet de maintenir une offre de proximité tout en assurant un accompagnement sécurisé pour les familles.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
+   "addedAt": "2026-12-04T05:49:12+00:00",
    "pageRead": true,
    "points": [
-    "Offrir un espace d'écoute aux parents touchés par l'incertitude et l'angoisse de la fermeture de leur maternité de secteur.",
-    "Informer les familles sur les canaux citoyens existants pour exprimer leurs préoccupations face aux politiques de santé publique.",
-    "Rappeler que la doula se concentre sur le soutien émotionnel et pratique des parents, indépendamment des luttes syndicales ou politiques."
+    "Sois attentive aux inquiétudes des parents concernant l'organisation des maternités locales et les évolutions des équipes médicales.",
+    "Aide les familles à exprimer leurs besoins de réassurance face aux changements de structures ou de parcours de soins.",
+    "Rappelle aux parents que les décisions d'organisation hospitalière relèvent exclusivement des équipes soignantes."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-392bd99d9833",
-   "category": "pol",
+   "id": "a-21d42e60a34c",
+   "category": "soc",
    "priority": false,
-   "title": "Une mobilisation devant la préfecture à Versailles pour sauver la maternité et le CHIMM",
-   "source": "Le Journal des Deux Rives",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://journal-deux-rives.com/2026/11/une-mobilisation-devant-la-prefecture-a-versailles-pour-sauver-la-maternite-et-le-chimm/",
-   "summary": "Une mobilisation est organisée devant la préfecture à Versailles pour défendre le Centre Hospitalier Intercommunal de Meulan-Les Mureaux et sa maternité. Cet événement traduit la mobilisation collective pour préserver l'accès aux soins de proximité dans les Yvelines.",
+   "title": "Saint-Pierre-en-Faucigny. Une exposition pour lever le tabou autour de l’allaitement",
+   "source": "Le Dauphiné Libéré",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.ledauphine.com/culture-loisirs/2026/12/03/une-exposition-pour-lever-le-tabou-autour-de-l-allaitement",
+   "summary": "Une exposition photographique itinérante vise à déstigmatiser l'allaitement en public à travers des portraits de mères et leurs témoignages. Ce projet, porté par un organisme de formation et une accompagnante en allaitement, circule dans différents lieux de vie pour encourager les femmes à nourrir leur enfant hors de chez elles. L'initiative cherche à libérer la parole et le regard de la société sur cette pratique dans l'espace public.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
+   "addedAt": "2026-12-04T05:49:12+00:00",
    "pageRead": true,
    "points": [
-    "Échanger avec les familles sur l'importance de l'accès aux soins de proximité pour aborder sereinement la parentalité.",
-    "Soutenir les parents dans l'expression de leurs émotions face à la fragilisation des services publics périnataux.",
-    "Garder une stricte neutralité politique et se limiter au soutien non médical des familles dans leur parcours."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-08779ca0e3c8",
-   "category": "pol",
-   "priority": false,
-   "title": "Meurthe-et-Moselle : faute de pédiatres, les accouchements suspendus à la maternité de Toul",
-   "source": "ICI-C-NANCY.FR",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://www.ici-c-nancy.fr/meurthe-et-moselle/18538-meurthe-et-moselle-faute-de-pediatres-les-accouchements-suspendus-a-la-maternite-de-toul.html",
-   "summary": "La maternité de Toul se voit contrainte de suspendre ses activités d'accouchement en raison d'un manque critique de pédiatres. Cette situation illustre les difficultés structurelles d'accès aux soins obstétricaux et pédiatriques dans certains territoires.",
-   "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les parents l'importance de préparer un plan de naissance alternatif en cas de fermeture inopinée de leur maternité de premier choix.",
-    "Reconnaître l'anxiété que génère l'instabilité de l'offre de soins locale et offrir un espace d'écoute sécurisant.",
-    "Rappeler aux familles que le suivi médical d'urgence et les décisions de transfert relèvent strictement de l'équipe médicale."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-eb391adee1ac",
-   "category": "pol",
-   "priority": false,
-   "title": "\"Accoucher dans sa ville, ça crée des souvenirs\" : à Ancenis, des habitants inquiets de voir la maternité fermer",
-   "source": "ici.fr",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-loire-ocean/accoucher-dans-sa-ville-ca-cree-des-souvenirs-a-ancenis-des-habitants-inquiets-de-voir-la-maternite-fermer-9994179",
-   "summary": "Un projet de transformation de la maternité d'Ancenis en centre de périnatalité suscite de vives inquiétudes et l'opposition des habitants et des soignants. Une pétition a été lancée pour exiger le maintien des accouchements sur place face à l'éloignement des structures alternatives.",
-   "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez écouter l'anxiété des parents face à la fermeture de structures de proximité et les informer sur les alternatives de parcours dans leur région.",
-    "Rappelez-vous que l'organisation des soins et le choix des lieux d'accouchement relèvent strictement du corps médical et des politiques de santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-de002c458e73",
-   "category": "pol",
-   "priority": false,
-   "title": "Pratique - Congé supplémentaire de naissance : de nouvelles démarches déclaratives",
-   "source": "La Lettre M",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://www.lalettrem.fr/actualites/conge-supplementaire-de-naissance-de-nouvelles-demarches-declaratives",
-   "summary": "La procédure déclarative du congé supplémentaire de naissance évolue avec la mise en place d'un formulaire en ligne sur le site ameli.fr. Ce dispositif numérique vise à sécuriser les données transmises par l'employeur à l'Assurance Maladie pour éviter les retards de traitement.",
-   "auto": true,
-   "addedAt": "2026-11-18T13:44:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez informer les parents sur l'existence de ce nouveau formulaire en ligne pour simplifier leurs démarches administratives liées au congé supplémentaire.",
-    "Veillez à ne pas vous substituer aux organismes sociaux pour le calcul ou la validation officielle de leurs droits."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-66fe2f498b8c",
-   "category": "pol",
-   "priority": false,
-   "title": "INFO BFM BUSINESS. La mutuelle co-financée par l'employeur n'est pas maintenue pendant le congé de naissance: une proposition de loi portée par la gauche entend rectifier le tir",
-   "source": "BFM",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://www.bfmtv.com/economie/economie-social/info-bfm-business-la-mutuelle-co-financee-par-l-employeur-n-est-pas-maintenue-pendant-le-conge-de-naissance-une-proposition-de-loi-portee-par-la-gauche-entend-rectifier-le-tir_AV-202611180569.html",
-   "summary": "Une proposition de loi vise à rendre obligatoire le maintien de la complémentaire santé d'entreprise lors du congé supplémentaire de naissance. Actuellement, de nombreux parents perdent le bénéfice de leur mutuelle ou doivent payer la part patronale, ce qui pénalise leur accès aux soins durant les premiers mois de l'enfant.",
-   "auto": true,
-   "addedAt": "2026-11-18T13:44:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Informez les parents sur ces zones d'ombre juridiques et administratives concernant la couverture santé pendant les congés récents.",
-    "Encouragez les familles à se renseigner auprès de leur employeur ou de leur mutuelle, sans donner d'avis juridique ou assurantiel."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-9d1f3442bd78",
-   "category": "pol",
-   "priority": false,
-   "title": "Formations paramédicales et de sage-femme : en 2025, une augmentation du nombre d'inscrits et de diplômés (Drees)",
-   "source": "AEF info",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://www.aefinfo.fr/depeche/760370-formations-paramedicales-et-de-sage-femme-en-2025-une-augmentation-du-nombre-dinscrits-et-de-diplomes-drees",
-   "summary": "Les formations paramédicales et de sage-femme connaissent des évolutions notables, notamment avec l'universitarisation des cursus infirmiers prévue dès la rentrée 2026. Ces réformes visent à rapprocher les différentes formations de santé et à moderniser les parcours professionnels. Ces changements structurels s'inscrivent dans une volonté de valoriser et de structurer durablement ces professions de santé.",
-   "auto": true,
-   "addedAt": "2026-11-18T13:44:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Garder à l'esprit que le paysage des professionnels de santé évolue pour mieux orienter les parents vers les bons interlocuteurs médicaux.",
-    "Connaître ces évolutions institutionnelles permet de comprendre le contexte dans lequel exercent les sages-femmes et soignants qui entourent les familles.",
-    "Rappeler aux parents que les doulas ne se substituent en aucun cas au parcours de soin médical, tout en valorisant le travail des professionnels formés."
+    "Utilise ce type d'initiative pour libérer la parole des mères sur leur vécu de l'allaitement et leur rapport au regard des autres dans l'espace public.",
+    "Soutiens les parents dans leur confiance en eux pour nourrir leur bébé, quel que soit leur choix, en créant un espace d'échange bienveillant et sans jugement.",
+    "Oriente les familles vers des professionnels formés ou des consultantes en lactation en cas de difficultés techniques ou médicales liées à l'allaitement."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3695,6 +3744,27 @@
     "Valider la réalité de la fatigue et du quatrième trimestre de grossesse pour aider les parents à déculpabiliser face à la pression sociale.",
     "Offrir un espace d'écoute sécurisant pour permettre aux mères d'exprimer leur mal-être, souvent tu en consultation médicale.",
     "Rappeler que les doulas n'interviennent pas sur les troubles cliniques et encourager à orienter vers des professionnels de santé en cas de symptômes de dépression post-partum."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-71bdf7b39782",
+   "category": "soc",
+   "priority": false,
+   "title": "« Être sage-femme, ce n’est pas seulement mettre des bébés au monde » : Clara, étudiante sage-femme à l’UVSQ",
+   "source": "Studyrama.com",
+   "date": "20 novembre 2026",
+   "sortDate": "2026-11-20",
+   "url": "https://www.studyrama.com/formations/specialites/sante-medical-paramedical/uvsq-etudes-sage-femme-temoignage",
+   "summary": "Une étudiante en troisième année de sage-femme partage son parcours d'orientation après une première année d'études de santé difficile et sélective. Elle évoque l'importance du tutorat étudiant et la réalité des stages dans le cadre de sa formation à la maïeutique. Son témoignage met en lumière la diversité des vocations et la rigueur du cursus menant au métier de sage-femme.",
+   "auto": true,
+   "addedAt": "2026-12-04T05:49:12+00:00",
+   "pageRead": true,
+   "points": [
+    "Comprenez mieux le parcours exigeant des sages-femmes pour valoriser leur rôle médical essentiel auprès des parents que vous accompagnez.",
+    "Facilitez la collaboration en expliquant aux parents la complémentarité entre votre soutien émotionnel et le suivi clinique rigoureux assuré par les sages-femmes.",
+    "Gardez à l'esprit que les sages-femmes ont une formation médicale poussée, ce qui implique de ne jamais interférer dans leurs décisions ou diagnostics."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4362,69 +4432,6 @@
     "Aborder avec les mères la question de la reprise sportive en post-partum et l'importance d'écouter les besoins de leur corps.",
     "Soutenir les choix d'allaitement des parents en valorisant l'écoute de leur propre rythme et de leurs projets personnels.",
     "Reconnaître qu'aucun conseil médical sur la récupération physique ne relève du rôle de la doula, qui offre un soutien purement émotionnel et pratique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-c48802ca2db8",
-   "category": "soc",
-   "priority": false,
-   "title": "\"On finit par s’abîmer en silence\" : les conseils impertinents de la sage-femme Anna Roy pour enfin prendre du temps pour soi",
-   "source": "La Montagne",
-   "date": "2 novembre 2026",
-   "sortDate": "2026-11-02",
-   "url": "https://www.lamontagne.fr/paris-75000/actualites/on-finit-par-sabimer-en-silence-les-conseils-impertinents-de-la-sage-femme-anna-roy-pour-enfin-prendre-du-temps-pour-soi_15069885/",
-   "summary": "La sage-femme et autrice Anna Roy publie un ouvrage pour encourager les femmes à ne plus banaliser leur fatigue et à cesser de s'effacer au quotidien. Elle y aborde la difficulté de prendre réellement soin de soi face aux nombreuses responsabilités et aux injonctions culpabilisantes de la société.",
-   "auto": true,
-   "addedAt": "2026-11-07T11:36:32+00:00",
-   "pageRead": true,
-   "points": [
-    "Soutenir la parole des mères dans le post-partum en validant leur épuisement physique et émotionnel sans jugement.",
-    "Proposer un espace d'écoute sécurisant pour aider les parents à verbaliser leur charge mentale et leurs besoins de répit.",
-    "Éviter toute injonction paradoxale au bien-être qui ajouterait de la pression, et orienter vers des professionnels de santé si la fatigue devient pathologique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-81495cb41b59",
-   "category": "soc",
-   "priority": false,
-   "title": "Hollywood nous a-t-il menti sur l'accouchement ? Ces scènes de films sont loin de la vraie vie",
-   "source": "Magicmaman",
-   "date": "1 novembre 2026",
-   "sortDate": "2026-11-01",
-   "url": "https://www.magicmaman.com/hollywood-nous-a-t-il-menti-sur-l-accouchement-ces-scenes-de-films-sont-loin-de-la-vraie-vie,3787384.asp",
-   "summary": "Les fictions hollywoodiennes dépeignent souvent l'accouchement comme un événement soudain, ultra-rapide et chaotique marqué par la panique. En réalité, le travail est généralement plus progressif et dure plusieurs heures, tandis que la perte des eaux n'annonce pas toujours un départ imminent en maternité. Ces représentations médiatiques peuvent générer des attentes erronées et de l'anxiété chez les futurs parents.",
-   "auto": true,
-   "addedAt": "2026-11-01T11:44:59+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez les représentations des films avec les parents pour les aider à verbaliser leurs peurs et à déconstruire les mythes liés à la vitesse ou à la douleur de l'accouchement.",
-    "Rappelez aux parents que la physiologie du travail demande du temps et que chaque naissance suit son propre rythme, loin des urgences cinématographiques.",
-    "Renvoyez systématiquement les parents vers leur sage-femme ou leur obstétricien pour toute question médicale concernant la gestion de la perte des eaux et le début réel du travail."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-39bd58ece7bc",
-   "category": "soc",
-   "priority": false,
-   "title": "Morbihan : cette commune accueillera prochainement un salon entièrement dédié à la parentalité et à la périnatalité",
-   "source": "Actu.fr",
-   "date": "31 octobre 2026",
-   "sortDate": "2026-10-31",
-   "url": "https://actu.fr/bretagne/vannes_56260/morbihan-cette-commune-accueillera-prochainement-un-salon-entierement-dedie-a-la-parentalite-et-a-la-perinatalite_64996257.html",
-   "summary": "Une commune du Morbihan accueillera prochainement un salon dédié à la parentalité et à la périnatalité, organisé par des associations locales. Cet évènement gratuit proposera aux familles des conférences, des ateliers pratiques et des temps d'échange autour de thématiques variées comme le sommeil, le portage ou l'accouchement. Il vise à rassembler les parents et les professionnels de terrain pour favoriser le lien et l'information.",
-   "auto": true,
-   "addedAt": "2026-11-01T11:44:59+00:00",
-   "pageRead": true,
-   "points": [
-    "Repérez ce type d'événement local pour tisser un réseau avec d'autres professionnels de la périnatalité et orienter les parents vers des ressources de proximité.",
-    "Suggérez aux parents accompagnés de participer à des ateliers pratiques pour consolider leur confiance dans les gestes du quotidien avec leur nouveau-né.",
-    "Rappelez que ces salons proposent des espaces d'information et de soutien, tout en maintenant une distinction claire avec les consultations et les suivis de santé obligatoires."
    ],
    "summaryAI": true,
    "enriched": true
