@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:49:12+00:00",
+ "updatedAt": "2026-12-05T14:07:06+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "15 page(s) d'articles lue(s)",
-  "IA : 15 article(s) résumé(s) et commenté(s)"
+  "18 page(s) d'articles lue(s)",
+  "IA : 18 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -294,7 +294,10 @@
   "a-9364360be977": "2026-12-03",
   "a-c99dbddc8ddb": "2026-12-03",
   "a-6baecc719eb8": "2026-12-02",
-  "a-afd332489d4f": "2026-11-30"
+  "a-afd332489d4f": "2026-11-30",
+  "a-46ef03e68a85": "2026-12-04",
+  "a-8eaafe000888": "2026-11-30",
+  "a-3e15500e11aa": "2026-11-22"
  },
  "articles": [
   {
@@ -678,6 +681,68 @@
    "enriched": true
   },
   {
+   "id": "a-c2628fbcc6ab",
+   "category": "sci",
+   "priority": false,
+   "title": "Test du cytomégalovirus pendant la grossesse : les 3 seules situations où la Sécu le rembourse",
+   "source": "Selectra",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://selectra.info/assurance/actualites/marche/grossesse-test-cmv-14-semaines-non-rembourse",
+   "summary": "En France, la sérologie du cytomégalovirus (CMV) chez la femme enceinte sans symptôme n'est pas remboursée par l'Assurance maladie, malgré les recommandations de la Haute Autorité de santé avant 14 semaines d'aménorrhée. Le remboursement reste conditionné à la suspicion d'une infection récente, à des signes cliniques ou à des anomalies échographiques. Cette infection étant le plus souvent asymptomatique chez la mère, de nombreuses expositions ne sont pas détectées malgré les risques pour le fœtus.",
+   "auto": true,
+   "addedAt": "2026-12-05T14:07:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents sur l'existence et la prévention du CMV sans générer d'angoisse inutile, tout en expliquant les règles actuelles de remboursement des tests.",
+    "Rappeler aux futures mères les mesures d'hygiène préventives de base, surtout si elles ont déjà de jeunes enfants ou travaillent auprès d'eux.",
+    "Ne pas se substituer au corps médical pour l'interprétation des sérologies et orienter les parents vers leur sage-femme ou leur médecin pour toute question biologique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-e1e4966c6a26",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse : le vapotage passif dangereux pour le bébé ?",
+   "source": "Pourquoi Docteur",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56472-Grossesse-vapotage-passif-dangereux-le-bebe",
+   "summary": "Une étude menée sur des rongeurs montre que l'exposition passive aux résidus de cigarettes électroniques, même sans nicotine, avant, pendant la grossesse et durant l'allaitement modifie la structure et la fonction pulmonaires des petits. Les chercheurs soulignent que l'impact varie également selon la puissance des appareils utilisés. Cette recherche met en garde contre les dangers potentiels du vapotage passif pour le fœtus et le nouveau-né.",
+   "auto": true,
+   "addedAt": "2026-12-05T14:07:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder la question de la qualité de l'air intérieur et du vapotage de manière bienveillante et sans jugement lors des discussions sur l'environnement de bébé.",
+    "Sensibiliser les parents et leur entourage sur l'impact de toutes les formes de fumée ou de vapeur résiduelle dans les espaces de vie du nourrisson.",
+    "Orienter les parents vers des professionnels de santé qualifiés en tabacologie ou en périnatalité s'ils souhaitent de l'aide pour réduire ou arrêter le vapotage."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-9932d33ddccc",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse : ce petit muscle abdominal méconnu pourrait jouer un rôle dans le diastasis",
+   "source": "Doctissimo",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/grossesse-ce-petit-muscle-abdominal-meconnu-pourrait-jouer-un-role-dans-le-diastasis-836663.htm",
+   "summary": "Des recherches anatomiques récentes se sont penchées sur le rôle du muscle pyramidal et son impact sur la rigidité de la ligne blanche abdominale chez des volontaires sains. Les auteurs soulignent toutefois qu'aucune étude n'a été menée sur des femmes enceintes et qu'aucun effet préventif sur le diastasis ou la récupération post-partum n'est démontré.",
+   "auto": true,
+   "addedAt": "2026-12-05T14:07:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Rester très prudente face aux nouvelles découvertes anatomiques et éviter de promettre des effets miracles sur le diastasis ou la prévention en post-partum.",
+    "Rappeler aux parents que les changements de la paroi abdominale pendant la grossesse sont complexes et que la physiologie ne se résume pas à un seul muscle."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-b74750fb70d3",
    "category": "sci",
    "priority": false,
@@ -694,6 +759,27 @@
     "Transmets l'information officielle sur l'absence de risque zéro avec l'alcool de manière bienveillante et sans culpabilisation.",
     "Soutiens les parents dans l'adoption d'un mode de vie protecteur pour le fœtus tout au long de la grossesse.",
     "oriente vers le corps médical ou des structures spécialisées en cas de difficulté avec l'addiction à l'alcool."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-751af9f59762",
+   "category": "sci",
+   "priority": false,
+   "title": "Aider les enfants prématurés à bien grandir",
+   "source": "| LeHavre.fr",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "http://lehavre.fr/actualites/toutes-les-actualites/aider-les-enfants-prematures-bien-grandir",
+   "summary": "La prématurité touche de nombreux nouveau-nés en France et constitue désormais un enjeu de santé publique mondialement reconnu. Le témoignage d'une mère et bénévole met en lumière la violence du parcours en milieu hypermédicalisé et la profonde solitude ressentie par les familles une fois de retour à la maison.",
+   "auto": true,
+   "addedAt": "2026-12-05T14:07:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Prends conscience de la détresse psychologique spécifique vécue par les parents d'enfants prématurés pour adapter ton écoute en post-partum.",
+    "Oriente les familles concernées vers des associations spécialisées comme SOS Préma pour briser leur isolement après la sortie de l'hôpital.",
+    "Ne pose aucun diagnostic sur le développement du bébé prématuré et renvoie systématiquement vers l'équipe médicale de suivi."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1850,82 +1936,83 @@
    "enriched": true
   },
   {
-   "id": "a-ef343a1708e9",
-   "category": "sci",
+   "id": "a-47ec3730403f",
+   "category": "pol",
    "priority": false,
-   "title": "Foie gras enceinte : peut-on en manger sans risque ?",
-   "source": "Qare",
-   "date": "14 novembre 2026",
-   "sortDate": "2026-11-14",
-   "url": "https://www.qare.fr/blog/foie-gras-enceinte/",
-   "summary": "Il est recommandé d'éviter le foie gras pendant la grossesse en raison des risques de listériose et des apports excessifs en vitamine A. Les risques varient selon le type de préparation, les conditions de conservation et le mode de fabrication, comme le distingue la différence entre conserve stérilisée et produit mi-cuit.",
+   "title": "Congé supplémentaire de naissance : il faut le débuter avant le 1er avril 2027",
+   "source": "Stéphane Larue News",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://stephanelarue.com/conge-supplementaire-de-naissance-il-faut-le-debuter-avant-le-1er-avril-2027/",
+   "summary": "Un congé supplémentaire de naissance a été instauré pour les enfants nés ou adoptés depuis le 1er janvier 2026, s'ajoutant aux congés de maternité, de paternité ou d'adoption. Pour les enfants nés entre janvier et juin 2026, ce congé doit impérativement débuter avant le 1er avril 2027. Il est ouvert à divers statuts professionnels sous conditions d'affiliation et offre une indemnisation journalière dégressive sur deux mois.",
    "auto": true,
-   "addedAt": "2026-11-14T11:59:17+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Abordez l'alimentation de fête de manière bienveillante en informant les parents sur les précautions liées à la listériose et à la vitamine A sans culpabilisation.",
-    "Rappelez que vous ne posez pas de diagnostic et renvoyez systématiquement vers le corps médical pour toute question sur un aliment consommé par mégarde.",
-    "Aidez les parents à comprendre la différence entre les modes de conservation pour anticiper leurs repas sereinement."
+    "Partager cette information administrative avec les couples pour qu'ils puissent anticiper l'organisation de leur post-partum et l'impact financier de ce congé.",
+    "Encourager les parents à vérifier rapidement leurs droits auprès des organismes sociaux afin de respecter les dates limites de mise en place.",
+    "Accompagner les parents dans la réflexion globale sur leur équilibre familial et la reprise du travail, sans intervenir sur les démarches administratives ou légales elles-mêmes."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-8ed16333de38",
-   "category": "sci",
+   "id": "a-50da7616b001",
+   "category": "pol",
    "priority": false,
-   "title": "Clermont-Ferrand (63)",
-   "source": "UNSSF (sages-femmes)",
-   "date": "13 novembre 2026",
-   "sortDate": "2026-11-13",
-   "url": "https://unssf.org/2026/11/13/clermont-ferrand-63/?utm_source=rss&utm_medium=rss&utm_campaign=clermont-ferrand-63",
-   "summary": "Une étudiante en cinquième année de sage-femme à Clermont-Ferrand réalise un mémoire de fin d'études sur l'utilisation et les connaissances des professionnels concernant les probiotiques en gynécologie-obstétrique. Elle propose un questionnaire en ligne anonyme pour recueillir des contributions et enrichir sa recherche.",
+   "title": "Congé supplémentaire de naissance, un progrès historique qui en appelle d’autres",
+   "source": "Le SAF",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://lesaf.org/conge-supplementaire-de-naissance-un-progres-historique-qui-en-appelle-dautres/",
+   "summary": "Un syndicat professionnel d'avocats salue l'adoption d'un rapport sur le congé supplémentaire de naissance et met en place un mécanisme de solidarité pour maintenir une partie des revenus de ses membres. Le texte souligne l'insuffisance des indemnités étatiques actuelles et plaide pour une meilleure prise en charge de la parentalité et de l'égalité au sein des couples.",
    "auto": true,
-   "addedAt": "2026-11-14T11:59:17+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Tu peux consulter ces travaux de recherche pour enrichir ta culture générale sur l'utilisation des probiotiques en période périnatale.",
-    "Rappelle aux parents que la prescription ou le conseil sur les probiotiques relèvent strictement des professionnels de santé qualifiés."
+    "Aborder la question financière et les congés parentaux avec les futurs parents pour les aider anticiper la réalité administrative et budgétaire de l'arrivée de l'enfant.",
+    "Soutenir la réflexion du couple autour de l'égalité et de la répartition des rôles dès le post-partum, en tenant compte de leurs contraintes professionnelles respectives."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-ef95e871283f",
-   "category": "sci",
+   "id": "a-07bd67b2adaa",
+   "category": "pol",
    "priority": false,
-   "title": "Infertilité inexpliquée : près de 3 couples sur 4 ont réussi à avoir un bébé après deux ans de parcours de PMA, selon une étude",
-   "source": "Parents.fr",
-   "date": "13 novembre 2026",
-   "sortDate": "2026-11-13",
-   "url": "https://www.parents.fr/actualites/envie-de-bebe/infertilite-inexpliquee-pres-de-3-couples-sur-4-ont-reussi-a-avoir-un-bebe-apres-deux-ans-de-parcours-de-pma-selon-une-etude-1159465",
-   "summary": "Une étude récente menée en Nouvelle-Zélande montre que près de 70 % des couples souffrant d'infertilité inexpliquée réussissent à avoir un enfant après un parcours de PMA, que l'on commence par des inséminations artificielles ou directement par une FIV. Bien que le taux de réussite immédiat soit plus élevé dès la première tentative avec la FIV, les chances cumulées sur plusieurs essais restent comparables entre les deux méthodes.",
+   "title": "\"Il faut des garanties\" : la députée Mélanie Thomin interpelle l'État après la suspension des accouchements à Landerneau",
+   "source": "ici.fr",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://www.ici.fr/bretagne/finistere-29/landerneau/il-faut-des-garanties-la-deputee-melanie-thomin-interpelle-l-etat-apres-la-suspension-des-accouchements-a-landerneau-5605084",
+   "summary": "La maternité de Landerneau fait face à une suspension temporaire de ses accouchements en raison d'une pénurie de médecins réanimateurs pédiatriques au CHU de Brest. Des élus locaux interpellent l'État pour obtenir des garanties sur la réouverture du service et s'inquiètent d'une possible fermeture définitive liée aux tensions sur les ressources humaines de l'hôpital public.",
    "auto": true,
-   "addedAt": "2026-11-14T11:59:17+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Utilise ces informations pour offrir une écoute empathique aux couples traversant un parcours de PMA long et émotionnellement éprouvant.",
-    "Garde à l'esprit que tu ne poses aucun diagnostic médical et n'interviens pas sur les choix des protocoles de fertilité, qui appartiennent aux équipes médicales."
+    "Aider les parents suivis dans des maternités de proximité à élaborer un plan de naissance modulable qui intègre l'éventualité d'un transfert vers une autre structure.",
+    "Offrir un espace de parole sécurisant pour apaiser l'anxiété que peuvent générer l'incertitude des plannings hospitaliers et la fermeture des structures locales."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-7ccb86eea4a8",
-   "category": "sci",
+   "id": "a-a1bd91675512",
+   "category": "pol",
    "priority": false,
-   "title": "Accouchements plus sûrs : l’UNFPA aux côtés du Togo",
-   "source": "République Togolaise",
-   "date": "13 novembre 2026",
-   "sortDate": "2026-11-13",
-   "url": "https://www.republicoftogo.com/toutes-les-rubriques/sante/accouchements-plus-surs-l-unfpa-aux-cotes-du-togo",
-   "summary": "Le Togo s'associe au Fonds des Nations unies pour la population pour réduire sa mortalité maternelle d'ici 2030 à travers la rénovation des structures sanitaires et la formation des sages-femmes. Une attention particulière est portée sur la prévention et la prise en charge des hémorragies du post-partum ainsi que sur la promotion d'un accouchement humanisé.",
+   "title": "Présidentielle 2027 : que proposent Attal, Philippe, Glucksmann et Mélenchon pour les médecins et les maternités ?",
+   "source": "Whatsupdoc-lemag.fr",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://www.whatsupdoc-lemag.fr/article/presidentielle-2027-que-proposent-attal-philippe-glucksmann-et-melenchon-pour-les-medecins",
+   "summary": "Plusieurs représentants politiques ont débattu au congrès Pari(s) Santé femmes des enjeux liés à la fermeture des petites maternités, à la pénurie de personnel et à la répartition territoriale des soins. Les discussions abordent la nécessité de garantir la sécurité des patientes lors des transferts en cas de complication et d'encourager le développement des structures physiologiques comme les maisons de naissance.",
    "auto": true,
-   "addedAt": "2026-11-14T11:59:17+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Inspire-toi des démarches d'accouchement humanisé pour valoriser le respect du physiologisque et le bien-être émotionnel des parents.",
-    "R rappelle que la prévention et la gestion des complications médicales graves comme les hémorragies relèvent exclusivement du personnel soignant."
+    "Informe-toi sur la carte des maternités de ta région pour savoir quels établissements ferment ou se regroupent, afin de rassurer au mieux les parents sur leurs options de lieu de naissance.",
+    "Rappelle aux parents que le choix du lieu de naissance dépend de critères de sécurité médicale stricts évalués par les professionnels de santé.",
+    "Concentre ton rôle sur l'accompagnement émotionnel et la préparation psychologique, sans intervenir dans les décisions d'organisation sanitaire ou politique."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2619,6 +2706,27 @@
    "enriched": true
   },
   {
+   "id": "a-81532a0266c4",
+   "category": "pol",
+   "priority": false,
+   "title": "Lorraine. Juste avant son terme, Marine apprend que sa maternité suspend les accouchements : \"J'ai beaucoup pleuré\"",
+   "source": "Actu.fr",
+   "date": "24 novembre 2026",
+   "sortDate": "2026-11-24",
+   "url": "https://actu.fr/societe/lorraine-juste-avant-son-terme-marine-apprend-que-sa-maternite-suspend-les-accouchements-j-ai-beaucoup-pleure_65090415.html",
+   "summary": "Une femme enceinte a dû faire face au stress de la fermeture temporaire de sa maternité de proximité juste avant son terme, l'obligeant à accoucher dans un hôpital situé à quarante minutes de chez elle. Cet événement illustre l'impact psychologique des difficultés d'organisation des services de soins périnataux sur les futures mères.",
+   "auto": true,
+   "addedAt": "2026-12-05T14:07:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents la question des plans de naissance alternatifs en cas d'imprévu logistique ou de fermeture de structure.",
+    "Offrir un espace d'écoute sécurisant pour libérer la parole autour de l'anxiété liée au trajet et au changement de lieu d'accouchement.",
+    "R rappeler aux parents que la gestion médicale du lieu de naissance relève strictement des professionnels de santé et des hôpitaux."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-3a1a2ec7ff66",
    "category": "pol",
    "priority": false,
@@ -3078,106 +3186,105 @@
    "enriched": true
   },
   {
-   "id": "a-ed22c064e977",
-   "category": "pol",
+   "id": "a-1c087f8785af",
+   "category": "soc",
    "priority": false,
-   "title": "infos citoyennes - De Maripasoula à Cayenne, des médiatrices autour des femmes enceintes",
-   "source": "Blada.com",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://www.blada.com/boite-aux-lettres/infos-citoyennes/19223-De_Maripasoula_a_Cayenne_des_mediatrices_autour_des_femmes_enceintes.htm",
-   "summary": "La mise en place de la gouvernance de la Stratégie régionale de médiation en santé en Guyane intègre des femmes relais pour soutenir les femmes enceintes éloignées du parcours de soins. Ces médiatrices facilitent le lien entre les patientes, leur famille et l'hôpital de proximité ou le pôle mère-enfant. Cet accompagnement permet de rassurer les futures mères et de maintenir un lien de confiance lors de leur transfert vers les structures de naissance.",
+   "title": "Fermeture de la maternité de Mont-Saint-Martin : 27 postes supprimés en Meurthe-et-Moselle",
+   "source": "Seven Radio",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://sevenradio.fr/2026/12/05/fermeture-de-la-maternite-de-mont-saint-martin-27-postes-supprimes-en-meurthe-et-moselle/",
+   "summary": "Le service obstétrique de l'établissement de santé de Mont-Saint-Martin, en Meurthe-et-Moselle, ferme définitivement ses portes pour les naissances en raison de difficultés de recrutement médical et d'un volume insuffisant. Un plan social entraîne la suppression de vingt-sept postes au sein de la structure. Un centre périnatal de proximité doit ouvrir en janvier pour assurer le suivi des grossesses, tandis que les accouchements devront être réalisés dans d'autres hôpitaux.",
    "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "S'inspirer de cette démarche de lien et d'écoute active pour rassurer les parents isolés ou éloignés de leurs repères habituels.",
-    "Valoriser l'importance du réseau et de l'entraide entre parents pour briser l'isolement pendant la période périnatale.",
-    "Maintenir une posture de relais et de pont relationnel sans se substituer au personnel médical ou institutionnel."
+    "Être à l'écoute de l'anxiété des parents face à la fermeture de leur maternité de proximité et aux changements de parcours de soins que cela implique.",
+    "Aider les parents à se tourner vers les professionnels médicaux ou les structures de remplacement disponibles pour sécuriser leur fin de grossesse et leur projet de naissance.",
+    "Maintenir une posture de soutien émotionnel neutre sans prendre parti dans les débats syndicaux ou politiques locaux liés à la restructuration des soins."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-e612f300e3e1",
-   "category": "pol",
+   "id": "a-dc4985ca8814",
+   "category": "soc",
    "priority": false,
-   "title": "INFO NR. Après cinquante ans d’activité, la maternité du Fief de Grimoire à Poitiers fermera au début du mois de septembre 2027",
-   "source": "lanouvellerepublique.fr",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://www.lanouvellerepublique.fr/poitiers/info-nr-apres-cinquante-ans-d-activite-la-maternite-du-fief-de-grimoire-a-poitiers-fermera-au-debut-du-mois-de-septembre-2027-1795118347",
-   "summary": "La maternité du Fief de Grimoire à Poitiers arrêtera son activité en septembre 2027 en raison d'un projet de réorganisation des cliniques Elsan et de la création d'un nouveau pôle de santé prévu pour 2028. Cette décision entraîne une réduction du nombre de maternités disponibles sur le département de la Vienne.",
+   "title": "\"Les accouchements s'arrêteront le 12 décembre\" : une maternité ferme, 27 postes supprimés",
+   "source": "France 3 Régions",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/les-accouchements-s-arreteront-le-12-decembre-une-maternite-ferme-27-postes-supprimes-3461306.html",
+   "summary": "La maternité de Mont-Saint-Martin, en Meurthe-et-Moselle, arrêtera les accouchements en décembre 2026 en raison d'un manque d'obstétriciens et d'un nombre de naissances inférieur au seuil réglementaire de trois cents par an. Malgré la mobilisation des équipes et des élus locaux, cette décision de fermeture s'accompagne d'un plan social menaçant vingt-sept postes. Les patientes devront désormais se diriger vers d'autres maternités de la région pour accoucher.",
    "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Sois attentive aux inquiétudes des parents face à la diminution du nombre de structures de naissance dans la région et offre un espace d'écoute sécurisant pour exprimer leurs craintes.",
-    "Informe-toi sur la carte des maternités locales pour orienter au mieux les familles vers les structures restantes et anticiper leurs trajets.",
-    "Garde à l'esprit que tu ne gères pas les aspects logistiques ou médicaux des fermetures d'établissements, ton rôle se limitant au soutien émotionnel des parents impactés."
+    "Offrir un espace d'écoute sécurisant aux femmes enceintes impactées par la réorganisation des urgences et des naissances dans leur secteur.",
+    "Inviter les parents à anticiper leur trajet vers la nouvelle maternité de recours pour se sentir plus confiants le jour J.",
+    "R rappeler clairement aux familles que le choix de la structure d'accouchement relève strictement d'une décision médicale et logistique de sécurité."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-71f6f17f3490",
-   "category": "pol",
+   "id": "a-1fb5ad277b37",
+   "category": "soc",
    "priority": false,
-   "title": "Corrèze : la fermeture de la maternité d'Ussel pourrait entraîner celle de la chirurgie, alerte la CGT",
-   "source": "La Montagne",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://www.lamontagne.fr/ussel-19200/actualites/correze-la-fermeture-de-la-maternite-d-ussel-pourrait-entrainer-celle-de-la-chirurgie-alerte-la-cgt_15086555/",
-   "summary": "Un syndicat professionnel alerte sur la menace de fermeture de la maternité d'Ussel en Corrèze, liée à un projet de centralisation des soins au sein d'un pôle mère-enfant à Brive. Cette situation suscite des inquiétudes locales quant à l'avenir de l'accès aux soins et à l'attractivité du territoire.",
+   "title": "Documentaire — Élégie pour Les Lilas",
+   "source": "Public Sénat",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://www.publicsenat.fr/emission/documentaire/elegie-pour-les-lilas-e0",
+   "summary": "Ce documentaire retrace l'histoire et la fermeture définitive de la Maternité des Lilas, reconnue pour son rôle pionnier dans la démédicalisation de l'accouchement en France. Il met en lumière l'opposition entre les difficultés financières et administratives d'une part, et l'humain, la douceur et l'accompagnement de terrain d'autre part.",
    "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Entends l'anxiété que peuvent ressentir les parents vivant en zone rurale face à l'éloignement progressif des structures de soins périnataux.",
-    "Encourage les familles que tu accompagnes à anticiper leur plan de naissance et leurs options de transport vers la maternité de recours.",
-    "Ne prends pas position dans le débat syndical ou politique, mais aide les parents à verbaliser leurs craintes concernant la sécurité de leur parcours."
+    "Discuter avec les parents de leurs représentations de la physiologie et de leur lieu de naissance idéal, en tenant compte des réalités actuelles du réseau de soin.",
+    "Valoriser l'importance de la présence, de l'écoute et du soutien émotionnel, qui restent au cœur de l'accompagnement périnatal malgré les contraintes institutionnelles."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-430a6fa55018",
-   "category": "pol",
+   "id": "a-a00887d34ff3",
+   "category": "soc",
    "priority": false,
-   "title": "[DOSSIER 4/5] 5 ans de la loi PMA pour toutes : La congélation des ovocytes",
-   "source": "RCI",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://rci.fm/martinique/infos/Sante/DOSSIER-45-5-ans-de-la-loi-PMA-pour-toutes-La-congelation-des-ovocytes",
-   "summary": "La loi ouvrant la PMA à toutes les femmes permet également la congélation des ovocytes, notamment pour des raisons médicales comme l'endométriose ou à titre préventif. Les délais d'accès et les conditions de prise en charge peuvent varier selon les centres et les territoires en raison d'une forte demande. Des spécialistes soulignent l'intérêt d'une démarche proactive pour la préservation de la fertilité en fonction de l'âge et de la situation personnelle.",
+   "title": "Accoucher à 30 ans et le parcours poignant de la mère | Showdown 2",
+   "source": "Vietnam.vn",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://www.vietnam.vn/fr/bien-co-sinh-no-o-tuoi-30-va-hanh-trinh-manh-me-cua-nguoi-me-tranh-tai-do-suc-2",
+   "summary": "Une mère a partagé son témoignage émouvant concernant l'hémorragie du post-partum grave qu'elle a subie lors de son premier accouchement à l'âge de 30 ans. Elle souligne l'angoisse vécue par toute la famille face à cette urgence vitale ainsi que le rôle essentiel du soutien de ses proches pour surmonter cette épreuve.",
    "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Informer les personnes concernées sur l'existence légale de la congélation préventive des ovocytes et de ses conditions d'accès.",
-    "Accueillir avec écoute les questionnements liés à l'horloge biologique et aux parcours de fertilité complexes.",
-    "Orienter systématiquement vers des professionnels de santé ou des centres spécialisés pour toute question relative aux examens et aux techniques médicales."
+    "Utilise ce type de témoignage pour comprendre la violence psychologique que peut représenter une complication médicale imprévue en post-partum.",
+    "Sois attentive aux signes de stress post-traumatique ou d'anxiété chez les parents ayant vécu une urgence médicale et propose-leur un espace d'écoute bienveillant.",
+    "Rappelle toujours que la gestion des urgences et des complications post-partum relève strictement du corps médical et que ton rôle se limite au soutien émotionnel."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-102b2ad53841",
-   "category": "pol",
+   "id": "a-d51fc2c414fa",
+   "category": "soc",
    "priority": false,
-   "title": "À Versailles, l’ARS laisse la maternité de Meulan-Les Mureaux dans l’incertitude",
-   "source": "La Gazette en Yvelines",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://tr78.fr/2026/11/20/a-versailles-lars-laisse-la-maternite-de-meulan-les-mureaux-dans-lincertitude/",
-   "summary": "L'Agence Régionale de Santé a reçu une délégation concernant le CHIMM et écarte une fermeture immédiate, tout en envisageant de transformer la maternité en centre de périnatalité sans accouchements. Les femmes enceintes pourraient ainsi y être suivies avant et après la naissance, mais devraient accoucher ailleurs.",
+   "title": "Allaitement au travail : heure quotidienne, local dédié et protection contre le licenciement",
+   "source": "Hassan KOHEN",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://kohenavocats.com/allaitement-travail-heure-quotidienne-local-protection-licenciement/",
+   "summary": "Un article juridique rappelle les droits des salariées qui allaitent pendant leur première année de travail, incluant une heure quotidienne dédiée, la mise à disposition de locaux adaptés et une protection contre le licenciement. Ces dispositions visent à concilier la poursuite de l'allaitement et l'activité professionnelle.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
+   "addedAt": "2026-12-05T14:07:06+00:00",
    "pageRead": true,
    "points": [
-    "Aider les parents à anticiper les changements logistiques si leur maternité de proximité ne pratique plus les accouchements.",
-    "Accompagner l'émotion et le deuil potentiel d'un projet de naissance de proximité lors des entretiens prénataux.",
-    "Clarifier la différence entre le suivi global (médical et non médical) et la gestion des naissances en milieu hospitalier."
+    "Informe les parents sur l'existence de ces droits légaux afin de les aider à anticiper la reprise du travail en lien avec l'allaitement.",
+    "Orionte les mères vers des professionnels du droit ou des structures spécialisées lorsqu'elles rencontrent des difficultés avec leur employeur au sujet de l'allaitement.",
+    "Ne donne aucun conseil juridique précis et rappelle que tu partages seulement des informations générales d'ordre pratique."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3660,6 +3767,27 @@
     "Repérer les structures pluridisciplinaires locales pour orienter les parents vers des professionnels de santé adaptés.",
     "Comprendre l'offre de soins et de bien-être disponible autour de la grossesse pour mieux informer les familles sur leurs options.",
     "Maintenir une posture d'accompagnement non médical en orientant clairement vers les sages-femmes et thérapeutes du réseau selon les besoins."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-2b9423324301",
+   "category": "soc",
+   "priority": false,
+   "title": "Enceinte de 8 mois, elle finit le marathon de New York en 4 h 06",
+   "source": "u-Trail",
+   "date": "23 novembre 2026",
+   "sortDate": "2026-11-23",
+   "url": "https://www2.u-trail.com/enceinte-de-8-mois-elle-finit-le-marathon-de-new-york-en-4-h-06/",
+   "summary": "Une femme enceinte de trente-quatre semaines a achevé le marathon de New York avec l'accord de son médecin, suscitant de vives réactions partagées entre admiration et inquiétude sur les réseaux sociaux. Cet événement met en lumière les débats sociétaux concernant la pratique sportive intense pendant la grossesse et les jugements extérieurs portés sur les choix des futures mères.",
+   "auto": true,
+   "addedAt": "2026-12-05T14:07:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Discuter sans jugement des représentations sociales autour du corps des femmes enceintes et de la pratique sportive.",
+    "Soutenir les parents face à la pression et aux injonctions contradictoires de l'entourage ou des réseaux sociaux concernant la grossesse.",
+    "Roujours rappeler que la validation médicale est indispensable pour toute activité physique intense et ne jamais se substituer à l'avis d'un médecin."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4308,130 +4436,6 @@
     "S'appuyer sur des initiatives culturelles ou artistiques pour valoriser l'allaitement maternel dans les discussions avec les parents.",
     "Reconnaître le rôle des associations de soutien dans la valorisation et la normalisation de l'allaitement dans l'espace public.",
     "Garder à l'esprit que la promotion de l'allaitement relève du soutien social et informel, en dehors de toute prescription médicale."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-8344ae2d2943",
-   "category": "soc",
-   "priority": false,
-   "title": "La Poste Tunisienne lance un nouveau timbre dédié à l’allaitement maternel dès demain",
-   "source": "Tuniscope",
-   "date": "4 novembre 2026",
-   "sortDate": "2026-11-04",
-   "url": "https://www.tuniscope.com/article/443932/actualites/tunisie/la-poste-tunisienne-542011",
-   "summary": "La Poste Tunisienne émet un timbre-poste pour marquer la Semaine mondiale de l'allaitement maternel. Cette initiative vise à sensibiliser le grand public aux bienfaits de l'allaitement pour la santé de la mère et du nourrisson.",
-   "auto": true,
-   "addedAt": "2026-11-04T12:51:29+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez utiliser cette actualité pour ouvrir le dialogue sur la place de l'allaitement dans l'espace public et la valorisation de sa pratique.",
-    "Profitez de ce type d'événement pour rappeler aux parents les sources d'information officielles et le soutien non médical disponible autour de l'allaitement."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a1a92acf2165",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement maternel : la Poste tunisienne émet un nouveau timbre-poste",
-   "source": "Le Temps News",
-   "date": "4 novembre 2026",
-   "sortDate": "2026-11-04",
-   "url": "https://letemps.news/2026/11/04/allaitement-maternel-la-poste-tunisienne-emet-un-nouveau-timbre-poste/",
-   "summary": "La Poste tunisienne émet un nouveau timbre-poste à l'occasion de la semaine mondiale de l'allaitement maternel. Cette initiative vise à sensibiliser le grand public aux bienfaits de l'allaitement pour la santé de la mère et de l'enfant.",
-   "auto": true,
-   "addedAt": "2026-11-05T12:59:33+00:00",
-   "pageRead": true,
-   "points": [
-    "S'appuyer sur des initiatives culturelles ou symboliques pour ouvrir le dialogue sur l'alimentation des nourrissons sans pression.",
-    "Offrir une écoute bienveillante et non jugeante sur les choix d'alimentation des parents, qu'ils optent pour l'allaitement ou non."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-65efcb28d4fb",
-   "category": "soc",
-   "priority": false,
-   "title": "Bébé surprise, une comédie originale sur la maternité, arrive sur Netflix",
-   "source": "Magicmaman",
-   "date": "3 novembre 2026",
-   "sortDate": "2026-11-03",
-   "url": "https://www.magicmaman.com/bebe-surprise-une-comedie-originale-sur-la-maternite-arrive-sur-netflix,3781694.asp",
-   "summary": "Une nouvelle comédie américaine sortie sur Netflix met en scène le parcours de deux amies aux modes de vie très différents, confrontées aux défis de la parentalité. Le film aborde notamment la question de la dépression post-partum à travers le vécu des personnages.",
-   "auto": true,
-   "addedAt": "2026-11-04T12:51:29+00:00",
-   "pageRead": true,
-   "points": [
-    "Utiliser la fiction ou les représentations culturelles comme support pour ouvrir la discussion sur les réalités parfois difficiles de la maternité.",
-    "Accueillir la parole des parents sur le post-partum en ayant à l'esprit que les bouleversements psychologiques touchent aussi l'entourage et l'amitié.",
-    "Orienter sans tarder vers un professionnel de santé qualifié dès l'apparition de signes évocateurs d'une dépression post-partum, hors du champ de l'accompagnement non médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-db14237832c2",
-   "category": "soc",
-   "priority": false,
-   "title": "Maternité de Guingamp : six mois de fermeture supplémentaires, vers une fermeture définitive ?",
-   "source": "Le Quotidien du Médecin",
-   "date": "3 novembre 2026",
-   "sortDate": "2026-11-03",
-   "url": "https://www.lequotidiendumedecin.fr/specialites/gynecologie-obstetrique/maternite-de-guingamp-six-mois-de-fermeture-supplementaires-vers-une-fermeture-definitive",
-   "summary": "La maternité de Guingamp voit son activité suspendue pour une nouvelle période de six mois en raison d'une pénurie durable de personnel médical et maïeutique. Bien que la direction envisage une fermeture définitive, les oppositions locales continuent de retarder la décision finale des autorités de tutelle.",
-   "auto": true,
-   "addedAt": "2026-11-04T12:51:29+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter avec les parents de leur lieu de naissance et de leurs options de repli en cas de modification de l'offre de soins locale.",
-    "Offrir un espace d'écoute sécurisant pour exprimer l'anxiété liée aux fermetures de structures et à la réorganisation des parcours de soins.",
-    "Laisser l'entière responsabilité des choix médicaux et des orientations d'urgence aux équipes de santé et aux autorités compétentes."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-d005ad884354",
-   "category": "soc",
-   "priority": false,
-   "title": "Affaire Conclue : Aurore Morisse en plein allaitement, \"première au bar, première servie\", sa petite fille est née et elle \"adore le chiffre 5 visiblement\"",
-   "source": "Télé Star",
-   "date": "3 novembre 2026",
-   "sortDate": "2026-11-03",
-   "url": "https://www.telestar.fr/actu_tv/affaire-conclue-aurore-morisse-en-plein-allaitement-premiere-au-bar-premiere-servie-sa-petite-fille-est-nee-et-elle-adore-le-chiffre-5-visiblement-1790747",
-   "summary": "Une personnalité publique a partagé sur les réseaux sociaux l'heureux événement de la naissance de son premier enfant, illustré par des images d'elle en plein allaitement. Elle aborde avec humour et légèreté la réalité des nuits hachées et la fatigue inhérente aux premiers jours de vie du bébé.",
-   "auto": true,
-   "addedAt": "2026-11-04T12:51:29+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder la question de la fatigue parentale et des nuits hachées avec décontraction pour libérer la parole des jeunes parents.",
-    "Soutenir le démarrage de l'allaitement en valorisant les moments partagés tout en accueillant la réalité des difficultés physiques.",
-    "Éviter de comparer le vécu des familles à des représentations idéalisées et rester centrée sur le ressenti unique de chaque parent."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ef8297c87a83",
-   "category": "soc",
-   "priority": false,
-   "title": "Marathon de New York : elle s’arrête au 27e km pour allaiter son bébé de 6 mois",
-   "source": "u-Trail",
-   "date": "2 novembre 2026",
-   "sortDate": "2026-11-02",
-   "url": "https://www2.u-trail.com/marathon-de-new-york-elle-sarrete-au-27e-km-pour-allaiter-son-bebe-de-6-mois/",
-   "summary": "Une jeune mère de famille a choisi d'allaiter son bébé de six mois au cours du marathon de New York, mettant en lumière la conciliation entre sport, objectifs personnels et allaitement. L'événement proposait des espaces adaptés pour tirer son lait, tout en soulignant les défis physiques et logistiques de cette période post-natale.",
-   "auto": true,
-   "addedAt": "2026-11-03T12:41:27+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les mères la question de la reprise sportive en post-partum et l'importance d'écouter les besoins de leur corps.",
-    "Soutenir les choix d'allaitement des parents en valorisant l'écoute de leur propre rythme et de leurs projets personnels.",
-    "Reconnaître qu'aucun conseil médical sur la récupération physique ne relève du rôle de la doula, qui offre un soutien purement émotionnel et pratique."
    ],
    "summaryAI": true,
    "enriched": true
