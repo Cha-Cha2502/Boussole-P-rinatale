@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:07:06+00:00",
+ "updatedAt": "2026-12-06T14:16:00+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "18 page(s) d'articles lue(s)",
-  "IA : 18 article(s) résumé(s) et commenté(s)"
+  "10 page(s) d'articles lue(s)",
+  "IA : 10 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -297,7 +297,12 @@
   "a-afd332489d4f": "2026-11-30",
   "a-46ef03e68a85": "2026-12-04",
   "a-8eaafe000888": "2026-11-30",
-  "a-3e15500e11aa": "2026-11-22"
+  "a-3e15500e11aa": "2026-11-22",
+  "a-d912297f0f08": "2026-12-06",
+  "a-5cb68deefebe": "2026-12-06",
+  "a-844b4566e36d": "2026-12-05",
+  "a-7260fddae62c": "2026-12-05",
+  "a-dbe58aa780f6": "2026-11-28"
  },
  "articles": [
   {
@@ -780,6 +785,27 @@
     "Prends conscience de la détresse psychologique spécifique vécue par les parents d'enfants prématurés pour adapter ton écoute en post-partum.",
     "Oriente les familles concernées vers des associations spécialisées comme SOS Préma pour briser leur isolement après la sortie de l'hôpital.",
     "Ne pose aucun diagnostic sur le développement du bébé prématuré et renvoie systématiquement vers l'équipe médicale de suivi."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-a74ecaa345b1",
+   "category": "sci",
+   "priority": false,
+   "title": "Périnatalité : le collectif No FakeMed alerte sur la montée en puissance de \"dérives pseudothérapeutiques\"",
+   "source": "Actusoins",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.actusoins.com/perinatalite-le-collectif-no-fakemed-alerte-sur-la-montee-en-puissance-de-derives-pseudotherapeutiques.html",
+   "summary": "Un collectif d'experts de santé alerte sur la multiplication des pratiques alternatives et pseudothérapeutiques dans le domaine de la périnatalité. Les auteurs critiquent l'usage de discours culpabilisants et mettent en garde contre les manipulations physiques des nourrissons, qu'ils jugent inutiles et potentiellement dangereuses.",
+   "auto": true,
+   "addedAt": "2026-12-06T14:16:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Soyez particulièrement vigilante à ne jamais poser de diagnostic, proposer de soins ou suggérer des manipulations sur le corps du nourrisson.",
+    "Encouragez les parents à orienter toutes leurs questions médicales ou liées aux pleurs et aux douleurs de leur bébé vers des professionnels de santé diplômés.",
+    "Valorisez une posture d'écoute bienveillante, d'information neutre et de soutien émotionnel sans céder à la tentation de proposer des solutions miracles."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1915,27 +1941,6 @@
    "enriched": true
   },
   {
-   "id": "a-4d63582e5674",
-   "category": "sci",
-   "priority": false,
-   "title": "Prématurité au Burkina Faso : Un appel au renforcement du suivi des nouveau-nés pour sauver des vies",
-   "source": "leFaso.net - L'actualité au Burkina Faso",
-   "date": "15 novembre 2026",
-   "sortDate": "2026-11-15",
-   "url": "https://lefaso.net/?page=impression&id_article=150799",
-   "summary": "La Société burkinabè de pédiatrie rappelle que la prématurité touche environ un bébé sur dix dans le monde et nécessite un renforcement du suivi. Les nouveau-nés avant 37 semaines font face à des risques respiratoires et infectieux majeurs qui demandent une prise en charge adaptée pour protéger leur avenir.",
-   "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez avec tact la réalité de la prématurité et l'importance d'un accompagnement renforcé pour les parents concernés.",
-    "Offrez un espace d'écoute sécurisant pour exprimer l'anxiété liée à la fragilité de ces nourrissons.",
-    "Rappelez que le suivi médical de la prématurité relève strictement des professionnels de santé qualifiés."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-47ec3730403f",
    "category": "pol",
    "priority": false,
@@ -1952,6 +1957,27 @@
     "Partager cette information administrative avec les couples pour qu'ils puissent anticiper l'organisation de leur post-partum et l'impact financier de ce congé.",
     "Encourager les parents à vérifier rapidement leurs droits auprès des organismes sociaux afin de respecter les dates limites de mise en place.",
     "Accompagner les parents dans la réflexion globale sur leur équilibre familial et la reprise du travail, sans intervenir sur les démarches administratives ou légales elles-mêmes."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-14b11a35042c",
+   "category": "pol",
+   "priority": false,
+   "title": "Suspension des accouchements à la maternité de Landerneau : \"on est les oubliés\"",
+   "source": "ici.fr",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://www.ici.fr/bretagne/finistere-29/landerneau/suspension-des-accouchements-a-la-maternite-de-landerneau-on-est-les-oublies-6664840",
+   "summary": "Une mobilisation a eu lieu à Landerneau pour dénoncer la suspension temporaire des accouchements dans la maternité locale, décidée par l'Agence régionale de santé en raison d'un manque de pédiatres réanimateurs. Des familles et des soignants ont exprimé leur attachement à cette structure de proximité perçue comme un lieu bienveillant et sécurisant. Cette situation met en lumière l'inquiétude des usagers face à la fragilisation des services périnataux de proximité.",
+   "auto": true,
+   "addedAt": "2026-12-06T14:16:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Prenez en compte l'anxiété que les fermetures ou suspensions de maternités locales peuvent générer chez les futures mères que vous accompagnez.",
+    "Encouragez les parents à anticiper leur plan de naissance en envisageant plusieurs options de structures d'accouchement en cas de modification des parcours.",
+    "Rappelez aux familles que votre rôle est de les soutenir émotionnellement dans ces contextes incertains, sans interférer dans les décisions médicales ou administratives."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2160,6 +2186,27 @@
     "Vous pouvez informer les parents sur l'existence de labels de qualité comme l'IHAB dans les maternités pour les aider à choisir leur lieu d'accouchement en fonction de leurs valeurs.",
     "Encouragez les discussions autour du contact peau à peau et de l'allaitement en s'appuyant sur ces recommandations internationales validées par les professionnels de santé.",
     "Rappelez que le choix du type d'alimentation et des soins médicaux du nouveau-né relève entièrement de l'équipe médicale et des souhaits éclairés des parents."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-98898e65bbbe",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance : quelle nouveauté ?",
+   "source": "Juritravail",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.juritravail.com/Actualite/nouveau-conge-de-naissance-bientot-la-fin-du-conge-parental-deducation/Id/377001",
+   "summary": "Un nouveau congé supplémentaire de naissance indemnisé est entré en vigueur en juillet 2026 pour permettre aux parents de concilier vie professionnelle et familiale après les congés légaux initiaux. Des dispositions transitoires sont prévues pour les familles dont l'enfant est né à partir du début de l'année 2026.",
+   "auto": true,
+   "addedAt": "2026-12-06T14:16:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Informez les parents sur l'existence de ce nouveau droit social pour leur permettre d'anticiper l'organisation de leur post-partum et le retour au travail.",
+    "Aidez les futurs pères ou co-parents à identifier les démarches et les délais légaux pour prolonger leur présence auprès du nouveau-né.",
+    "Orientez les familles vers les employeurs ou les services administratifs compétents pour toute question précise sur l'indemnisation de ce congé."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3144,43 +3191,22 @@
    "enriched": true
   },
   {
-   "id": "a-863bd660f0df",
-   "category": "pol",
+   "id": "a-eace437b7a64",
+   "category": "soc",
    "priority": false,
-   "title": "Hôpital d’Ussel : maternité, cardiologie, dettes, réorganisation... Où en est-on vraiment ?",
-   "source": "mesinfos",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://mesinfos.fr/19200-ussel/hopital-d-ussel-maternite-cardiologie-dettes-reorganisation-ou-en-est-on-vraiment-343594.html",
-   "summary": "Cet article évoque la situation de l'hôpital d'Ussel et l'état actuel de sa maternité face à des enjeux de réorganisation et de gestion financière. Il met en lumière les incertitudes locales qui entourent le maintien des services de santé de proximité pour les familles.",
+   "title": "Après l'accouchement, cet hôpital de la Sarthe propose un accompagnement aux jeunes parents \"on se sent considéré\"",
+   "source": "Actu.fr",
+   "date": "6 décembre 2026",
+   "sortDate": "2026-12-06",
+   "url": "https://actu.fr/pays-de-la-loire/sable-sur-sarthe_72264/apres-laccouchement-cet-hopital-de-la-sarthe-propose-un-accompagnement-aux-jeunes-parents-on-se-sent-considere_65122862.html",
+   "summary": "Un hôpital de la Sarthe a mis en place un dispositif de coaching parental à domicile après la naissance pour soutenir les familles. Une jeune maman témoigne des bienfaits de cet accompagnement, qui inclut un dépistage de la dépression post-partum et des conseils pratiques non médicaux comme l'emmaillotage ou le massage. Ce suivi axé sur le bien-être psychologique permet aux parents de se sentir écoutés et pris en considération hors du cadre purement médical.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
+   "addedAt": "2026-12-06T14:16:00+00:00",
    "pageRead": true,
    "points": [
-    "Aborder avec les parents l'anxiété liée à l'accès aux structures de naissance locales et leur offrir un espace d'écoute sécurisant.",
-    "Rester informée des évolutions des structures de soins de proximité pour orienter au mieux les futurs parents vers les maternités en activité.",
-    "Rappeler aux familles que la doula soutient le projet de naissance mais ne se substitue pas aux choix des structures hospitalières."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-afe8ee93775c",
-   "category": "pol",
-   "priority": false,
-   "title": "Meurthe-et-Moselle. Mont-Saint-Martin : quatre gynécologues prêts à signer pour sauver la maternité",
-   "source": "Le Republicain Lorrain",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.republicain-lorrain.fr/politique/2026/11/20/quatre-gynecologues-prets-a-signer-pour-sauver-la-maternite",
-   "summary": "À Mont-Saint-Martin, quatre gynécologues obstétriciens se déclarent prêts à signer pour sauver la maternité locale, constituant un espoir de dernière minute pour ce service. Cette mobilisation médicale illustre les tensions et les sursis que connaissent certaines maternités sur le territoire.",
-   "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter de l'actualité des maternités locales avec les parents pour les aider à verbaliser leurs craintes concernant le lieu de naissance.",
-    "Valoriser l'importance du réseau de professionnels de santé de proximité dans l'accompagnement global de la grossesse.",
-    "Maintenir une posture d'information neutre sans prendre position sur les négociations médico-administratives en cours."
+    "Vous pouvez rappeler aux parents l'importance de s'intéresser à leur santé mentale et émotionnelle après la naissance, au-delà des seuls soins apportés au bébé.",
+    "Le recours à des gestes apaisants comme l'emmaillotage ou le massage est une belle piste pour renforcer le lien parent-enfant, tout en orientant vers des professionnels pour les aspects techniques.",
+    "Rappelez-vous que votre rôle d'écoute active et sans jugement complète idéalement les dispositifs de soutien à la parentalité proposés par les réseaux de santé locaux."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3223,6 +3249,27 @@
     "Offrir un espace d'écoute sécurisant aux femmes enceintes impactées par la réorganisation des urgences et des naissances dans leur secteur.",
     "Inviter les parents à anticiper leur trajet vers la nouvelle maternité de recours pour se sentir plus confiants le jour J.",
     "R rappeler clairement aux familles que le choix de la structure d'accouchement relève strictement d'une décision médicale et logistique de sécurité."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-aabaede6db81",
+   "category": "soc",
+   "priority": false,
+   "title": "Chloé Valentini : \"Je n'étais pas préparée à ça\", encore à l'entraînement la veille de son accouchement, la championne olympique a repris le sport seulement un mois après la naissance de sa fille",
+   "source": "Closer",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://www.closermag.fr/people/chloe-valentini-je-netais-pas-preparee-a-ca-encore-a-lentrainement-la-veille-de-son-accouchement-la-championne-olympique-a-repris-le-sport-seulement-un-mois-apres-la-naissance-de-sa-fille-3673203",
+   "summary": "Une sportive de haut niveau partage son expérience de la grossesse et son retour rapide à l'entraînement après la naissance de son premier enfant. Elle évoque les difficultés physiques rencontrées durant la gestation, la fatigue, ainsi que la complexité inattendue de sa reprise sportive un mois après l'accouchement.",
+   "auto": true,
+   "addedAt": "2026-12-06T14:16:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Abordez avec les parents le décalage fréquent entre les attentes idéalisées et la réalité physique du post-partum.",
+    "Soutenez l'écoute autour de la fatigue, de la gestion de l'énergie et de la reprise d'activité physique en respectant les limites du corps.",
+    "Rappelez que l'accompagnement de la reprise sportive relève des professionnels de santé qualifiés, tels que les sages-femmes ou les kinésithérapeutes."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4394,48 +4441,6 @@
    "points": [
     "Orientez les parents vers ces espaces de parole locaux pour qu'ils puissent échanger avec d'autres familles et rompre l'isolement autour de l'allaitement.",
     "Rappelez aux parents que ces groupes d'échange complètent votre accompagnement émotionnel mais ne remplacent pas un suivi médical ou des conseils de lactation spécialisés."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-24a7e5a93dfc",
-   "category": "soc",
-   "priority": false,
-   "title": "L’Association Hanen, Feryel Lakhdar et la Poste tunisienne célèbrent l’allaitement maternel",
-   "source": "Leaders.com.tn",
-   "date": "5 novembre 2026",
-   "sortDate": "2026-11-05",
-   "url": "https://leaders.com.tn/article/38606-l-association-hanen-feryel-lakhdar-et-la-poste-tunisienne-celebrent-l-allaitement-maternel",
-   "summary": "La Poste tunisienne a émis un nouveau timbre-poste illustrant l'allaitement maternel, conçu à partir d'une œuvre artistique. Cette initiative s'inscrit dans le cadre de la semaine nationale de l'allaitement maternel et résulte d'un partenariat avec une association locale.",
-   "auto": true,
-   "addedAt": "2026-11-06T12:48:04+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilise des supports culturels ou artistiques pour ouvrir la discussion sur l'allaitement et normaliser sa représentation dans l'espace public.",
-    "Valorise les initiatives associatives et locales qui soutiennent les parents dans leur choix d'alimentation pour le nouveau-né.",
-    "Rappelle que ton rôle d'accompagnante est de soutenir le choix des parents, qu'ils optent pour l'allaitement ou l'alimentation au biberon, sans jugement."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3cd9eb5d25b6",
-   "category": "soc",
-   "priority": false,
-   "title": "L’Association Hanen, Feryel Lakhdar et la Poste tunisienne célèbrent l’allaitement maternel – International",
-   "source": "linitiative.ca",
-   "date": "5 novembre 2026",
-   "sortDate": "2026-11-05",
-   "url": "https://linitiative.ca/International/lassociation-hanen-feryel-lakhdar-et-la-poste-tunisienne-celebrent-lallaitement-maternel/",
-   "summary": "La Poste tunisienne a émis un timbre-poste illustré par l'artiste Feryel Lakhdar afin de célébrer l'allaitement maternel et la semaine nationale dédiée. Cette initiative, menée en collaboration avec l'association Hanen, vise à promouvoir l'allaitement au sein à travers une démarche artistique et culturelle.",
-   "auto": true,
-   "addedAt": "2026-11-10T13:21:09+00:00",
-   "pageRead": true,
-   "points": [
-    "S'appuyer sur des initiatives culturelles ou artistiques pour valoriser l'allaitement maternel dans les discussions avec les parents.",
-    "Reconnaître le rôle des associations de soutien dans la valorisation et la normalisation de l'allaitement dans l'espace public.",
-    "Garder à l'esprit que la promotion de l'allaitement relève du soutien social et informel, en dehors de toute prescription médicale."
    ],
    "summaryAI": true,
    "enriched": true
