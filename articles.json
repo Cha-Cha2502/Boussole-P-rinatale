@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:16:00+00:00",
+ "updatedAt": "2026-12-07T16:46:37+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "10 page(s) d'articles lue(s)",
-  "IA : 10 article(s) résumé(s) et commenté(s)"
+  "12 page(s) d'articles lue(s)",
+  "IA : 0 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -686,6 +686,48 @@
    "enriched": true
   },
   {
+   "id": "a-ff09189e25c9",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse : ce trouble cardiaque double le risque d’infarctus et d’AVC",
+   "source": "Pourquoi Docteur",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56460-Grossesse-trouble-cardiaque-double-risque-d-infarctus-d-AVC",
+   "summary": "Les femmes ayant souffert d’hypertension artérielle pendant leur grossesse ont deux fois plus de risques de subir un infarctus ou un AVC plus tard dans la vie, selon une nouvelle étude..",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-775c70b1c3d8",
+   "category": "sci",
+   "priority": false,
+   "title": "Bébé : cette capacité dès 15 mois pourrait lui donner une longueur d’avance",
+   "source": "Parents.fr",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.parents.fr/actualites/enfant/votre-bebe-apprend-rapidement-de-nouveaux-mots-voici-ce-que-cela-revele-sur-son-developpement-selon-une-etude-1163136",
+   "summary": "Votre bébé apprend rapidement de nouveaux mots ? Selon une nouvelle étude, cette aptitude précoce pourrait en dire long sur son développement futur.",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-391102487b06",
+   "category": "sci",
+   "priority": false,
+   "title": "Amira Aly : corps après grossesse et reprise du sport",
+   "source": "KarloBag.eu",
+   "date": "6 décembre 2026",
+   "sortDate": "2026-12-06",
+   "url": "https://karlobag.eu/fr/divertissement/amira-aly-montre-son-corps-apres-la-grossesse-et-reprend-le-sport-sans-courir-ap-wwebn/",
+   "summary": "Amira Aly reprend le sport après sa grossesse, relativise le chiffre sur la balance et souhaite montrer la réalité du corps après l'accouchement.",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-c2628fbcc6ab",
    "category": "sci",
    "priority": false,
@@ -956,6 +998,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-c5bbf1e45486",
+   "category": "sci",
+   "priority": false,
+   "title": "Les accouchements par césarienne seraient liés à un risque accru de leucémie chez les enfants, alerte une étude",
+   "source": "Science et vie",
+   "date": "1 décembre 2026",
+   "sortDate": "2026-12-01",
+   "url": "https://www.science-et-vie.com/corps-et-sante/cancer/les-accouchements-par-cesarienne-lies-a-un-risque-accru-de-leucemie-chez-les-enfants-indique-une-etude-206440.html",
+   "summary": "Une vaste étude suédoise révèle un lien entre césariennes planifiées et un risque accru de leucémie aiguë lymphoblastique chez les enfants. Les chercheurs soulignent les implications de ces accouchements non justifiés médicalement sur la santé à long terme des enfants.",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
    "id": "a-7ed4923cdf1d",
@@ -1857,88 +1913,88 @@
    "enriched": true
   },
   {
-   "id": "a-614f8f9792d9",
-   "category": "sci",
-   "priority": true,
-   "title": "Les 1000 premiers jours",
-   "source": "Santé publique France",
-   "date": "16 novembre 2026",
-   "sortDate": "2026-11-16",
-   "url": "https://www.santepubliquefrance.fr/la-sante-a-tout-age/les-1000-premiers-jours",
-   "summary": "La période allant de la conception aux deux ans de l'enfant est cruciale pour sa santé future et celle de l'adulte qu'il sera. Cette approche globale, portée par l'Unicef, met en avant l'importance d'un environnement favorable dès le projet de parentalité. Elle souligne la nécessité de soutenir la santé et les conditions de vie des parents et de l'enfant à toutes les étapes de cette période.",
+   "id": "a-591d2dcafa06",
+   "category": "pol",
+   "priority": false,
+   "title": "Congés de naissance : 257 jours indemnisés pour un couple de femmes, 85 au plus pour 2 pères si le second n'est pas reconnu parent",
+   "source": "JeChange",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/conges-naissance-257-jours-couple-femmes-85-deux-peres-second-pere-non-reconnu",
+   "summary": "À la naissance d'un premier enfant, un couple de femmes cumule 257 jours de congés indemnisés, 2 pères 85 si le second n'est pas reconnu parent en France.",
    "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilisez le concept des mille premiers jours pour ouvrir le dialogue avec les parents sur leur bien-être global et leurs besoins dès la grossesse.",
-    "Valorisez dans vos conseils non médicaux l'importance d'un environnement sécurisant et soutenant pour le couple parental et le nouveau-né.",
-    "Rappelez que votre rôle d'accompagnement émotionnel et pratique s'inscrit pleinement dans cette période clé, tout en orientant vers les professionnels de santé pour le suivi médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-483502963088",
-   "category": "sci",
+   "id": "a-197d36823854",
+   "category": "pol",
    "priority": false,
-   "title": "Vaccination et grossesse",
-   "source": "Agence régionale de santé Ile-de-France",
-   "date": "16 novembre 2026",
-   "sortDate": "2026-11-16",
-   "url": "https://www.iledefrance.ars.sante.fr/vaccination-et-grossesse-0",
-   "summary": "La vaccination durant la grossesse protège la mère contre les infections et transmet des anticorps au nouveau-né pour le protéger avant ses propres vaccins. Des outils d'information et des supports adaptés existent pour orienter les patientes et encadrer les compétences des professionnels de santé de premier recours.",
+   "title": "Fermeture de la maternité de la polyclinique du Val de Sambre : six ans après, la justice confirme le licenciement d’une sage-femme",
+   "source": "La Voix du Nord",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.lavoixdunord.fr/1761515/article/2026-12-07/fermeture-de-la-maternite-de-la-polyclinique-du-val-de-sambre-six-ans-apres-la",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-11-22T13:10:15+00:00",
-   "pageRead": true,
-   "points": [
-    "Orienter les parents vers les sources officielles et leurs professionnels de santé pour toute question vaccinale.",
-    "Soutenir l'expression des doutes ou des craintes des parents concernant les recommandations de santé publique sans se substituer au médecin.",
-    "Connaître le rôle des différents professionnels habilités pour orienter efficacement les femmes enceintes."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-fb92f759d77a",
-   "category": "sci",
+   "id": "a-831306eda96f",
+   "category": "pol",
    "priority": false,
-   "title": "De nouvelles données sur l’utilisation des enzymothérapies substitutives pendant la grossesse et l’allaitement dans la maladie de Pompe",
-   "source": "Institut Myologie",
-   "date": "16 novembre 2026",
-   "sortDate": "2026-11-16",
-   "url": "https://www.institut-myologie.org/activite-clinique/de-nouvelles-donnees-sur-lutilisation-des-enzymotherapies-substitutives-pendant-la-grossesse-et-lallaitement-dans-la-maladie-de-pompe/",
-   "summary": "Une étude récente menée en France et aux Pays-Bas s'est penchée sur le suivi de quatorze grossesses chez des femmes atteintes de la maladie de Pompe et recevant des traitements spécifiques. Les résultats préliminaires rapportent l'absence d'effets indésirables notables pour la mère et le nouveau-né lorsque la médication a été maintenue. Ces données apportent un éclairage nouveau sur la gestion de cette pathologie rare durant la période périnatale.",
+   "title": "Ces petites maternités sont voisines et comptent presque le même nombre de naissances : pourquoi Châteaubriant se démarque d’Ancenis",
+   "source": "Ouest-France",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.ouest-france.fr/pays-de-la-loire/chateaubriant-44110/ces-petites-maternites-sont-voisines-et-comptent-presque-le-meme-nombre-de-naissances-pourquoi-chateaubriant-se-demarque-dancenis-4c41ceec-e8b7-11f1-9b33-2f81462d3339",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Se rappeler que les pathologies rares et leurs traitements nécessitent un suivi strict par l'équipe médicale spécialisée.",
-    "Accueillir avec empathie les craintes des parents confrontés à une maladie chronique pendant la grossesse sans jamais émettre d'avis sur les traitements.",
-    "Encourager les mères à maintenir un dialogue ouvert avec leurs médecins référents pour toutes les questions liées à leur médication."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-284931fef340",
-   "category": "sci",
+   "id": "a-3f86e39ce1a0",
+   "category": "pol",
    "priority": false,
-   "title": "Cannabis pendant la grossesse : une étude révèle un risque accru de troubles psychiatriques après l’accouchement",
-   "source": "Doctissimo",
-   "date": "15 novembre 2026",
-   "sortDate": "2026-11-15",
-   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/cannabis-pendant-la-grossesse-une-etude-revele-un-risque-accru-de-troubles-psychiatriques-apres-laccouchement-831418.htm",
-   "summary": "Une étude menée en Californie indique qu'un trouble de l'usage du cannabis pendant la grossesse est associé à un risque accru de recours aux urgences psychiatriques au cours de l'année suivant l'accouchement. Ces admissions concernent des pathologies variées telles que la dépression, l'anxiété ou des idées suicidaires, touchant environ une femme sur dix concernée par ce diagnostic. Le contexte postnatal, marqué par la fatigue et les bouleversements hormonaux, contribue à fragiliser cet équilibre psychologique.",
+   "title": "La maternité de Sarlat n'a plus qu'un an pour trouver des médecins avant de perdre son agrément",
+   "source": "ici.fr",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/la-maternite-de-sarlat-n-a-plus-qu-un-an-pour-trouver-des-medecins-avant-de-perdre-son-agrement-9798897",
+   "summary": "INFO ICI PÉRIGORD - La maternité de Sarlat (Dordogne) risque de ne plus jamais pouvoir pratiquer d",
    "auto": true,
-   "addedAt": "2026-11-15T12:35:47+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder la question des consommations de substances avec bienveillance et sans jugement pour offrir un espace de parole sécurisant aux futurs parents.",
-    "Être particulièrement attentive aux signes de détresse psychologique intense dans le post-partum et orienter rapidement vers les professionnels de santé ou les urgences si nécessaire.",
-    "Rappeler que la doula ne pose aucun diagnostic et soutient les parents en complément du suivi médical indispensable en cas de souffrance psychique."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-624cb598360e",
+   "category": "pol",
+   "priority": false,
+   "title": "Enceinte, cette habitante de Sarlat lance un appel pour pouvoir accoucher dans la maternité de sa commune",
+   "source": "ici.fr",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/enceinte-cette-habitante-de-sarlat-lance-un-appel-pour-pouvoir-accoucher-dans-la-maternite-de-sa-commune-6691571",
+   "summary": "Florence, habitante de Sarlat (Dordogne), attend son quatrième enfant. La maternité de la ville ne pratiquant plus d",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-c55817e6d267",
+   "category": "pol",
+   "priority": false,
+   "title": "Cajarc. Une sage-femme s’installe pour un suivi global des femmes",
+   "source": "ladepeche.fr",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.ladepeche.fr/2026/12/07/une-sage-femme-sinstalle-pour-un-suivi-global-des-femmes-13690068.php",
+   "summary": "Installée depuis le 7 septembre au 6 rue Centrale, Mélanie Tatier, sage-femme diplômée en 2007, ouvre son cabinet à Cajarc. Précision importante : elle ne réalise pas de suivi de grossesse, mais un suivi gynécologique...",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
    "id": "a-47ec3730403f",
@@ -3068,127 +3124,18 @@
    "enriched": true
   },
   {
-   "id": "a-cc9be758d02a",
-   "category": "pol",
+   "id": "a-228ca518f4ca",
+   "category": "soc",
    "priority": false,
-   "title": "Un député du parti Chega propose la création d'une salle d'allaitement au Parlement",
-   "source": "The Portugal News",
-   "date": "21 novembre 2026",
-   "sortDate": "2026-11-21",
-   "url": "https://www.theportugalnews.com/fr/nouvelles/2026-11-21/un-depute-du-parti-chega-propose-la-creation-dune-salle-dallaitement-au-parlement/1104762",
-   "summary": "Une proposition officielle a été soumise au Parlement portugais pour aménager un espace dédié à l'allaitement, au tirage et au stockage du lait maternel. L'initiative vise à soutenir l'exercice de la parentalité des femmes élues sans qu'elles aient à renoncer à leurs fonctions.",
+   "title": "[Podcasts] Le témoignage fou de Karine, mère au foyer : \"Le jour de mon accouchement, j'ai appelé les urgences après des contractions. J'ai failli y passer avec mon fils\" - 07/12",
+   "source": "RMC",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/le-temoignage-fou-de-karine-mere-au-foyer-le-jour-de-mon-accouchement-j-ai-appele-les-urgences-apres-des-contractions-j-ai-failli-y-passer-avec-mon-fils-07-12_EN-202612070548.html",
+   "summary": "Aujourd'hui, Charles Consigny, avocat, Didier Giraud, agriculteur, et Flora Ghebali, entrepreneure dans la transition écologique, débattent de l'actualité autour d'Alain Marschall et Olivier Truchot.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez avec les parents la question de la conciliation entre reprise professionnelle et poursuite de l'allaitement.",
-    "Soutenez l'information autour des droits des parents au travail concernant l'aménagement de temps ou d'espaces dédiés.",
-    "Évitez toute prise de position politique et centrez l'écoute sur le vécu personnel des parents face à la reprise du travail."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1374a8f52f7f",
-   "category": "pol",
-   "priority": false,
-   "title": "À Loudun, un centre de périnatalité pour accompagner les femmes et les familles au plus près de chez elles",
-   "source": "Saumur Kiosque",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.le-kiosque.org/actualites/vie-de-la-cite/a-loudun-un-centre-de-perinatalite-pour-accompagner-les-femmes-et-les-familles-au-plus-pres-de-chez-elles",
-   "summary": "Un centre de périnatalité de proximité a été implanté au sein de l'hôpital de Loudun pour faciliter l'accès aux soins gynécologiques et au suivi de grossesse. Coordonné par une sage-femme, il vise à faire face à la raréfaction des spécialistes dans la région en proposant une prise en charge globale. Cette structure offre des services allant de la contraception à l'accompagnement après la naissance.",
-   "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe-toi sur les ressources locales de ta région pour orienter efficacement les parents vers les structures de santé de proximité.",
-    "Rappelle aux familles que la doula complète mais ne remplace pas le suivi médical assuré par les sages-femmes et gynécologues."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-039a3b8b11bf",
-   "category": "pol",
-   "priority": false,
-   "title": "Congé de naissance : LFI propose 20 semaines obligatoires pour chaque parent, voici ce qui changerait",
-   "source": "Magicmaman",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.magicmaman.com/presidentielle-2027-jean-luc-melenchon-propose-20-semaines-de-conge-obligatoire-pour-chaque-parent-apres-une-naissance,3787872.asp",
-   "summary": "Un parti politique propose de remplacer les congés de maternité et de paternité actuels par un congé d'accueil de l'enfant de vingt semaines pour chaque parent. Cette mesure obligatoire et identique viserait à transformer le partage du temps consacré au nouveau-né dès ses premiers mois. Les modalités pratiques et d'indemnisation de cette proposition restent toutefois à définir.",
-   "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
-   "pageRead": true,
-   "points": [
-    "Tiens-toi informée des évolutions législatives concernant les congés parentaux pour mieux écouter les préoccupations des futurs parents sur l'organisation du post-partum.",
-    "Encourage le coparent à exprimer ses besoins et ses interrogations sur sa place et son implication auprès du nouveau-né dès le retour à la maison."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2f626dd1da89",
-   "category": "pol",
-   "priority": false,
-   "title": "Suite à la fermeture de la maternité du Fief de Grimoire à Poitiers : le CHU forcé de s’organiser",
-   "source": "lanouvellerepublique.fr",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.lanouvellerepublique.fr/poitiers/suite-a-la-fermeture-de-la-maternite-du-fief-de-grimoire-a-poitiers-le-chu-force-de-s-organiser-1795175544",
-   "summary": "La fermeture programmée d'une maternité privée à Poitiers contraint le CHU local à réorganiser ses capacités d'accueil et ses salles d'accouchement. Cette modification de l'offre de soins intervient alors que plusieurs centaines de naissances devaient être réorientées. Les structures publiques doivent ainsi faire face à un report d'activité important.",
-   "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
-   "pageRead": true,
-   "points": [
-    "Sois attentive aux inquiétudes des parents face aux modifications de l'offre de soins locale et à la saturation des maternités.",
-    "Aide les parents à préparer leur projet de naissance en tenant compte des éventuels changements de structures de santé dans leur secteur."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-70b0f535486b",
-   "category": "pol",
-   "priority": false,
-   "title": "La maternité de Mont-Saint-Martin se mobilise contre sa fermeture et assure avoir trouvé des médecins",
-   "source": "France 3 Régions",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/la-maternite-de-mont-saint-martin-se-mobilise-contre-sa-fermeture-et-assure-avoir-trouve-des-medecins-3453234.html",
-   "summary": "La maternité de Mont-Saint-Martin fait l'objet d'une mobilisation locale pour empêcher sa fermeture programmée fin 2026, invoquant un manque de médecins obstétriciens. Des élus locaux affirment cependant que de nouvelles candidatures ont été trouvées pour maintenir le service ouvert.",
-   "auto": true,
-   "addedAt": "2026-11-21T13:18:27+00:00",
-   "pageRead": true,
-   "points": [
-    "Accueillez l'anxiété des parents face aux incertitudes concernant le maintien des services de proximité autour de chez eux.",
-    "Informez les couples sur les recours possibles et les instances de représentation des usagers pour défendre l'accès aux soins.",
-    "Maintenez une posture neutre face aux conflits administratifs et politiques locaux liés à la gestion des structures de santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-84a088b3cb87",
-   "category": "pol",
-   "priority": false,
-   "title": "\"Forcément, on l'a mal pris\" : la maternité du Fief de Grimoire à Poitiers va fermer en septembre 2027",
-   "source": "ici.fr",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.ici.fr/nouvelle-aquitaine/vienne-86/poitiers/forcement-on-l-a-mal-pris-la-maternite-du-fief-de-grimoire-a-poitiers-va-fermer-en-septembre-2027-9590131",
-   "summary": "La maternité du Fief de Grimoire à Poitiers fermera ses portes en septembre 2027 après cinquante ans d'activité, entraînant le reclassement de vingt-neuf salariées. Cette décision suscite l'inquiétude des soignants quant à la réduction de l'offre de soins et à l'éloignement des structures pour les familles.",
-   "auto": true,
-   "addedAt": "2026-11-21T13:18:27+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrez un espace d'écoute sécurisant pour exprimer les craintes liées à la raréfaction des lieux de naissance et à l'éloignement géographique.",
-    "Aidez les futurs parents à dialoguer sereinement avec leur équipe médicale pour préparer au mieux leur trajet vers la maternité.",
-    "Ne commentez pas les choix de politique sanitaire et restez centrée sur l'accompagnement émotionnel du couple."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
    "id": "a-eace437b7a64",
@@ -3210,6 +3157,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-aa23b79349c0",
+   "category": "soc",
+   "priority": false,
+   "title": "Accouchement critique : elles frôlent la mort mais trouvent la lumière",
+   "source": "104.7 Outaouais",
+   "date": "6 décembre 2026",
+   "sortDate": "2026-12-06",
+   "url": "https://www.fm1047.ca/audio/820139/accouchement-critique-elles-frolent-la-mort-mais-trouvent-la-lumiere",
+   "summary": "Écoutez l",
+   "auto": true,
+   "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
   },
   {
    "id": "a-1c087f8785af",
@@ -4400,47 +4361,6 @@
     "Créer un espace d'écoute bienveillant pour permettre aux parents d'exprimer leurs craintes face à l'incertitude des lieux de naissance.",
     "Soutenir l'expression de leurs émotions et de leur sentiment de vulnérabilité sans prendre parti dans les débats politiques ou administratifs.",
     "S'abstenir de tout commentaire sur les choix stratégiques des établissements de santé et rediriger les questions médicales vers les professionnels compétents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-31bc53912b33",
-   "category": "soc",
-   "priority": false,
-   "title": "« Des vies à sauver, pas le temps de rouler » : 200 personnes réunies contre la fermeture de la maternité de Mont-Saint-Martin",
-   "source": "Le Républicain Lorrain",
-   "date": "7 novembre 2026",
-   "sortDate": "2026-11-07",
-   "url": "https://www.republicain-lorrain.fr/sante/2026/11/07/des-vies-a-sauver-pas-le-temps-de-rouler-200-personnes-reunies-contre-la-fermeture-de-la-maternite-de-mont-saint-martin",
-   "summary": "Des habitants et des familles se sont mobilisés pour manifester contre la fermeture de la maternité locale, soulignant l'importance d'un accès rapide aux soins périnataux. Certains parents témoignent des difficultés vécues lors de grossesses antérieures et expriment leur reconnaissance envers le personnel soignant. La peur d'avoir à parcourir de longs trajets pour accoucher est au cœur des préoccupations des manifestants.",
-   "auto": true,
-   "addedAt": "2026-11-08T11:48:42+00:00",
-   "pageRead": true,
-   "points": [
-    "Valider le vécu et les inquiétudes des parents concernant les contraintes géographiques liées au lieu de naissance.",
-    "Proposer des outils d'écoute et de soutien émotionnel pour les accompagner dans la gestion du stress lié aux incertitudes logistiques.",
-    "Rediriger systématiquement les parents vers leurs sages-femmes ou médecins pour toute question relative à l'organisation médicale du terme."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3479f53824ec",
-   "category": "soc",
-   "priority": false,
-   "title": "Soutien à l’allaitement Maison des Familles Aire-sur-l’Adour",
-   "source": "Unidivers",
-   "date": "6 novembre 2026",
-   "sortDate": "2026-11-06",
-   "url": "https://unidivers.fr/event/soutien-a-lallaitement-aire-sur-ladour-landes-2026-11-06/",
-   "summary": "Un événement de soutien à l'allaitement est programmé à la Maison des Familles d'Aire-sur-l'Adour dans les Landes. Cette rencontre s'adresse aux parents et familles pour aborder la thématique de l'allaitement.",
-   "auto": true,
-   "addedAt": "2026-11-06T12:48:04+00:00",
-   "pageRead": true,
-   "points": [
-    "Orientez les parents vers ces espaces de parole locaux pour qu'ils puissent échanger avec d'autres familles et rompre l'isolement autour de l'allaitement.",
-    "Rappelez aux parents que ces groupes d'échange complètent votre accompagnement émotionnel mais ne remplacent pas un suivi médical ou des conseils de lactation spécialisés."
    ],
    "summaryAI": true,
    "enriched": true
