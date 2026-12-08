@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T16:46:37+00:00",
+ "updatedAt": "2026-12-08T16:26:58+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "12 page(s) d'articles lue(s)",
-  "IA : 0 article(s) résumé(s) et commenté(s)"
+  "26 page(s) d'articles lue(s)",
+  "IA : 5 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -686,6 +686,20 @@
    "enriched": true
   },
   {
+   "id": "a-2d3adca94a46",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse végane vs alimentation tradi : une étude sur 10 338 naissances remet en cause les risques supposés pour le futur bébé",
+   "source": "Magicmaman",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.magicmaman.com/grossesse-vegane-vs-alimentation-tradi-une-etude-sur-10-338-naissances-remet-en-cause-les-risques-supposes-pour-le-futur-bebe,3784929.asp",
+   "summary": "Une étude menée en Irlande auprès de 10 338 accouchements a cherché à déterminer les différence significative entre les bébés nés de mères véganes et ceux nés de mères ayant une alimentation incluant des produits animaux. Idem côté alimentation végétalienne. Voici les résultats.",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-ff09189e25c9",
    "category": "sci",
    "priority": false,
@@ -711,6 +725,20 @@
    "summary": "Votre bébé apprend rapidement de nouveaux mots ? Selon une nouvelle étude, cette aptitude précoce pourrait en dire long sur son développement futur.",
    "auto": true,
    "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-947126a79396",
+   "category": "sci",
+   "priority": false,
+   "title": "“Remplacement congé maternité de fin avril à fin aout (Marchaux-25640)” à MARCHAUX / Petite annonce",
+   "source": "Ostéopathes de France",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://osteofrance.com/petite-annonce/17620",
+   "summary": "Ostéopathes de France, est une association au service des professionnels ostéopathes et des étudiants",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
    "pageRead": true
   },
   {
@@ -1008,10 +1036,17 @@
    "date": "1 décembre 2026",
    "sortDate": "2026-12-01",
    "url": "https://www.science-et-vie.com/corps-et-sante/cancer/les-accouchements-par-cesarienne-lies-a-un-risque-accru-de-leucemie-chez-les-enfants-indique-une-etude-206440.html",
-   "summary": "Une vaste étude suédoise révèle un lien entre césariennes planifiées et un risque accru de leucémie aiguë lymphoblastique chez les enfants. Les chercheurs soulignent les implications de ces accouchements non justifiés médicalement sur la santé à long terme des enfants.",
+   "summary": "Une vaste étude suédoise menée sur plusieurs millions de naissances met en avant un lien potentiel entre les césariennes programmées sans indication médicale et un risque accru de leucémie aiguë lymphoblastique chez l'enfant. Les chercheurs soulignent l'importance d'interroger l'impact à long terme des modes d'accouchement sur le système immunitaire pédiatrique.",
    "auto": true,
    "addedAt": "2026-12-07T16:46:37+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Offrir un espace d'échange neutre pour les parents souhaitant discuter de leur projet de naissance et des différentes modalités d'accouchement.",
+    "Inviter les couples à poser toutes leurs questions sur les indications des actes médicaux directement aux professionnels de santé.",
+    "Éviter toute culpabilisation en rappelant que la doula ne juge pas le mode de naissance et ne pose aucun diagnostic."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-7ed4923cdf1d",
@@ -1871,46 +1906,18 @@
    "enriched": true
   },
   {
-   "id": "a-82bacb6f2879",
-   "category": "sci",
+   "id": "a-42d92bb7e96b",
+   "category": "pol",
    "priority": false,
-   "title": "Bébés prématurés : 49 études révèlent un résultat majeur sur leur survie",
-   "source": "Doctissimo",
-   "date": "17 novembre 2026",
-   "sortDate": "2026-11-17",
-   "url": "https://www.doctissimo.fr/sante/news-sante/bebes-prematures-49-etudes-revelent-un-resultat-majeur-sur-leur-survie-832869.htm",
-   "summary": "Une vaste revue d'études montre que la méthode kangourou, fondée sur le peau à peau, contribue à diminuer la mortalité, les infections et l'hypothermie chez les nouveau-nés prématurés ou de faible poids. Cette pratique favorise également l'allaitement maternel exclusif et participe au bien-être global des bébés vulnérables.",
+   "title": "Congé supplémentaire de naissance : les garanties de l'article 14 du RIN pour les collaborateurs libéraux",
+   "source": "Conseil national des barreaux - CNB",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://cnb.avocat.fr/actualite/conge-supplementaire-de-naissance-les-garanties-de-l-article-14-du-rin-pour-les-collaborateurs-liberaux",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-11-18T13:44:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Valoriser les bienfaits du peau à peau auprès des parents pour renforcer le lien d'attachement et la régulation thermique du nouveau-né.",
-    "Encourager l'allaitement et la proximité physique tout en laissant l'équipe médicale gérer les aspects techniques de la prématurité.",
-    "Partager ces données scientifiques rassurantes avec les familles confrontées à une naissance prématurée."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-51ca9192bb60",
-   "category": "sci",
-   "priority": false,
-   "title": "\"Il y a une vraie nécessité de faire de la prévention\" au sujet de l'infertilité, estime la cofondatrice d'une association",
-   "source": "Franceinfo Santé",
-   "date": "16 novembre 2026",
-   "sortDate": "2026-11-16",
-   "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/il-y-a-une-vraie-necessite-de-faire-de-la-prevention-au-sujet-de-l-infertilite-estime-la-cofondatrice-d-une-association_8263331.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "Face à la prévalence de l'infertilité et aux nombreuses idées reçues sur la physiologie de la reproduction, les associations et les autorités soulignent la nécessité de renforcer la prévention. Un dispositif d'information, porté notamment par l'Assurance Maladie, vise à sensibiliser les jeunes adultes aux limites biologiques de la fertilité et aux réalités de l'assistance médicale à la procréation.",
-   "auto": true,
-   "addedAt": "2026-11-17T14:12:56+00:00",
-   "pageRead": true,
-   "points": [
-    "Intégrer l'existence de ces campagnes de prévention pour orienter les personnes qui s'interrogent sur leur parcours de fertilité.",
-    "Maintenir une posture d'écoute neutre et informer sur la réalité biologique de la conception, tout en renvoyant vers le corps médical pour les bilans et les démarches d'AMP.",
-    "Ne jamais poser de diagnostic sur la fertilité et veiller à respecter le secret médical ainsi que l'intimité des couples."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
    "id": "a-591d2dcafa06",
@@ -2039,6 +2046,27 @@
    "enriched": true
   },
   {
+   "id": "a-2bc33b8933ea",
+   "category": "pol",
+   "priority": false,
+   "title": "Maternité de Landerneau : l’ARS annonce qu’« à ce jour, les conditions de sécurité ne permettent pas de reprendre » les accouchements",
+   "source": "Ouest-France",
+   "date": "5 décembre 2026",
+   "sortDate": "2026-12-05",
+   "url": "https://www.ouest-france.fr/sante/hopital/maternite-de-landerneau-des-conditions-de-securite-qui-ne-permettent-pas-de-reprendre-les-accouchements-selon-lars-b81b31a6-f00c-11f1-bc2f-c3f38f7e51a5",
+   "summary": "L'Agence régionale de santé a indiqué que la maternité de Landerneau ne peut pas rouvrir ses services d'accouchements en raison de conditions de sécurité jugées insuffisantes. Cette situation illustre les difficultés d'organisation et les fermetures temporaires ou prolongées qui touchent certaines structures de soins périnataux.",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents l'éventualité d'un changement de lieu de naissance pour les préparer à cette éventualité logistique.",
+    "Renforcer l'écoute autour de l'anxiété que génère l'incertitude liée aux fermetures de maternités locales.",
+    "Rappeler aux familles que le choix de la structure de remplacement relève strictement de l'équipe médicale."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-50da7616b001",
    "category": "pol",
    "priority": false,
@@ -2095,6 +2123,27 @@
     "Informe-toi sur la carte des maternités de ta région pour savoir quels établissements ferment ou se regroupent, afin de rassurer au mieux les parents sur leurs options de lieu de naissance.",
     "Rappelle aux parents que le choix du lieu de naissance dépend de critères de sécurité médicale stricts évalués par les professionnels de santé.",
     "Concentre ton rôle sur l'accompagnement émotionnel et la préparation psychologique, sans intervenir dans les décisions d'organisation sanitaire ou politique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-22f71fd8195b",
+   "category": "pol",
+   "priority": false,
+   "title": "Le service d’accouchement fermera du 8 au 21 décembre à Amos",
+   "source": "Radio-Canada",
+   "date": "4 décembre 2026",
+   "sortDate": "2026-12-04",
+   "url": "https://ici.radio-canada.ca/article/info/2305175/accouchement-obstetrique-ferme-amos",
+   "summary": "Le service d'accouchement de l'hôpital d'Amos fait l'objet d'une fermeture temporaire de près de deux semaines. Durant cette période, les parturientes doivent se rendre sur place afin d'être évaluées et potentiellement transférées vers un autre centre si le travail est actif et que la sécurité est assurée.",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true,
+   "points": [
+    "Intégrer dans les discussions avec les futurs parents un plan B incluant les trajets vers des maternités alternatives en cas de fermeture.",
+    "Soutenir l'expression des craintes face à l'aléa organisationnel des structures de santé proches de leur domicile.",
+    "Orienter systématiquement les parents vers les consignes officielles de l'établissement pour toute décision médicale de transfert."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2331,6 +2380,27 @@
    "enriched": true
   },
   {
+   "id": "a-ea118d84f6cf",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance : le financement de la complémentaire santé",
+   "source": "Éditions Tissot",
+   "date": "2 décembre 2026",
+   "sortDate": "2026-12-02",
+   "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/conge-supplementaire-de-naissance-financement-de-la-complementaire-sante",
+   "summary": "Le congé supplémentaire de naissance offre un à deux mois d'indemnisation par parent via la Sécurité sociale, mais n'impose pas de maintien de salaire par l'employeur. Des discussions législatives et des conventions collectives commencent à aborder la question de la prise en charge de la complémentaire santé durant cette période de suspension du contrat de travail.",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les futurs pères ou co-parents sur l'existence de ce nouveau congé et les modalités d'indemnisation actuelles.",
+    "Aider les familles à anticiper les aspects pratiques et budgétaires de l'arrivée de l'enfant en lien avec ces congés.",
+    "Préciser que les aspects juridiques et contractuels du travail doivent être vérifiés auprès des RH ou des représentants du personnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-2a5b3be7ce71",
    "category": "pol",
    "priority": false,
@@ -2389,6 +2459,27 @@
     "Prendre en compte l'anxiété accrue des parents face à l'éloignement des structures de naissance et à la fermeture de maternités proches.",
     "Discuter avec les familles des plans de naissance alternatifs et des temps de trajet pour rejoindre une autre maternité en cas d'urgence.",
     "S'abstenir de tout commentaire politique sur la gestion des hôpitaux publics tout en validant le stress logistique des futurs parents."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-9f88addb17d5",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé de naissance supplémentaire : l’Assemblée nationale franchit une étape clé",
+   "source": "Les News du Net",
+   "date": "30 novembre 2026",
+   "sortDate": "2026-11-30",
+   "url": "https://www.lesnewsdunet.com/lesactus/conge-naissance-supplementaire-etape-cle.html",
+   "summary": "L'Assemblée nationale a voté l'adoption d'un congé de naissance supplémentaire permettant à chaque parent de bénéficier de deux mois indemnisés. Cette avancée législative modifie le calendrier et les droits liés à l'accueil d'un nouveau-né au sein des familles.",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true,
+   "points": [
+    "Discuter avec les futurs parents de la manière dont ils envisagent de répartir leur temps auprès du nouveau-né.",
+    "Valoriser l'importance du post-partum et du rôle du co-parent dans l'équilibre des premiers mois de vie.",
+    "Rappeler aux familles de consulter les textes officiels pour connaître précisément les conditions d'attribution de ces congés."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2580,6 +2671,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-a39acd7ff522",
+   "category": "pol",
+   "priority": false,
+   "title": "« Désemparés » : à Landerneau, l’inquiétude renaît sur l’avenir de la maternité",
+   "source": "Le Télégramme",
+   "date": "26 novembre 2026",
+   "sortDate": "2026-11-26",
+   "url": "https://www.letelegramme.fr/finistere/landerneau-29800/desempares-a-landerneau-linquietude-renait-sur-lavenir-de-la-maternite-7165177.php",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
    "id": "a-be07bf45a074",
@@ -2998,130 +3103,74 @@
    "enriched": true
   },
   {
-   "id": "a-3c529be76533",
-   "category": "pol",
+   "id": "a-b5d6f0cd0770",
+   "category": "soc",
    "priority": false,
-   "title": "Congé de naissance : l'employeur peut cesser de payer votre complémentaire santé, l'erratum du 20 octobre",
-   "source": "Selectra",
-   "date": "22 novembre 2026",
-   "sortDate": "2026-11-22",
-   "url": "https://selectra.info/assurance/actualites/marche/conge-naissance-complementaire-sante-entreprise",
-   "summary": "Durant le congé de naissance, le maintien de la complémentaire santé d'entreprise peut être interrompu car il est conditionné par un complément de salaire ou un contrat de prévoyance. Cette règle administrative impacte la couverture sociale des jeunes parents pendant cette période.",
+   "title": "Important soutien à l’allaitement",
+   "source": "QUB radio",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.qub.ca/article/important-soutien-a-lallaitement-101005693",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Sensibiliser les futurs parents à l'importance de vérifier leurs droits sociaux et contrats de prévoyance avant l'arrivée de l'enfant.",
-    "Intégrer les questions administratives et financières dans les discussions pour aider les parents à anticiper les aspects pratiques du post-partum.",
-    "Ne pas se substituer à un conseiller juridique ou aux RH, mais encourager les familles à se renseigner auprès de leur employeur."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-76b668f81695",
-   "category": "pol",
+   "id": "a-0ddd4372fed1",
+   "category": "soc",
    "priority": false,
-   "title": "Télétravail, congé naissance, annualisation du temps de travail… Le syndicat de traitement des déchets du centre et haut Var met de l’ordre dans ses règlements intérieurs",
-   "source": "Nice-Matin",
-   "date": "22 novembre 2026",
-   "sortDate": "2026-11-22",
-   "url": "https://www.nicematin.com/societe/politique/teletravail-conge-naissance-annualisation-du-temps-de-travail-le-syndicat-de-traitement-des-dechets-du-centre-et-haut-var-met-de-l-ordre-dans-ses-reglements-interieurs-10764724",
-   "summary": "Un syndicat local a mis à jour ses règlements intérieurs afin d'intégrer les nouvelles dispositions légales concernant les autorisations d'absence et le congé supplémentaire de naissance. Cette modification administrative s'inscrit dans l'évolution des droits liés à la parentalité en milieu professionnel.",
+   "title": "Claire Picard : « À l’officine, j’ai fait de l’allaitement ma spécialité »",
+   "source": "Le Moniteur des pharmacies",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.lemoniteurdespharmacies.fr/preparateurs/metier/claire-picard-a-lofficine-jai-fait-de-lallaitement-ma-specialite",
+   "summary": "Choisir la bonne téterelle, expliquer le fonctionnement d’un tire-lait, répondre aux appréhensions d’une future mère : à Villard-Bonnot, près de Grenoble, la préparatrice Claire Picard a fait de l’allaitement sa spécialité.",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe-toi sur les évolutions législatives récentes concernant le congé de naissance pour mieux orienter les parents dans leurs démarches administratives.",
-    "Garde à l'esprit que tu ne gères pas les aspects juridiques ou professionnels, mais tu peux valider l'importance pour les familles de se renseigner auprès de leurs employeurs.",
-    "Soutiens les parents face au stress que peuvent représenter les démarches administratives liées à l'arrivée d'un enfant."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-81c23782e35e",
-   "category": "pol",
+   "id": "a-afc95e0b8909",
+   "category": "soc",
    "priority": false,
-   "title": "Congé supplémentaire de naissance : qui peut en bénéficier et comment le demander ?",
-   "source": "ici.fr",
-   "date": "21 novembre 2026",
-   "sortDate": "2026-11-21",
-   "url": "https://www.ici.fr/emissions/le-conseil-pratique-ici-pays-de-savoie/conge-supplementaire-de-naissance-qui-peut-en-beneficier-et-comment-le-demander-6498440",
-   "summary": "Un nouveau congé de naissance indemnisé est mis en place à partir de juillet 2026 pour les parents d'enfants nés ou accueillis au cours de l'année. Les conditions d'attribution, les montants associés ainsi que les démarches administratives nécessaires sont précisés par la Sécurité sociale.",
+   "title": "SALMA Software favorise la numérisation de l’allaitement maternel grâce à une technologie clinique spécialisée",
+   "source": "Girona Notícies",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://gironanoticies.com/fr/salma-software-favorise-la-numerisation-de-lallaitement-maternel-grace-a-une-technologie-clinique-specialisee/",
+   "summary": "Lors d’une consultation en allaitement maternel, la douleur ressentie par la mère, les difficultés de prise du sein du bébé ou l’évolution de son poids sont des facteurs qui doivent être évalués conjointement. Pourtant, les logiciels de gestion clinique conventionnels ne sont pas toujours conçus pou",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les futurs parents de l'existence de ce nouveau droit pour qu'ils puissent anticiper leur organisation financière et administrative.",
-    "Orienter les familles vers les organismes compétents, comme la CPAM, pour connaître précisément leurs droits et les démarches à accomplir.",
-    "Rappeler que la doula n'a pas vocation à réaliser des démarches administratives à la place des parents, mais peut les encourager à s'informer tôt."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-2f5fc18539ab",
-   "category": "pol",
+   "id": "a-7cb5a31ac4dd",
+   "category": "soc",
    "priority": false,
-   "title": "« C’est dégradant pour le territoire » : les accouchements suspendus jusqu’à lundi à la maternité de Landerneau",
-   "source": "Le Télégramme",
-   "date": "21 novembre 2026",
-   "sortDate": "2026-11-21",
-   "url": "https://www.letelegramme.fr/finistere/landerneau-29800/cest-degradant-pour-le-territoire-les-accouchements-suspendus-jusqua-lundi-a-la-maternite-de-landerneau-7163173.php",
-   "summary": "Les accouchements sont temporairement suspendus à la maternité de Landerneau jusqu'à lundi, une situation jugée dégradante pour le territoire. Cette interruption témoigne des difficultés d'organisation et des tensions que traversent certaines structures de soins périnataux.",
+   "title": "Malocide, Daraprim : les points à connaître en cas de grossesse",
+   "source": "Le Moniteur des pharmacies",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse",
+   "summary": "Daraprim 25 mg est dispensé en ville depuis 2024 pour pallier la rupture du Malocide 50 mg. Sanofi a actualisé sa lettre aux pharmaciens en novembre 2026 pour préciser les conduites à tenir chez les femmes enceintes.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les parents l'importance d'avoir un plan de naissance modulable et d'identifier un plan B en cas de fermeture inopinée de leur maternité de proximite.",
-    "Offrir un espace d'écoute sécurisant pour apaiser l'anxiété que génère l'actualité des fermetures de services de maternité.",
-    "Éviter de porter un jugement médical ou politique sur la gestion des hôpitaux, tout en validant le sentiment d'insécurité des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-5bf1260f04a4",
-   "category": "pol",
+   "id": "a-8de6a2b34dcb",
+   "category": "soc",
    "priority": false,
-   "title": "\"Une lueur d'espoir\" : pour sauver sa maternité, la ville de Mont-Saint-Martin affirme avoir trouvé 4 gynécologues",
-   "source": "ici.fr",
-   "date": "21 novembre 2026",
-   "sortDate": "2026-11-21",
-   "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-lorraine-moselle-et-pays-haut/une-lueur-d-espoir-pour-sauver-sa-maternite-la-ville-de-mont-saint-martin-affirme-avoir-trouve-4-gynecologues-3989820",
-   "summary": "La ville de Mont-Saint-Martin annonce avoir trouvé quatre gynécologues afin de sauver sa maternité menacée de fermeture. Cette initiative apporte une perspective favorable pour le maintien de l'offre de soins obstétricaux locale.",
+   "title": "L'employée, qui venait de démissionner, a découvert qu'elle était enceinte, mais sa tentative de retour en arrière a échoué.",
+   "source": "Vietnam.vn",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.vietnam.vn/fr/vua-xin-nghi-viec-thi-phat-hien-mang-thai-nhan-vien-quay-dau-khong-thanh",
+   "summary": "(Journal Dan Tri) - Récemment, le cas d'une employée en Chine qui a découvert qu'elle était enceinte après avoir terminé sa procédure de démission, puis a demandé à être réembauchée mais s'est vu refuser, a attiré l'attention du public.",
    "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter de l'accès aux soins locaux avec les futurs parents pour les aider à se repérer dans l'offre de santé de leur région.",
-    "Soutenir l'apaisement des craintes liées à la pérennité des structures de naissance sans pour autant se prononcer sur la viabilité médicale de l'équipe.",
-    "Laisser l'équipe médicale gérer les aspects de recrutement et de fonctionnement des structures hospitalières."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a7df3beceb52",
-   "category": "pol",
-   "priority": false,
-   "title": "Après 50 ans, la maternité du Fief de Grimoire à Poitiers va fermer",
-   "source": "Angers Info",
-   "date": "21 novembre 2026",
-   "sortDate": "2026-11-21",
-   "url": "https://my-angers.info/11/21/apres-50-ans-la-maternite-du-fief-de-grimoire-a-poitiers-va-fermer/202204/amp",
-   "summary": "La fermeture de la maternité du Fief de Grimoire à Poitiers est programmée pour septembre 2027 en raison d'une baisse de la natalité. Cette décision réduit les options de choix de lieu d'accouchement pour les femmes du département, qui ne pourront plus compter que sur deux structures restantes.",
-   "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Discutez avec les parents des structures de naissance disponibles dans leur région et de l'impact des fermetures sur leurs projets.",
-    "Aidez les futurs parents à anticiper les temps de trajet accrus vers la maternité pour leur projet de naissance.",
-    "Rappelez que le choix final de l'établissement de santé relève d'une décision médicale et logistique propre à chaque famille."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-08T16:26:58+00:00",
+   "pageRead": true
   },
   {
    "id": "a-228ca518f4ca",
@@ -3170,6 +3219,20 @@
    "summary": "Écoutez l",
    "auto": true,
    "addedAt": "2026-12-07T16:46:37+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-e0bb676026ca",
+   "category": "soc",
+   "priority": false,
+   "title": "Une femme tue ses trois enfants d’un geste d'« une cruauté extrême » après la naissance de son dernier",
+   "source": "Paris Match",
+   "date": "6 décembre 2026",
+   "sortDate": "2026-12-06",
+   "url": "https://www.parismatch.com/une-femme-tue-ses-trois-enfants-dun-geste-d-une-cruaute-extreme-apres-la-naissance-de-son-dernier-article-510bb126-32cb-4e07-9b9c-0858b77a877e",
+   "summary": "Lindsay Clancy est accusée d’avoir tué ses trois enfants, Cora, 5 ans, Dawson, 3 ans, et Callan, 8 mois. Un geste que ses avocats expliquent par le fait qu’elle souffrait de dépression post-partum.",
+   "auto": true,
+   "addedAt": "2026-12-08T16:26:58+00:00",
    "pageRead": true
   },
   {
@@ -4236,131 +4299,6 @@
     "Sensibiliser les jeunes mères au risque d'épuisement maternel et à l'importance cruciale du repos en post-partum.",
     "Encourager les parents à déléguer les tâches du quotidien et à accepter l'aide extérieure pour préserver leur santé.",
     "Veiller à sa propre posture de doula en s'imposant des limites saines pour éviter l'épuisement professionnel."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-59d35565adc1",
-   "category": "soc",
-   "priority": false,
-   "title": "« À 12 ans, j’ai aidé ma maman à accoucher » : l’incroyable destin de Tyfène auprès des bébés",
-   "source": "Actu.fr",
-   "date": "11 novembre 2026",
-   "sortDate": "2026-11-11",
-   "url": "https://actu.fr/bretagne/brehan_56024/a-12-ans-jai-aide-ma-maman-a-accoucher-lincroyable-destin-de-tyfene-aupres-des-bebes_65037575.html",
-   "summary": "Une entrepreneuse spécialisée dans l'accompagnement émotionnel des bébés et des enfants partage son parcours atypique, marqué par une forte présence sur les réseaux sociaux. Elle propose des pratiques telles que les massages, le bain thérapeutique et la réflexologie plantaire pour apaiser les tensions. Son histoire personnelle est profondément liée à sa vocation précoce pour l'univers de la périnatalité.",
-   "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
-   "pageRead": true,
-   "points": [
-    "Tu peux t'inspirer de son approche axée sur l'écoute des émotions et le bien-être corporel pour enrichir tes propositions de soutien non médical auprès des tout-petits.",
-    "Rappelle-toi de maintenir ta posture d'accompagnante en orientant les familles vers des professionnels qualifiés dès qu'un trouble physique ou psychologique profond dépasse ton champ de compétences.",
-    "Tu peux échanger avec les parents sur l'importance du toucher et de la détente dans les premiers mois pour favoriser la libération des tensions chez le nourrisson."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-af86344c023f",
-   "category": "soc",
-   "priority": false,
-   "title": "Le grand guide de l'allaitement",
-   "source": "Magicmaman",
-   "date": "10 novembre 2026",
-   "sortDate": "2026-11-10",
-   "url": "https://www.magicmaman.com/le-grand-guide-de-l-allaitement,3787648.asp",
-   "summary": "Cet article aborde les aspects pratiques et le vécu de l'allaitement maternel, incluant la gestion des inconforts, l'utilisation du tire-lait et le rythme des nuits. Il met l'accent sur l'importance pour la mère de s'écouter et de vivre cette période à son propre rythme.",
-   "auto": true,
-   "addedAt": "2026-11-10T13:21:09+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez les questions d'allaitement en valorisant l'écoute de soi et le respect du rythme maternel, sans pression de performance.",
-    "Proposez un espace d'écoute bienveillant sur la fatigue et l'organisation du quotidien, tout en orientant vers des professionnels qualifiés en cas de difficultés techniques ou de douleurs."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-74847205b7a8",
-   "category": "soc",
-   "priority": false,
-   "title": "Du Parlement européen à l'Élysée : Marine Tondelier raconte les dernières heures intenses avant son accouchement",
-   "source": "Marie Claire",
-   "date": "10 novembre 2026",
-   "sortDate": "2026-11-10",
-   "url": "https://www.marieclaire.fr/du-parlement-europeen-a-l-elysee-marine-tondelier-raconte-ses-dernieres-heures-intenses-avant-d-accoucher,1522989.asp",
-   "summary": "Dans un entretien, une femme politique partage son parcours difficile vers la maternité, marqué par l'infertilité, des fausses couches et une PMA, ainsi que sa fin de grossesse très active. Elle évoque également son quotidien de jeune maman allaitante, mettant en lumière l'intrication entre engagement public et maternité.",
-   "auto": true,
-   "addedAt": "2026-11-11T12:32:52+00:00",
-   "pageRead": true,
-   "points": [
-    "Utiliser ce témoignage pour ouvrir la discussion avec les parents sur la difficulté des parcours de PMA et la charge émotionnelle associée.",
-    "Aborder la question de la conciliation entre vie professionnelle intense et fin de grossesse en valorisant l'écoute des signaux corporels.",
-    "R rappeler que la doula soutient le vécu émotionnel des parents sans interférer avec les choix professionnels ou médicaux qu'ils font."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ca38e1d624a5",
-   "category": "soc",
-   "priority": false,
-   "title": "Sommeil de bébé : Kiabi Connect face aux alternatives gratuites",
-   "source": "Economie Matin",
-   "date": "10 novembre 2026",
-   "sortDate": "2026-11-10",
-   "url": "https://www.economiematin.fr/kiabi-connect-sommeil-parents-bebe",
-   "summary": "Face aux offres payantes de services et de produits dédiés au sommeil infantile proposées par des marques, de nombreuses alternatives gratuites existent pour les familles. Les centres de PMI, les bibliothèques municipales et les professionnels de santé offrent des ressources fiables et accessibles pour accompagner les parents dans la gestion du sommeil des jeunes enfants.",
-   "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe les parents que tu accompagnes sur l'existence de structures publiques gratuites, comme la PMI, vers lesquelles ils peuvent se tourner pour obtenir du soutien en cas de difficultés de sommeil.",
-    "Aide les familles à faire le tri face à la surabondance d'offres commerciales payantes en valorisant une approche relationnelle et des conseils de bon sens validés par les professionnels de santé.",
-    "Garde à l'esprit que les troubles du sommeil des nourrissons peuvent parfois cacher des problématiques médicales ou relationnelles complexes qui nécessitent une orientation vers un professionnel de santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-07095031f237",
-   "category": "soc",
-   "priority": false,
-   "title": "\"Hospitalisé 6 fois en ses 5 semaines de vie\" : Bonnie Wright (Harry Potter) révèle que son bébé a un problème de santé",
-   "source": "Magicmaman",
-   "date": "9 novembre 2026",
-   "sortDate": "2026-11-09",
-   "url": "https://www.magicmaman.com/hospitalise-6-fois-en-ses-5-semaines-de-vie-bonnie-wright-harry-potter-revele-que-son-bebe-a-un-probleme-de-sante,3787607.asp",
-   "summary": "L'actrice Bonnie Wright a partagé sur les réseaux sociaux que son second enfant, né fin septembre 2026, a dû être hospitalisé à plusieurs reprises au cours de ses cinq premières semaines de vie. Le nouveau-né reçoit des soins adaptés pour traiter un problème de santé congénital connu dès avant sa naissance. Malgré ces épreuves médicales, la mère décrit son bébé comme un enfant fort et apaisé.",
-   "auto": true,
-   "addedAt": "2026-11-12T13:37:31+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace de soutien émotionnel inconditionnel aux parents traversant des hospitalisations de nouveau-nés ou confrontés à des pathologies précoces.",
-    "Valider la détresse et l'anxiété parentale face à la maladie d'un tout-petit sans jamais chercher à émettre d'hypothèse médicale.",
-    "Soutenir les parents dans leur lien d'attachement avec leur bébé malgré le contexte médicalisé et les séparations liées aux soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-61e8974c7c0b",
-   "category": "soc",
-   "priority": false,
-   "title": "Ils disent « non » à la fermeture de la maternité de Mont-Saint-Martin",
-   "source": "Le Républicain Lorrain",
-   "date": "7 novembre 2026",
-   "sortDate": "2026-11-07",
-   "url": "https://www.republicain-lorrain.fr/videos/ils-disent-non-a-la-fermeture-de-la-maternite-de-mont-saint-martin-3zsmpsz",
-   "summary": "Un rassemblement a réuni des citoyens, des élus et des futures mères pour protester contre la fermeture annoncée de la maternité de Mont-Saint-Martin. Les manifestants dénoncent une décision perçue comme une injustice territoriale préjudiciable à la sécurité des familles. Cette mobilisation illustre l'attachement fort des habitants envers les services de santé de proximité.",
-   "auto": true,
-   "addedAt": "2026-11-08T11:48:42+00:00",
-   "pageRead": true,
-   "points": [
-    "Créer un espace d'écoute bienveillant pour permettre aux parents d'exprimer leurs craintes face à l'incertitude des lieux de naissance.",
-    "Soutenir l'expression de leurs émotions et de leur sentiment de vulnérabilité sans prendre parti dans les débats politiques ou administratifs.",
-    "S'abstenir de tout commentaire sur les choix stratégiques des établissements de santé et rediriger les questions médicales vers les professionnels compétents."
    ],
    "summaryAI": true,
    "enriched": true
