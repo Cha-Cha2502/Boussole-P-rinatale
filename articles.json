@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T20:31:25+00:00",
+ "updatedAt": "2026-12-13T19:48:11+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,12 +12,11 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
-  "Google Actualités « \"santé périnatale\" OR périnatalité » : <unknown>:2:252: not well-formed (invalid token)"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
   "10 page(s) d'articles lue(s)",
-  "IA : 10 article(s) résumé(s) et commenté(s)"
+  "IA : 5 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -319,7 +318,8 @@
   "a-4ca6d33d0e2b": "2026-11-26",
   "a-0ca73d05e403": "2026-12-11",
   "a-0c52efd4423a": "2026-12-08",
-  "a-da4d8f3f206f": "2026-12-11"
+  "a-da4d8f3f206f": "2026-12-11",
+  "a-3919e048268c": "2026-12-13"
  },
  "articles": [
   {
@@ -700,6 +700,48 @@
     "Encourager systématiquement les parents à profiter des ressources médicales publiques existantes, comme l'entretien prénatal précoce.",
     "Respecter strictement la limite de la profession en rappelant qu'aucun acte ou avis médical ne relève de l'accompagnement de la doula."
    ],
+   "enriched": true
+  },
+  {
+   "id": "a-9d2a092e6905",
+   "category": "sci",
+   "priority": false,
+   "title": "Guérir la drépanocytose avant la naissance, le pari ambitieux d'une équipe de chercheurs",
+   "source": "Franceinfo Santé",
+   "date": "13 décembre 2026",
+   "sortDate": "2026-12-13",
+   "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "Des chercheurs de l'institut Imagine à Paris développent un projet de thérapie génique visant à traiter la drépanocytose directement chez le fœtus, in utero. Cette maladie génétique douloureuse touche un nombre important de patients en France, mais les traitements actuels restent limités et réservés aux adultes.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true,
+   "points": [
+    "Se documenter sur les avancées de la médecine fœtale pour mieux comprendre les parcours de grossesse à haut risque.",
+    "Accueillir avec empathie les inquiétudes des parents confrontés à l'annonce d'une pathologie génétique pendant la grossesse.",
+    "Rappeler systématiquement que les aspects thérapeutiques et les diagnostics relèvent exclusivement du corps médical."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-0f0852ce4173",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement : +3,8 points de QI, 0,9 an d'études en plus et un revenu supérieur à 30 ans, selon une étude de 3 493 adultes",
+   "source": "JeChange",
+   "date": "13 décembre 2026",
+   "sortDate": "2026-12-13",
+   "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/allaitement-3-8-points-qi-0-9-an-etudes-salaire-superieur-30-ans",
+   "summary": "Une étude menée au Brésil sur des adultes suivis depuis leur naissance indique une corrélation positive entre la durée de l'allaitement maternel et de meilleurs scores à des tests cognitifs ou un niveau d'études plus élevé. Les auteurs rappellent toutefois qu'il s'agit d'une observation statistique globale et non d'une règle individuelle, tout en soulignant l'importance du soutien à l'allaitement après la naissance.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true,
+   "points": [
+    "Soutenir les mères dans leur projet d'allaitement sans jamais culpabiliser celles qui font le choix de ne pas allaiter ou d'arrêter tôt.",
+    "Discuter de l'importance du soutien de l'entourage et des professionnels pour les mères qui souhaitent prolonger l'allaitement dans les premiers mois.",
+    "Informer de manière nuancée en évitant d'établir des liens causaux simplistes entre les choix d'alimentation infantile et le développement futur de l'enfant."
+   ],
+   "summaryAI": true,
    "enriched": true
   },
   {
@@ -1914,43 +1956,22 @@
    "enriched": true
   },
   {
-   "id": "a-f9a0ec49d683",
-   "category": "sci",
+   "id": "a-8b523554334a",
+   "category": "pol",
    "priority": false,
-   "title": "Un rapport avertit d’une perte de la suppression virale chez les femmes vivant avec le VIH après l’accouchement et appelle à intensifier leur suivi médical.",
-   "source": "Demócrata",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://www.democrata.es/fr/sante/un-rapport-avertit-d-une-perte-de-la-suppression-virale-chez-les-femmes-vivant-avec-le-vih-apres-l-accouchement-et-appelle-a-intensifier-leur-suivi-medical/",
-   "summary": "Des recherches récentes indiquent qu'une part non négligeable de femmes vivant avec le VIH perd sa suppression virale au cours de la première année suivant l'accouchement. Cette situation met en lumière la nécessité de renforcer le suivi clinique et l'accompagnement de ces mères durant le post-partum.",
+   "title": "Grand format \"C'est injuste et dangereux\" : des urgences aux maternités, les fermetures s'enchaînent dans les hôpitaux de France",
+   "source": "Actu.fr",
+   "date": "13 décembre 2026",
+   "sortDate": "2026-12-13",
+   "url": "https://actu.fr/societe/c-est-injuste-et-dangereux-des-urgences-aux-maternites-les-fermetures-s-enchainent-dans-les-hopitaux-de-france_65159494.html",
+   "summary": "Les hôpitaux français font face à des fermetures temporaires ou définitives de services, incluant des maternités et des unités pédiatriques, en raison de manques d'effectifs et de tensions financières. Cette situation fragilise l'organisation globale des soins et pèse lourdement sur des équipes médicales épuisées.",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
+   "addedAt": "2026-12-13T19:48:11+00:00",
    "pageRead": true,
    "points": [
-    "Renforcer l'écoute attentive des jeunes mères quant à leur fatigue et à la régularité de leur parcours de soins global.",
-    "Encourager activement les parents à maintenir le lien avec l'équipe médicale, en particulier pour les suivis de santé spécifiques.",
-    "Ne formuler aucun avis médical sur les traitements ou les charges virales, en s'en tenant strictement au soutien émotionnel et pratique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2553e5c21b2d",
-   "category": "sci",
-   "priority": false,
-   "title": "Grossesse : \"Il n’y a pas de petit verre\", rappelle la nouvelle campagne de prévention",
-   "source": "Doctissimo",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/grossesse-il-ny-a-pas-de-petit-verre-rappelle-la-nouvelle-campagne-de-prevention-834554.htm",
-   "summary": "Une campagne de sensibilisation menée par les autorités sanitaires rappelle l'absence de seuil sécurisé pour la consommation d'alcool pendant la grossesse et détaille les risques de complications fœtales. Elle insiste sur la nécessité d'accompagner les femmes avec empathie pour favoriser l'arrêt de la consommation sans isolement.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Sensibiliser les futurs parents aux recommandations de santé publique avec tact, en ouvrant un dialogue de confiance sur le bien-être de la grossesse.",
-    "Proposer une présence sécurisante et ouverte à l'écoute des difficultés personnelles, sans jugement moral.",
-    "Laisser la prise en charge de l'addiction ou des conseils thérapeutiques aux professionnels de santé habilités."
+    "Prendre en compte l'anxiété croissante des parents face à la raréfaction des structures de soins et des maternités locales.",
+    "Aider les familles à anticiper leur parcours de naissance en identifiant plusieurs options de lieux de suivi et d'accouchement.",
+    "Éviter de porter un jugement sur les choix des structures hospitalières tout en validant le ressenti des parents face aux difficultés du système."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2122,6 +2143,34 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-9a17e296272c",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé parental 2026 : conditions, durée et indemnisation CAF",
+   "source": "Aide-Sociale.fr",
+   "date": "10 décembre 2026",
+   "sortDate": "2026-12-10",
+   "url": "https://www.aide-sociale.fr/conge-parental-caf/",
+   "summary": "Congé parental d’éducation 2026 : conditions, durée, renouvellement, démarches et indemnisation CAF (PreParE jusqu’à 459,70 €/mois). Guide complet.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-2cbdcd911ee9",
+   "category": "pol",
+   "priority": false,
+   "title": "Piémont Cévenol : électrification, zones économiques et maternité de Ganges abordés en conseil communautaire",
+   "source": "Le réveil de midi",
+   "date": "10 décembre 2026",
+   "sortDate": "2026-12-10",
+   "url": "https://www.lereveildumidi.fr/politique/pi%C3%A9mont-c%C3%A9venol-%C3%A9lectrification,-zones-%C3%A9conomiques-et-maternit%C3%A9-de-ganges-abord%C3%A9s-en-conseil-communautaire",
+   "summary": "Réunis ce mercredi 9 décembre à Gailhan, les élus de la communauté de communes du Piémont cévenol ont adopté une série de délibérations tournées vers l’avenir du territoire.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true
   },
   {
    "id": "a-1f49efdd6cea",
@@ -2706,6 +2755,20 @@
    "enriched": true
   },
   {
+   "id": "a-970ed7593975",
+   "category": "pol",
+   "priority": false,
+   "title": "Un accouchement surprise à domicile : cette petite fille est le premier bébé né dans ce village de Vendée depuis dix ans",
+   "source": "lanouvellerepublique.fr",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.lanouvellerepublique.fr/vendee/un-accouchement-surprise-a-domicile-cette-petite-fille-est-le-premier-bebe-ne-dans-ce-village-de-vendee-depuis-dix-ans-1796311147",
+   "summary": "En Vendée, la commune d’Angles n’avait pas connu de naissance depuis dix ans. Le 27 octobre 2026, la petite Lyna est venue au monde chez ses parents.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-ad61ffe0c723",
    "category": "pol",
    "priority": false,
@@ -3125,88 +3188,39 @@
    "enriched": true
   },
   {
-   "id": "a-be07bf45a074",
-   "category": "pol",
+   "id": "a-f9194fad8c4e",
+   "category": "soc",
    "priority": false,
-   "title": "Mutuelle entreprise : qui paie la cotisation en cas de congé supplémentaire de naissance",
-   "source": "Magnolia.fr",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.magnolia.fr/actualites/sante/%20mutuelle-entreprise-paiement-cotisation-conge-supplementaire-naissance",
-   "summary": "Le congé supplémentaire de naissance, en vigueur depuis juillet 2026, permet aux parents de prolonger leur absence de deux mois après les congés initiaux. Cette période entraîne une suspension du contrat de travail, ce qui modifie les conditions de maintien de la mutuelle d'entreprise selon les règles de financement de l'employeur. Les indemnités journalières versées par l'Assurance maladie ne constituent pas un complément de salaire permettant d'imposer automatiquement la participation patronale à la complémentaire santé.",
+   "title": "Papa de 5 enfants, Romain Sardou pose avec Kym Thiriot, mère de ses 2 derniers : 4 mois après la naissance de leur fille, le couple réuni aux Folies Bergère pour leur projet commun",
+   "source": "Purepeople",
+   "date": "13 décembre 2026",
+   "sortDate": "2026-12-13",
+   "url": "https://www.purepeople.com/article/papa-de-5-enfants-romain-sardou-pose-avec-kym-thiriot-mere-de-ses-2-derniers-4-mois-apres-la-naissance-de-leur-fille-le-couple-reuni-aux-folies-bergere-pour-leur-projet-commun_a556978/1",
+   "summary": "Un couple d'artistes partage son quotidien partagé entre la reprise rapide d'une activité professionnelle intense après une naissance et la gestion de la vie de famille. La jeune mère évoque notamment les défis logistiques liés à la poursuite de l'allaitement tout en participant à la création d'un spectacle.",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
+   "addedAt": "2026-12-13T19:48:11+00:00",
    "pageRead": true,
    "points": [
-    "Informer les parents sur l'existence de ce nouveau congé de naissance et sur l'importance de vérifier leur couverture santé durant cette période.",
-    "Encourager les couples à anticiper les impacts administratifs et financiers d'une suspension de contrat sur leurs dépenses de santé.",
-    "Rappeler que les questions relatives aux contrats de travail et aux cotisations sociales relèvent des RH ou de l'administration, et non du champ d'expertise de la doula."
+    "Discuter avec les parents de la difficulté de concilier la reprise professionnelle, la vie artistique ou intense et le post-partum immédiat.",
+    "Valoriser l'écoute des besoins de la mère et du couple pour aménager au mieux leur quotidien malgré les contraintes extérieures.",
+    "Soutenir la parentalité réelle en reconnaissant la fatigue inhérente aux premiers mois de vie d'un bébé et aux multiples responsabilités."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-377c410711de",
-   "category": "pol",
+   "id": "a-eca4827e3b8d",
+   "category": "soc",
    "priority": false,
-   "title": "Une FIV peut coûter plus de 15 000 dollars par cycle et une doula privée 3 000 dollars : ce que change réellement le nouveau paquet de mesures du Conseil municipal de New York sur la fertilité, les doulas et la contraception",
-   "source": "Secret NYC",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://secretnyc.co/fr/conseil-fertilite-fiv-doula-contraception/",
-   "summary": "Le Conseil municipal de New York a adopté un ensemble de mesures législatives visant à améliorer l'accès aux traitements de fertilité, à la contraception et aux services de doulas. Ces textes renforcent l'information du public sur les aides financières disponibles et renforcent l'application des lois protégeant la présence des doulas dans les établissements de soins. L'accès à ces accompagnements reste toutefois marqué par des coûts élevés et des taux d'utilisation encore limités.",
+   "title": "L'Italie consacre 300 000 euros à des espaces d'allaitement dans les lieux de culture",
+   "source": "Foro3D",
+   "date": "13 décembre 2026",
+   "sortDate": "2026-12-13",
+   "url": "https://foro3d.com/fr/2026/diciembre/italia-destina-300000-euros-a-espacios-de-lactancia-en-lugares-de-cult.html",
+   "summary": "L'Italie consacrera 300 000 euros en 2027 à créer des espaces d'allaitement et de soins pour les nouveau-nés dans les lieux de culture, selon la loi 222 de 2026, publiée le 2 décembre et en vigueur depuis le 17 décembre.",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter avec les parents de l'importance de connaître leurs droits en matière d'accompagnement et de présence de leur doula en structure de soins.",
-    "Soutenir l'accès à l'information sur les ressources disponibles pour les familles, tout en restant consciente des freins financiers que rencontrent certains parents.",
-    "Laisser aux professionnels médicaux la responsabilité de l'organisation interne des structures de soin tout en soutenant l'autonomie des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-6242b4e62d41",
-   "category": "pol",
-   "priority": false,
-   "title": "Grossesse : les soins de maternité pris en charge dès le début",
-   "source": "rts.ch",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.rts.ch/info/sante/2026/article/grossesse-les-soins-de-maternite-pris-en-charge-des-le-debut-29427347.html",
-   "summary": "Dès 2027, les femmes enceintes ne paieront plus de franchise ni de quote-part dès le début de leur grossesse et les sages-femmes pourront déclarer directement le début de la grossesse. Le Conseil fédéral renforce également l'accès aux soins, notamment en facilitant les traitements hors canton et en élargissant le rôle des pharmaciens.",
-   "auto": true,
-   "addedAt": "2026-11-27T14:50:24+00:00",
-   "pageRead": true,
-   "points": [
-    "Informez-vous sur les évolutions réglementaires et administratives de l'accès aux soins pour mieux orienter les familles dans leurs démarches.",
-    "Rappelez aux parents que les aspects administratifs et financiers de la grossesse font l'objet d'aménagements légaux qu'il est utile de suivre.",
-    "Restez dans votre rôle d'écoute et de soutien, sans vous substituer aux professionnels de santé habilités à formaliser le suivi médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-8148ce42dc27",
-   "category": "pol",
-   "priority": false,
-   "title": "Santé : infirmières et sages-femmes expriment leurs inquiétudes",
-   "source": "L'Union (Sonapresse)",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.union.sonapresse.com/fr/sante-infirmieres-et-sages-femmes-expriment-leurs-inquietudes",
-   "summary": "La ministre de la Santé de Libreville a rencontré un collectif de sages-femmes et d'infirmières diplômées en attente de régularisation administrative et d'intégration à la Fonction publique. Bien que des commissions de traitement aient été mises en place par le gouvernement, les professionnels de santé expriment des doutes face aux retards persistants. Cette situation met en lumière les difficultés d'organisation et les tensions au sein du personnel soignant local.",
-   "auto": true,
-   "addedAt": "2026-11-28T13:59:10+00:00",
-   "pageRead": true,
-   "points": [
-    "Échangez avec les parents sur le climat de tension possible dans les structures de soins pour les aider à anticiper leurs parcours de naissance.",
-    "Valorisez le rôle des sages-femmes tout en rappelant que la doula n'a pas vocation à se substituer au personnel médical en sous-effectif.",
-    "Soutenez l'écoute active des craintes des parents concernant l'accès aux soins et la disponibilité des équipes hospitalières."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true
   },
   {
    "id": "a-d924c773fdd1",
@@ -3559,6 +3573,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-3dca7ba3c849",
+   "category": "soc",
+   "priority": false,
+   "title": "Maternité de Sarlat : plusieurs élus de Dordogne écrivent à la ministre pour éviter toute fermeture",
+   "source": "ici.fr",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/le-depute-sebastien-peytavie-interpelle-le-gouvernement-sur-le-risque-de-ne-plus-jamais-pouvoir-accoucher-a-sarlat-4518352",
+   "summary": "Le député Sébastien Peytavie, le maire Basile Fanier, et d",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true
   },
   {
    "id": "a-624cb598360e",
@@ -4394,69 +4422,6 @@
     "Comprenez mieux le parcours exigeant des sages-femmes pour valoriser leur rôle médical essentiel auprès des parents que vous accompagnez.",
     "Facilitez la collaboration en expliquant aux parents la complémentarité entre votre soutien émotionnel et le suivi clinique rigoureux assuré par les sages-femmes.",
     "Gardez à l'esprit que les sages-femmes ont une formation médicale poussée, ce qui implique de ne jamais interférer dans leurs décisions ou diagnostics."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-4b1951e53cc8",
-   "category": "soc",
-   "priority": false,
-   "title": "La Leche League : À Gap, des rencontres pour accompagner les mères dans l'allaitement",
-   "source": "ram05",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://ram05.fr/la-leche-league-a-gap-des-rencontres-pour-accompagner-les-meres-dans-lallaitement",
-   "summary": "L'organisation La Leche League développe son réseau de soutien de mère à mère en proposant de nouvelles réunions mensuelles animées par des bénévoles formées, notamment à Gap. Ces rencontres permettent aux mères de se réunir pour partager leurs expériences, poser leurs questions et trouver du réconfort autour de l'allaitement. L'objectif est de favoriser l'entraide et le partage d'informations entre parents sur ces sujets.",
-   "auto": true,
-   "addedAt": "2026-11-19T14:13:46+00:00",
-   "pageRead": true,
-   "points": [
-    "Orienter les parents vers ces groupes de parole locaux pour compléter l'accompagnement émotionnel et pratique sur l'allaitement.",
-    "Faciliter l'expression du vécu des mères en proposant un espace d'écoute bienveillant inspiré des dynamiques de soutien par les pairs.",
-    "Veiller à ne pas formuler de recommandations médicales sur l'allaitement et passer le relais aux associations spécialisées ou aux professionnels de santé habilités."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-f4d29ca4c921",
-   "category": "soc",
-   "priority": false,
-   "title": "PMA : après le témoignage de Marie Portolano, une psychologue explique ce qui peut rapprocher un couple",
-   "source": "Doctissimo",
-   "date": "19 novembre 2026",
-   "sortDate": "2026-11-19",
-   "url": "https://www.doctissimo.fr/grossesse/avant-la-grossesse/pma/pma-apres-le-temoignage-de-marie-portolano-une-psychologue-explique-ce-qui-peut-rapprocher-un-couple-833724.htm",
-   "summary": "Les parcours de PMA impliquent une forte charge émotionnelle, marquée par l'attente, les examens répétés et la médicalisation de l'intime. Si ces épreuves peuvent fragiliser les couples, certains parviennent à traverser cette période en renforçant leur solidarité et leur communication. Les professionnels rappellent que chaque parcours est unique et que la manière de vivre l'épreuve dépend avant tout de la dynamique propre à chaque couple.",
-   "auto": true,
-   "addedAt": "2026-11-20T13:54:39+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace de parole bienveillant pour exprimer la fatigue psychologique et l'impact de la médicalisation sur l'intimité du couple.",
-    "Valoriser l'importance de la communication et du soutien mutuel face aux épreuves de l'infertilité.",
-    "Éviter de généraliser les expériences individuelles et ne formuler aucun avis médical sur les protocoles de procréation."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2cbf847d56d6",
-   "category": "soc",
-   "priority": false,
-   "title": "Les Rencontres de magicmaman : retour sur notre journée dédiée à l'allaitement",
-   "source": "Magicmaman",
-   "date": "18 novembre 2026",
-   "sortDate": "2026-11-18",
-   "url": "https://www.magicmaman.com/les-rencontres-de-magicmaman-retour-sur-notre-journee-dediee-a-l-allaitement,3787591.asp",
-   "summary": "Des événements dédiés à l'allaitement permettent aux parents et futurs parents de rencontrer divers professionnels, tels que des consultantes en lactation et des sages-femmes. Ces espaces d'échange favorisent le partage d'expériences et offrent des temps de bien-être, notamment à travers le yoga et la naturopathie. L'objectif est d'accompagner les familles dans leurs questionnements tout en créant du lien social.",
-   "auto": true,
-   "addedAt": "2026-11-18T13:44:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Encourager les parents à participer à des temps d'échange collectifs pour briser l'isolement et partager leurs expériences des premiers mois.",
-    "Valoriser l'importance d'être entouré par des professionnels spécialisés, comme les consultantes en lactation, pour surmonter les difficultés d'alimentation.",
-    "Proposer des espaces de détente et d'écoute adaptés aux jeunes parents, tout en maintenant la distinction claire avec les actes thérapeutiques."
    ],
    "summaryAI": true,
    "enriched": true
