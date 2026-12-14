@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T19:48:11+00:00",
+ "updatedAt": "2026-12-14T22:11:10+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,11 +12,12 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
+  "Google Actualités « grossesse recommandation HAS OR \"Santé publique France\" » : <unknown>:2:252: not well-formed (invalid token)"
  ],
  "journal": [
-  "10 page(s) d'articles lue(s)",
-  "IA : 5 article(s) résumé(s) et commenté(s)"
+  "22 page(s) d'articles lue(s)",
+  "IA : 10 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -319,7 +320,10 @@
   "a-0ca73d05e403": "2026-12-11",
   "a-0c52efd4423a": "2026-12-08",
   "a-da4d8f3f206f": "2026-12-11",
-  "a-3919e048268c": "2026-12-13"
+  "a-3919e048268c": "2026-12-13",
+  "a-b63d622ff1ee": "2026-12-14",
+  "a-b477974241fe": "2026-12-14",
+  "a-c0b7316499e9": "2026-12-14"
  },
  "articles": [
   {
@@ -700,6 +704,27 @@
     "Encourager systématiquement les parents à profiter des ressources médicales publiques existantes, comme l'entretien prénatal précoce.",
     "Respecter strictement la limite de la profession en rappelant qu'aucun acte ou avis médical ne relève de l'accompagnement de la doula."
    ],
+   "enriched": true
+  },
+  {
+   "id": "a-59edad83deb4",
+   "category": "sci",
+   "priority": false,
+   "title": "Sommeil de bébé : cette habitude de couchage dangereuse serait sous-estimée",
+   "source": "Parents.fr",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.parents.fr/actualites/etre-parent/sommeil-de-bebe-cette-pratique-dangereuse-serait-encore-sous-estimee-par-les-parents-selon-une-etude-1163484",
+   "summary": "Une étude américaine récente portant sur les habitudes de sommeil des nourrissons met en lumière la persistance de pratiques de couchage à risque, notamment l'endormissement sur le canapé. Les résultats montrent un décalage entre les connaissances théoriques des parents et leur mise en pratique réelle au quotidien. Les chercheurs soulignent un manque de conscience des familles concernant la dangerosité spécifique de certaines surfaces de sommeil.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder la question des lieux de sommeil de manière ouverte et sans culpabilité pour comprendre les habitudes réelles de la famille la nuit.",
+    "Fournir des informations claires sur la sécurité du couchage, notamment sur les risques liés aux canapés et aux lits d'adultes, en tenant compte de la fatigue des parents.",
+    "Laisser aux professionnels de santé le soin de poser les diagnostics ou de prescrire des consignes médicales strictes, tout en soutenant l'écoute des recommandations."
+   ],
+   "summaryAI": true,
    "enriched": true
   },
   {
@@ -1935,25 +1960,81 @@
    "enriched": true
   },
   {
-   "id": "a-a7d68cd83b5f",
-   "category": "sci",
+   "id": "a-565e9f917712",
+   "category": "pol",
    "priority": false,
-   "title": "\"Il n'y a pas de petit verre\" : sur l'alcool pendant la grossesse, cette campagne rappelle le principe de précaution essentiel",
-   "source": "Magicmaman",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://www.magicmaman.com/il-n-y-a-pas-de-petit-verre-sur-l-alcool-pendant-la-grossesse-cette-campagne-rappelle-le-principe-de-precaution-essentiel,3787938.asp",
-   "summary": "Une campagne de Santé publique France rappelle que toute consommation d'alcool pendant la grossesse comporte des risques pour le fœtus, soulignant qu'aucun seuil sans danger n'existe. Elle met en avant l'importance d'informer sur les troubles du spectre de l'alcoolisation fœtale et de déconstruire les idées reçues sur les petits verres occasionnels.",
+   "title": "Congé de naissance : fin de la compensation financière pour les crèches PSU au 31 décembre",
+   "source": "Les pros de la petite enfance",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.lesprosdelapetiteenfance.fr/conge-de-naissance-fin-de-la-compensation-financiere-pour-les-creches-psu-au-31-decembre/",
+   "summary": "Le dispositif exceptionnel de compensation financière mis en place par la CNAF pour les crèches PSU face aux impacts du congé de naissance prend fin au 31 décembre 2026. Cette mesure temporaire permettait de couvrir les heures contractualisées non effectuées en raison de la prise de ce congé supplémentaire par les familles. Les structures ne pourront plus bénéficier de cette aide pour les reports d'accueil prévus après cette date.",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
+   "addedAt": "2026-12-14T22:11:10+00:00",
    "pageRead": true,
    "points": [
-    "Transmettre l'information officielle sur le principe de précaution 'zéro alcool' de manière factuelle et sans culpabiliser les parents.",
-    "Soutenir l'écoute autour des difficultés de sevrage en orientant systématiquement vers le corps médical ou les structures spécialisées adaptées.",
-    "Respecter strictement son rôle non médical en ne posant aucun diagnostic ni en évaluant les risques de consommation passés."
+    "Discuter avec les parents de l'impact organisationnel de l'arrivée de l'enfant et de l'articulation potentielle avec les nouveaux congés de naissance.",
+    "Aider les familles à anticiper le mode de garde de leur nouveau-né en tenant compte des calendriers des structures d'accueil.",
+    "Éviter toute prise de position sur les aspects administratifs ou financiers du congé, en renvoyant les parents vers les organismes compétents."
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-e6ae81db71ea",
+   "category": "pol",
+   "priority": false,
+   "title": "Meurthe-et-Moselle. Maternité de Mont-Saint-Martin : le plan de sauvegarde de l’emploi validé",
+   "source": "Le Republicain Lorrain",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.republicain-lorrain.fr/social/2026/12/14/maternite-de-mont-saint-martin-le-plan-de-sauvegarde-de-l-emploi-valide",
+   "summary": "Samedi 12 décembre, a eu lieu le dernier accouchement à la maternité de Mont-Saint-Martin. En parallèle de la réorganisation du service pour les ...",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-6b2ea89ab52d",
+   "category": "pol",
+   "priority": false,
+   "title": "\"Il est inconcevable qu’on puisse démanteler la maternité de Sarreguemines\", le syndicat FO appelle à la mobilisation le 7 janvier",
+   "source": "Radio Mélodie",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.radiomelodie.com/a/23714-il-est-inconcevable-quon-puisse-demanteler-la-maternite-de-sarreguemines-le-syndicat-fo-appelle-a-la-mobilisation-le-7-janvier",
+   "summary": "Il y a quelques jours, le conseil de surveillance de l’hôpital de Forbach s’est réuni et a voté une motion en faveur d’une maternité unique en Moselle-Est, implantée à l’hôpital Marie-Madeleine. Une décision qui fait...",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-e6580097bde1",
+   "category": "pol",
+   "priority": false,
+   "title": "L'entreprise de crèches où un bébé a été oublié après la fermeture s'exprime : \"Nous ne pouvons pas minimiser\"",
+   "source": "Magicmaman",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.magicmaman.com/l-entreprise-de-creches-ou-un-bebe-a-ete-oublie-apres-la-fermeture-s-exprime-nous-ne-pouvons-pas-minimiser,3788466.asp",
+   "summary": "Une crèche a été fermée avant l'horaire prévu, alors qu'un bébé se trouvait encore à l'intérieur. Une enquête a été ouverte suite à une plainte du père.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-eb78f03de2fb",
+   "category": "pol",
+   "priority": false,
+   "title": "Le Conseil national de l’Ordre des sages-femmes engage des poursuites contre le SYNGOF et l’association « La Femme",
+   "source": "Conseil national de l'Ordre des sages-femmes",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.ordre-sages-femmes.fr/2026/le-conseil-national-de-lordre-des-sages-femmes-engage-des-poursuites-contre-le-syngof-et-lassociation-la-femme/",
+   "summary": "À l’occasion du congrès Paris Santé Femme, un livret du SYNGOF comportant des propos diffamatoires et des affirmations mensongères à l’encontre de la",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
   },
   {
    "id": "a-8b523554334a",
@@ -1972,6 +2053,27 @@
     "Prendre en compte l'anxiété croissante des parents face à la raréfaction des structures de soins et des maternités locales.",
     "Aider les familles à anticiper leur parcours de naissance en identifiant plusieurs options de lieux de suivi et d'accouchement.",
     "Éviter de porter un jugement sur les choix des structures hospitalières tout en validant le ressenti des parents face aux difficultés du système."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-eca4827e3b8d",
+   "category": "pol",
+   "priority": false,
+   "title": "L'Italie consacre 300 000 euros à des espaces d'allaitement dans les lieux de culture",
+   "source": "Foro3D",
+   "date": "13 décembre 2026",
+   "sortDate": "2026-12-13",
+   "url": "https://foro3d.com/fr/2026/diciembre/italia-destina-300000-euros-a-espacios-de-lactancia-en-lugares-de-cult.html",
+   "summary": "Une nouvelle loi en Italie prévoit le financement de la création d'espaces d'allaitement et de soins pour les nourrissons dans divers lieux culturels tels que les musées et les bibliothèques. Ces installations, conçues pour favoriser la parité parentale, mettront à disposition des équipements adaptés comme des tables à langer et des points d'eau potable.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true,
+   "points": [
+    "Sensibilise les parents à l'importance de repérer les lieux publics adaptés pour faciliter leurs sorties avec un nouveau-né.",
+    "Discute avec les familles de la place du co-parent dans les soins en-dehors du foyer, favorisée par l'aménagement de ces espaces mixtes.",
+    "Observe comment l'accessibilité des lieux publics influence l'autonomie des jeunes parents, un sujet que tu peux aborder lors de tes discussions sur le post-partum."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2170,6 +2272,20 @@
    "summary": "Réunis ce mercredi 9 décembre à Gailhan, les élus de la communauté de communes du Piémont cévenol ont adopté une série de délibérations tournées vers l’avenir du territoire.",
    "auto": true,
    "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-742ef87a41dd",
+   "category": "pol",
+   "priority": false,
+   "title": "En l’espace de trois ans, il aide deux fois sa femme à accoucher sur le parking du même hôpital, à seulement 4 places d’écart",
+   "source": "Ouest-France",
+   "date": "10 décembre 2026",
+   "sortDate": "2026-12-10",
+   "url": "https://www.ouest-france.fr/societe/faits-divers/en-lespace-de-trois-ans-il-aide-deux-fois-sa-femme-a-accoucher-sur-le-parking-du-meme-hopital-a-seulement-4-places-decart-000d50ce-f3e2-11f1-af69-3079f260c458",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
    "pageRead": true
   },
   {
@@ -2419,6 +2535,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-28b713e613d5",
+   "category": "pol",
+   "priority": false,
+   "title": "À Reuilly, un pommier planté en l’honneur des bébés nés en 2026",
+   "source": "lanouvellerepublique.fr",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.lanouvellerepublique.fr/indre/commune/reuilly/a-reuilly-un-pommier-plante-en-l-honneur-des-bebes-nes-en-2026-1796652074",
+   "summary": "Samedi 28 novembre 2026, la municipalité de Reuilly a mis à l’honneur les nouveau-nés de l’année",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
   },
   {
    "id": "a-47ec3730403f",
@@ -3021,168 +3151,99 @@
    "enriched": true
   },
   {
-   "id": "a-08e2df4dab87",
-   "category": "pol",
+   "id": "a-7a15c07a6ca8",
+   "category": "soc",
    "priority": false,
-   "title": "«Nous ne laisserons pas notre maternité disparaître» : deux manifestations annoncées pour demander la reprise des accouchements à Landerneau",
-   "source": "Ouest-France",
-   "date": "27 novembre 2026",
-   "sortDate": "2026-11-27",
-   "url": "https://www.ouest-france.fr/sante/hopital/nous-ne-laisserons-pas-notre-maternite-disparaitre-deux-manifestations-annoncees-pour-demander-la-reprise-des-accouchements-a-landerneau-eb16e9c8-ea4f-11f1-8e4e-f44a9b15a834",
-   "summary": "Deux manifestations sont organisées pour exiger la reprise des accouchements à la maternité de Landerneau. Ce mouvement citoyen témoigne de la mobilisation locale face aux fermetures de services de proximité.",
+   "title": "REPORTAGE. Allaitement, nuits sans sommeil, épuisement psychologique… Des pharmacies prennent soin des mères après l'accouchement pour \"réhumaniser cette période\"",
+   "source": "franceinfo",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.franceinfo.fr/sante/grossesse/reportage-allaitement-nuits-sans-sommeil-epuisement-psychologique-des-pharmacies-prennent-soin-des-meres-apres-l-accouchement-pour-rehumaniser-cette-periode_8327715.html",
+   "summary": "Certaines pharmacies proposent désormais des consultations gratuites dédiées au post-partum pour accompagner les mères dans les premiers mois. Ces rendez-vous permettent d'aborder l'allaitement, les soins du bébé et le portage tout en évaluant la santé mentale des jeunes mères. Cette initiative répond à un enjeu de santé publique majeur face à l'épuisement maternel et au risque de détresse psychologique.",
    "auto": true,
-   "addedAt": "2026-11-27T14:50:24+00:00",
+   "addedAt": "2026-12-14T22:11:10+00:00",
    "pageRead": true,
    "points": [
-    "Aborder avec les parents l'impact de l'organisation locale des soins sur leur projet de naissance.",
-    "Offrir un espace d'écoute pour exprimer leurs inquiétudes face aux modifications de parcours de soins.",
-    "R rappeler que la doula n'intervient pas dans les décisions politiques ou la gestion des structures hospitalières."
+    "S'informer sur les structures et réseaux locaux de proximité vers lesquels orienter les mères en cas de grande fatigue ou de détresse psychologique.",
+    "Valider la réalité de l'épuisement du post-partum lors des échanges pour libérer la parole des parents sans jugement.",
+    "Rappeler que le soutien des parents relève d'une approche globale non médicale, tout en orientant vers des professionnels qualifiés en cas de risque pour la santé mentale."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-692a338e0665",
-   "category": "pol",
+   "id": "a-5e6aa0b22fde",
+   "category": "soc",
    "priority": false,
-   "title": "Sept gynécologues-obstétriciens candidats pour rejoindre la maternité de Mont-Saint-Martin",
+   "title": "Allaitement, nuits sans sommeil, épuisement : ces pharmacies prennent aussi soin des jeunes mamans après l'accouchement",
+   "source": "Doctissimo",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/allaitement-nuits-sans-sommeil-epuisement-ces-pharmacies-prennent-aussi-soin-des-jeunes-mamans-apres-laccouchement-839142.htm",
+   "summary": "Pour offrir un espace d'écoute aux jeunes mamans, certaines pharmacies proposent des consultations gratuites consacrées au post-partum.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-7e158100e25a",
+   "category": "soc",
+   "priority": false,
+   "title": "Journée de Noël à la maternité de la Polyclinique du Parc à Caen",
+   "source": "Elsan",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.elsan.care/fr/maternite-polyclinique-parc-caen/nos-actualites/journee-de-noel-la-maternite-de-la-polyclinique-du",
+   "summary": "Une polyclinique organise une journée d'ateliers dédiée aux futurs et jeunes parents, abordant des thématiques telles que le portage, l'allaitement, les soins du nouveau-né et les premiers secours. Cet événement permet aux familles de rencontrer les équipes de la maternité, de poser leurs questions et d'obtenir des conseils adaptés dans un cadre convivial.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true,
+   "points": [
+    "Tu peux t'informer sur les initiatives locales proposées par les maternités de ta région pour orienter les parents vers des ateliers complémentaires.",
+    "Ces espaces d'échange montrent l'importance d'aborder la parentalité sous un angle pratique et rassurant pour les familles.",
+    "Rappelle aux parents que les ateliers de premiers secours ou de soins prodigués par le personnel soignant ne remplacent pas ton accompagnement émotionnel, mais constituent un complément utile."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-2a7781da5633",
+   "category": "soc",
+   "priority": false,
+   "title": "Post-partum : un accompagnement gratuit des jeunes mamans après l'accouchement à la pharmacie de Cérans-Foulletourte",
    "source": "ici.fr",
-   "date": "27 novembre 2026",
-   "sortDate": "2026-11-27",
-   "url": "https://www.ici.fr/grand-est/meurthe-et-moselle-54/mont-saint-martin/sept-gynecologues-obstetriciens-candidats-pour-rejoindre-la-maternite-de-mont-saint-martin-5540673",
-   "summary": "La maternité de l'hôpital de Mont-Saint-Martin fait face à une menace de fermeture et à un arrêt programmé des accouchements malgré la mobilisation d'élus locaux. Ces derniers affirment avoir trouvé sept gynécologues-obstétriciens candidats pour rejoindre l'établissement. Néanmoins, la direction du groupe SOS Santé et les instances de coordination périnatale rappellent que ces profils nécessitent de vérifier les équivalences de diplômes et les conditions d'exercice.",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-maine/post-partum-un-accompagnement-gratuit-des-jeunes-mamans-apres-l-accouchement-a-la-pharmacie-de-cerans-foulletourte-5012540",
+   "summary": "Des pharmacies mettent en place des espaces d'accompagnement gratuits et dédiés au post-partum pour soutenir les jeunes mères face à la fatigue, aux difficultés psychologiques ou aux questions liées à l'allaitement. Ces rendez-vous permettent également de repérer les situations d'isolement ou de détresse afin de réorienter si besoin les parents vers des professionnels de santé.",
    "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
+   "addedAt": "2026-12-14T22:11:10+00:00",
    "pageRead": true,
    "points": [
-    "Informer les parents suivis dans votre secteur des actualités locales concernant l'ouverture ou la fermeture potentielle des structures de naissance pour les aider à anticiper leur projet.",
-    "Soutenir l'expression des inquiétudes des couples face à l'instabilité de l'offre de soins périnataux près de chez eux, tout en restant neutre sur les décisions administratives.",
-    "Reconnaître strictement ses limites en ne prenant pas position sur les aspects administratifs ou médicaux des recrutements hospitaliers, et renvoyer vers les réseaux de périnatalité officiels."
+    "Inspire-toi de cette démarche pour valoriser l'écoute active et inconditionnelle de la mère, souvent oubliée au profit du seul nouveau-né.",
+    "Identifie les ressources de proximité (pharmacies, réseaux de santé) vers lesquelles tu pourras orienter les parents en cas de besoin spécifique ou de signe de détresse.",
+    "Garde à l'esprit ton rôle non médical : si une maman exprime des souffrances physiques ou psychologiques intenses, encourage-la à consulter une sage-femme, un médecin ou un psychologue."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-6f9498df49c2",
-   "category": "pol",
+   "id": "a-e7aea54055ed",
+   "category": "soc",
    "priority": false,
-   "title": "La maternité de Mont-Saint-Martin peut-elle encore être sauvée après une réunion encourageante au ministère de la Santé",
-   "source": "France 3 Régions",
-   "date": "27 novembre 2026",
-   "sortDate": "2026-11-27",
-   "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/la-maternite-de-mont-saint-martin-peut-elle-encore-etre-sauvee-apres-une-reunion-encourageante-au-ministere-de-la-sante-3457022.html",
-   "summary": "Une réunion au ministère de la Santé concernant la maternité de Mont-Saint-Martin a permis de rassurer les élus locaux quant à son avenir. L'Agence Régionale de Santé a indiqué que le seuil de trois cents naissances par an ne constituait pas un critère de fermeture pour cet établissement.",
+   "title": "Ces habitudes de sommeil dangereuses pour les bébés perdurent malgré les recommandations, selon une étude",
+   "source": "Magicmaman",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.magicmaman.com/ces-habitudes-de-sommeil-dangereuses-pour-les-bebes-perdurent-malgre-les-recommandations-selon-une-etude,3788450.asp",
+   "summary": "Une étude récente met en lumière la persistance de pratiques de couchage à risque pour les nourrissons malgré les recommandations de prévention de la mort inattendue du nourrisson. Les données analysées soulignent la nécessité de repenser la manière dont ces messages de sécurité et d'environnement de sommeil sont transmis aux parents.",
    "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
+   "addedAt": "2026-12-14T22:11:10+00:00",
    "pageRead": true,
    "points": [
-    "Aborder avec les parents l'importance de s'informer sur l'accès aux structures de soins locales et sur les actualités des maternités de leur secteur.",
-    "Accueillir l'éventuelle anxiété des futurs parents face aux menaces de fermeture de structures de proximité sans relayer de rumeurs médicales.",
-    "Rappeler aux familles que les choix d'organisation hospitalière relèvent des politiques de santé publique et non du rôle d'accompagnement de la doula."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a1f29799f6e0",
-   "category": "pol",
-   "priority": false,
-   "title": "PARIS : Droit du travail - Le nouveau congé de naissance d'un à deux mois est entré en vigueur",
-   "source": "Presse Agence",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://presseagence.fr/paris-droit-du-travail-le-nouveau-conge-de-naissance-dun-a-deux-mois-est-entre-en-vigueur/",
-   "summary": "Un nouveau congé de naissance indemnisé d'une durée d'un à deux mois est entré en vigueur en juillet 2026 pour tous les salariés, sans condition d'ancienneté. Ce droit individuel et autonome s'ajoute au congé de paternité ou d'adoption et peut être pris à la suite de ces derniers selon des modalités précises de prévenance.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les futurs co-parents de l'existence de ce nouveau droit pour les aider à anticiper au mieux leur présence auprès du nouveau-né dans les premiers mois.",
-    "Intégrer la dimension administrative et juridique du post-partum dans les discussions sur l'organisation du foyer après l'arrivée du bébé.",
-    "Laisser le corps médical et les employeurs gérer les démarches formelles tout en offrant un espace d'écoute sur l'impact de ces congés dans la dynamique familiale."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-778b0a193ec1",
-   "category": "pol",
-   "priority": false,
-   "title": "Maternité d’Ancenis : le GHT renonce à son projet, la marche du 28 novembre reste annoncée",
-   "source": "https://infos-media-nantes.fr/",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://infos-media-nantes.fr/maternite-ancenis-centre-perinatalite-projet-inquietudes-novembre-2026/",
-   "summary": "Le Groupement hospitalier de territoire de Loire-Atlantique a renoncé à son projet de transformation de la maternité d'Ancenis en centre périnatal, bien qu'une mobilisation des soignants et des syndicats reste maintenue. Cette décision locale illustre les incertitudes persistantes autour du maintien de l'offre de soins et des structures de naissance.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec tact les inquiétudes des parents concernant la fermeture potentielle ou la réorganisation des maternités de leur secteur.",
-    "Aider les parents à identifier plusieurs options de lieux de naissance et à élaborer un plan de secours en cas de modification de l'offre de soins locale.",
-    "Rester neutre et bienveillante face aux mobilisations sociales sans prendre position dans les choix de politique de santé publique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-e55a57a9096c",
-   "category": "pol",
-   "priority": false,
-   "title": "Grossesse : dès 2027, plus de franchise ni de quote-part dès les premières semaines",
-   "source": "Econostrum.info",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://econostrum.info/suisse/grossesse-franchise-premieres-semaines/",
-   "summary": "À partir de janvier 2027, les femmes enceintes seront totalement exonérées de franchise et de quote-part dès le début de leur grossesse pour les prestations de l'assurance de base concernées. Cette mesure prolonge la protection financière en amont de la treizième semaine et s'inscrit dans un plan de maîtrise des coûts de la santé.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez informer les parents sur l'évolution de leurs droits financiers dès le début de la grossesse, tout en les invitant à se renseigner auprès de leur caisse d'assurance.",
-    "Restez neutre face aux aspects administratifs et orientez toujours les familles vers les professionnels ou organismes compétents pour le calcul de leurs remboursements de soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a4600adc6325",
-   "category": "pol",
-   "priority": false,
-   "title": "Une proposition de loi vise à rendre obligatoire le maintien de la complémentaire santé durant le congé de naissance",
-   "source": "AEF info",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.aefinfo.fr/depeche/760995-une-proposition-de-loi-vise-a-rendre-obligatoire-le-maintien-de-la-complementaire-sante-durant-le-conge-de-naissance",
-   "summary": "Une proposition de loi vise à imposer le maintien de la complémentaire santé pour les salariés bénéficiant du nouveau congé de naissance. Cette mesure aborde les aspects de protection sociale liés à l'arrivée d'un enfant.",
-   "auto": true,
-   "addedAt": "2026-11-27T14:50:24+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer de manière générale sur l'existence des différents congés parentaux et leurs évolutions administratives.",
-    "Écouter les préoccupations financières et organisationnelles des parents pour préparer leur rentrée dans le post-partum.",
-    "S'abstenir de tout conseil juridique ou de gestion administrative et orienter vers les employeurs ou les organismes sociaux."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a39acd7ff522",
-   "category": "pol",
-   "priority": false,
-   "title": "« Désemparés » : à Landerneau, l’inquiétude renaît sur l’avenir de la maternité",
-   "source": "Le Télégramme",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.letelegramme.fr/finistere/landerneau-29800/desempares-a-landerneau-linquietude-renait-sur-lavenir-de-la-maternite-7165177.php",
-   "summary": "L'incertitude concernant l'avenir de la maternité de Landerneau ravive l'inquiétude des habitants et des familles de la région. Cette situation de fermeture potentielle engendre un sentiment de grand désarroi chez les futurs parents du secteur. L'accès aux soins de proximité en périnatalité se trouve ainsi fragilisé dans cette zone géographique.",
-   "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les parents l'anxiété liée à la fermeture potentielle des maternités locales et valider leurs inquiétudes légitimes.",
-    "Les aider à anticiper les temps de trajet et les plans de naissance en tenant compte de l'éloignement des structures de soins.",
-    "Rappeler aux familles que l'accompagnante ne peut intervenir sur les choix de politique hospitalière mais reste présente pour les soutenir émotionnellement face au stress généré."
+    "Aborde la question du sommeil du nourrisson avec beaucoup de bienveillance et sans jugement pour comprendre les habitudes réelles des parents.",
+    "Partage les recommandations officielles en matière de sécurité du sommeil (comme l'absence d'objets dans le lit et le couchage à plat) tout en écoutant les contraintes des familles.",
+    "Rappelle que tu diffuses des informations de prévention générale, mais que toute question médicale liée au sommeil ou à la santé de l'enfant doit être abordée avec un professionnel de santé."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3207,20 +3268,6 @@
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-eca4827e3b8d",
-   "category": "soc",
-   "priority": false,
-   "title": "L'Italie consacre 300 000 euros à des espaces d'allaitement dans les lieux de culture",
-   "source": "Foro3D",
-   "date": "13 décembre 2026",
-   "sortDate": "2026-12-13",
-   "url": "https://foro3d.com/fr/2026/diciembre/italia-destina-300000-euros-a-espacios-de-lactancia-en-lugares-de-cult.html",
-   "summary": "L'Italie consacrera 300 000 euros en 2027 à créer des espaces d'allaitement et de soins pour les nouveau-nés dans les lieux de culture, selon la loi 222 de 2026, publiée le 2 décembre et en vigueur depuis le 17 décembre.",
-   "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true
   },
   {
    "id": "a-d924c773fdd1",
@@ -3903,6 +3950,20 @@
    "enriched": true
   },
   {
+   "id": "a-cac4b130dc48",
+   "category": "soc",
+   "priority": false,
+   "title": "Allaitement : la discrimination désormais punie par la loi",
+   "source": "Presse Agence",
+   "date": "1 décembre 2026",
+   "sortDate": "2026-12-01",
+   "url": "https://presseagence.fr/paris-constance-de-pelichy-nourrir-son-enfant-ne-devrait-jamais-conduire-une-femme-a-etre-humiliee/",
+   "summary": "Discriminer une femme qui allaite est désormais un délit. La députée Constance de Pélichy porte cette avancée majeure pour les droits des femmes.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-c1e297997423",
    "category": "soc",
    "priority": false,
@@ -4317,111 +4378,6 @@
     "Discuter sans jugement des représentations sociales autour du corps des femmes enceintes et de la pratique sportive.",
     "Soutenir les parents face à la pression et aux injonctions contradictoires de l'entourage ou des réseaux sociaux concernant la grossesse.",
     "Roujours rappeler que la validation médicale est indispensable pour toute activité physique intense et ne jamais se substituer à l'avis d'un médecin."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2a3c934741e3",
-   "category": "soc",
-   "priority": false,
-   "title": "Conférences Éducation: Parlons Naissances : échanges et témoignage sur l'accouchement - Liège (Liège)",
-   "source": "Quefaire.be",
-   "date": "22 novembre 2026",
-   "sortDate": "2026-11-22",
-   "url": "https://www.quefaire.be/parlons-naissances-8779239.shtml",
-   "summary": "Des conférences et des temps d'échange intitulés 'Parlons Naissances' sont organisés à Liège pour permettre aux participants de partager des témoignages et de discuter autour de l'accouchement. Ces espaces favorisent la parole et le partage d'expériences entre citoyens et futurs parents.",
-   "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Encourager les parents à participer à des groupes de parole locaux pour rompre l'isolement et partager leurs vécus.",
-    "Utiliser ces retours d'expériences pour affiner l'écoute active des craintes et des attentes des couples.",
-    "Rappeler que chaque parcours d'accouchement est unique et que ces espaces d'échange ne remplacent pas un suivi personnalisé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1e91a7270878",
-   "category": "soc",
-   "priority": false,
-   "title": "Forum des naissances à Bordeaux : « Notre bonheur, c’est de voir le sourire d’une maman »",
-   "source": "Sud Ouest",
-   "date": "21 novembre 2026",
-   "sortDate": "2026-11-21",
-   "url": "https://www.sudouest.fr/gironde/forum-des-naissances-a-bordeaux-notre-bonheur-c-est-de-voir-le-sourire-d-une-maman-31604611.php",
-   "summary": "Une polyclinique de la région bordelaise a organisé un forum des naissances pour aller à la rencontre des futurs parents et leur proposer des ateliers pratiques comme le bain thalasso pour bébé. Cet établissement bénéficie par ailleurs du label international Initiative hôpital ami des bébés, qui valorise les bonnes pratiques en matière de périnatalité.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Oriente les parents vers les événements locaux et les maternités labellisées pour qu'ils puissent découvrir les équipes et les pratiques de soins en amont.",
-    "Propose des espaces d'échange sur les gestes du quotidien, comme le bain, tout en rappelant que tu interviens en complémentarité et sans visée médicale.",
-    "Encourage les familles à visiter plusieurs structures pour choisir celle qui correspond le mieux à leurs attentes et à leur projet de naissance."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-718b6daffccd",
-   "category": "soc",
-   "priority": false,
-   "title": "L’allaitement maternel à l’université marocaine – Par Dr Anwar Cherkaoui",
-   "source": "Quid.ma",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://quid.ma/chroniques/lallaitement-maternel-a-luniversite-marocaine-%E2%80%93-par-dr-anwar-cherkaoui",
-   "summary": "Une université marocaine a organisé une rencontre de sensibilisation pour promouvoir l'allaitement maternel et réfléchir à sa conciliation avec la vie estudiantine. Cet événement a permis d'aborder les bienfaits du lait maternel, les idées reçues et le soutien nécessaire de l'entourage pour les mères. L'initiative vise à étendre la culture de la santé familiale au-delà des seuls cadres médicaux traditionnels.",
-   "auto": true,
-   "addedAt": "2026-11-21T13:18:27+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les parents la question de la reprise des études ou du travail tout en poursuivant l'allaitement.",
-    "Valoriser l'importance du soutien de l'entourage et du co-parent dans la réussite de l'allaitement.",
-    "Rappeler que les aspects pratiques et émotionnels de l'allaitement se discutent hors du strict cadre médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-aad8a5781445",
-   "category": "soc",
-   "priority": false,
-   "title": "Le phénomène du post-partum, ou pourquoi faudrait-il parler de 12 mois de grossesse: \"Les femmes n'osent pas parler de leur mal-être en consultation\"",
-   "source": "Moustique",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.moustique.be/tendances/bien-etre/2026/11/20/le-phenomene-du-post-partum-ou-pourquoi-faudrait-il-parler-de-12-mois-de-grossesse-les-femmes-nosent-pas-parler-de-leur-mal-etre-en-consultation-EKOVFVAP5ZBEPJ53RSCGQHTRBQ/",
-   "summary": "L'article met en lumière la pression sociale subie par les jeunes mères pour retrouver rapidement leur forme après l'accouchement. Il souligne que la période du post-partum, comparée à un quatrième trimestre de grossesse, est marquée par une grande fatigue, des difficultés physiques et une charge mentale importante liée aux soins du nourrisson.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Valider la réalité de la fatigue et du quatrième trimestre de grossesse pour aider les parents à déculpabiliser face à la pression sociale.",
-    "Offrir un espace d'écoute sécurisant pour permettre aux mères d'exprimer leur mal-être, souvent tu en consultation médicale.",
-    "Rappeler que les doulas n'interviennent pas sur les troubles cliniques et encourager à orienter vers des professionnels de santé en cas de symptômes de dépression post-partum."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-71bdf7b39782",
-   "category": "soc",
-   "priority": false,
-   "title": "« Être sage-femme, ce n’est pas seulement mettre des bébés au monde » : Clara, étudiante sage-femme à l’UVSQ",
-   "source": "Studyrama.com",
-   "date": "20 novembre 2026",
-   "sortDate": "2026-11-20",
-   "url": "https://www.studyrama.com/formations/specialites/sante-medical-paramedical/uvsq-etudes-sage-femme-temoignage",
-   "summary": "Une étudiante en troisième année de sage-femme partage son parcours d'orientation après une première année d'études de santé difficile et sélective. Elle évoque l'importance du tutorat étudiant et la réalité des stages dans le cadre de sa formation à la maïeutique. Son témoignage met en lumière la diversité des vocations et la rigueur du cursus menant au métier de sage-femme.",
-   "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Comprenez mieux le parcours exigeant des sages-femmes pour valoriser leur rôle médical essentiel auprès des parents que vous accompagnez.",
-    "Facilitez la collaboration en expliquant aux parents la complémentarité entre votre soutien émotionnel et le suivi clinique rigoureux assuré par les sages-femmes.",
-    "Gardez à l'esprit que les sages-femmes ont une formation médicale poussée, ce qui implique de ne jamais interférer dans leurs décisions ou diagnostics."
    ],
    "summaryAI": true,
    "enriched": true
