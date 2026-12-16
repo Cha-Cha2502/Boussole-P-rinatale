@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T00:58:08+00:00",
+ "updatedAt": "2026-12-16T15:52:27+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,12 +12,11 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
-  "Google Actualités « maternité fermeture OR moratoire » : <unknown>:2:252: not well-formed (invalid token)"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "31 page(s) d'articles lue(s)",
-  "IA : 16 article(s) résumé(s) et commenté(s)"
+  "27 page(s) d'articles lue(s)",
+  "IA : 12 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -329,7 +328,11 @@
   "a-ff099d0d3b0b": "2026-12-15",
   "a-7bf32d52953e": "2026-12-15",
   "a-7f4bd06f4bd2": "2026-12-15",
-  "a-742ef87a41dd": "2026-12-10"
+  "a-742ef87a41dd": "2026-12-10",
+  "a-6ae0035d5342": "2026-12-16",
+  "a-9489723ef8b6": "2026-12-16",
+  "a-3728782c490b": "2026-12-15",
+  "a-2cbdcd911ee9": "2026-12-10"
  },
  "articles": [
   {
@@ -713,18 +716,46 @@
    "enriched": true
   },
   {
-   "id": "a-3728782c490b",
+   "id": "a-1ff051e6a455",
    "category": "sci",
-   "priority": true,
-   "title": "Santé sexuelle et reproductive : fertilité et santé globale, exploration d’une infertilité, consultation préconceptionnelle",
-   "source": "Haute Autorité de Santé",
-   "date": "15 décembre 2026",
-   "sortDate": "2026-12-15",
-   "url": "https://www.has-sante.fr/jcms/p_3632767/fr/sante-sexuelle-et-reproductive-fertilite-et-sante-globale-exploration-d-une-infertilite-consultation-preconceptionnelle",
-   "summary": "",
+   "priority": false,
+   "title": "Ce protocole de sortie de la maternité 24 heures après l'accouchement expérimenté par le CHU de Nice a fait ses preuves",
+   "source": "Magicmaman",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://www.magicmaman.com/ce-protocole-de-sortie-de-la-maternite-24-heures-apres-l-accouchement-experimente-par-le-chu-de-nice-a-fait-ses-preuves,3788517.asp",
+   "summary": "Une étude menée au CHU de Nice évalue un protocole de sortie de maternité dans les 24 heures suivant l'accouchement pour des duos mère-enfant sans facteurs de risque. Ce parcours associe une préparation prénatale et un suivi quotidien à domicile assuré par des sages-libérales coordonnées via une application mobile.",
    "auto": true,
-   "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true,
+   "points": [
+    "Discuter avec les parents de leurs souhaits et de leurs appréhensions concernant la durée de leur séjour à la maternité.",
+    "Valoriser l'importance d'anticiper le retour à la précoce à la maison en s'entourant en amont de professionnels de santé libéraux qualifiés.",
+    "Rappeler que le suivi médical à domicile relève exclusivement des sages-femmes et que la doula intervient uniquement en complément sur le plan pratique et émotionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-5548a6d696ea",
+   "category": "sci",
+   "priority": false,
+   "title": "Sur les 4 vaccins recommandés pendant la grossesse, la coqueluche est faite à 71 %, le Covid seulement à 6 %",
+   "source": "JeChange",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/grossesse-4-vaccins-recommandes-coqueluche-71-bronchiolite-53-grippe-22-covid-6-pourcent",
+   "summary": "Les données de Santé publique France montrent des taux de vaccination très variables chez les femmes enceintes selon les recommandations, la coqueluche arrivant en tête avec plus de 70 % de couverture. L'immunisation passive permet de protéger le nouveau-né via les anticorps maternels transmis par le placenta avant que le bébé ne commence ses propres vaccins.",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true,
+   "points": [
+    "Partager des informations factuelles sur le principe de l'immunisation passive et l'importance de la protection des nourrissons contre la coqueluche.",
+    "Encourager les parents à échanger directement avec leur médecin, gynécologue ou sage-femme pour discuter du calendrier vaccinal recommandé pendant la grossesse.",
+    "S'abstenir de tout avis médical personnel ou de jugement sur les choix vaccinaux des familles, en restant neutre et informative."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-6c27e6ca291e",
@@ -735,10 +766,17 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56537-Accoucher-rentrer-24-heures-approche-preuves",
-   "summary": "Une étude pilote menée au CHU de Nice a exploré la possibilité pour certaines femmes de quitter la maternité moins de 24 heures après l’accouchement, grâce à un accompagnement médical renforcé à domicile..",
+   "summary": "Une étude pilote menée au CHU de Nice évalue la possibilité d'un retour à domicile en moins de 24 heures après l'accouchement pour les femmes sans facteur de risque. Ce dispositif repose sur une préparation ciblée pendant la grossesse et un suivi médical renforcé et coordonné à la maison.",
    "auto": true,
    "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Discute avec les parents de leurs souhaits concernant la durée de leur séjour à la maternité et des conditions d'un retour rapide à la maison.",
+    "Valorise l'importance d'anticiper l'organisation du soutien à domicile en amont de la naissance pour sécuriser ce type de projet.",
+    "Rappelle que la décision médicale d'un retour précoce appartient exclusivement à l'équipe soignante en fonction de l'état de santé de la mère et du nouveau-né."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-4b34c0e1d95c",
@@ -1932,22 +1970,64 @@
    "enriched": true
   },
   {
-   "id": "a-62ffa5857836",
-   "category": "sci",
+   "id": "a-b5245534939e",
+   "category": "pol",
    "priority": false,
-   "title": "Lait infantile : des PFAS retrouvés dans 7 échantillons sur 25, faut-il s’inquiéter pour son bébé",
-   "source": "Doctissimo",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.doctissimo.fr/famille/news-famille/lait-infantile-des-pfas-retrouves-dans-7-echantillons-sur-25-faut-il-sinquieter-pour-son-bebe-835015.htm",
-   "summary": "Des contrôles réalisés en France en 2024 ont détecté des traces de PFAS dans un petit nombre d'échantillons de lait infantile testés. Les autorités rappellent que ce type d'analyse ne constitue pas une enquête représentative des achats et que les marques concernées n'ont pas été rendues publiques. Les polluants éternels persistent dans l'environnement et l'alimentation constitue l'une des voies d'exposition documentées.",
+   "title": "Le nombre de nouveau-nés est au plus bas: une partie du pays est particulièrement touchée",
+   "source": "La Libre.be",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://www.lalibre.be/belgique/societe/2026/12/16/le-nombre-de-nouveau-nes-est-au-plus-bas-une-partie-du-pays-est-particulierement-touchee-I2ZHZMOHCZBNTBVSAY34ZV6TFY/",
+   "summary": "Les statistiques de natalité en Belgique montrent une baisse historique des naissances sur les vingt dernières années, particulièrement marquée en Fédération Wallonie-Bruxelles. Parallèlement, l'âge moyen des mères à l'accouchement augmente, avec une hausse des naissances chez les femmes de 40 ans et plus et une baisse chez les moins de 20 ans.",
    "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
+   "addedAt": "2026-12-16T15:52:27+00:00",
    "pageRead": true,
    "points": [
-    "Accueillir les inquiétudes des parents face aux actualisations sur la présence de polluants dans l'alimentation sans céder à la panique ni recommander de changement de marque hasardeux.",
-    "Valoriser une information factuelle et rassurante en expliquant la différence entre signaux de surveillance sanitaire et risque avéré pour un produit donné.",
-    "Ne jamais se substituer aux autorités sanitaires ou médicales pour formuler des recommandations sur le choix des laits infantiles ou des consignes d'alimentation."
+    "Prendre en compte les réalités des parents d'aujourd'hui, souvent plus âgés, qui peuvent traverser des parcours de parentalité tardive aux questionnements spécifiques.",
+    "Accueillir avec beaucoup de bienveillance les divers profils de parents sans porter de jugement sur l'âge ou le contexte démographique.",
+    "Garder à l'esprit que la baisse de la natalité et les difficultés sociales environnantes peuvent accroître l'anxiété des familles, nécessitant une écoute attentive."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-ceedc8d41566",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance dans la fonction publique : quand poser ses deux mois et comment vérifier sa paie",
+   "source": "Hassan KOHEN",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://kohenavocats.com/conge-supplementaire-naissance-fonction-publique-dates-prise-paie/",
+   "summary": "Un cadre juridique spécifique s'applique au congé supplémentaire de naissance dans la fonction publique pour les enfants nés ou adoptés en 2026. Ce dispositif permet de prendre un ou deux mois de congé avec un maintien partiel du traitement à 70 % puis 60 %, selon un calendrier précis et sous réserve de respecter les démarches administratives.",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true,
+   "points": [
+    "Tu peux informer les parents fonctionnaires sur l'existence de ce congé supplémentaire et les inviter à anticiper leurs démarches administratives.",
+    "Rappelle-leur de vérifier les textes applicables à leur statut et de demander un décompte précis de leur paie auprès de leur administration.",
+    "Précise bien que tu ne donnes pas de conseil juridique ou financier et oriente-les vers les services RH ou des professionnels du droit en cas de litige."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-47faa49335fc",
+   "category": "pol",
+   "priority": false,
+   "title": "Maternité de Trappes : l’HPOP renvoie ses accouchements à Rambouillet, à 21 km",
+   "source": "Stéphane Larue News",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://stephanelarue.com/maternite-de-trappes-lhpop-renvoie-ses-accouchements-a-rambouillet-a-21-km/",
+   "summary": "L'Hôpital privé de l'Ouest parisien à Trappes a fermé sa maternité et réoriente l'ensemble des accouchements vers le centre hospitalier de Rambouillet, situé à 21 kilomètres. Cette décision fait suite à des difficultés de recrutement et à une baisse d'activité, modifiant l'organisation des soins pour les futures mères du secteur.",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true,
+   "points": [
+    "Informe les parents résidant dans ce secteur de la modification des lieux d'accouchement afin qu'ils intègrent ce changement dans leur trajet le jour J.",
+    "Propose un espace d'écoute pour rassurer les futures mères face au stress induit par l'éloignement de leur maternité de référence.",
+    "Rappelle que le choix de la structure médicale et la gestion de la sécurité des soins relèvent strictement de l'équipe obstétricale."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2034,6 +2114,48 @@
    "summary": "La Coalition des Organisations pour la Santé et l’Action Sociale (COSAS) tire la sonnette d’alarme sur la qualité de la formation des infirmiers et des",
    "auto": true,
    "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-c0840f2ec299",
+   "category": "pol",
+   "priority": false,
+   "title": "« Désormais, c’est le plan Z » : après la fermeture de la maternité de Trappes, la galère des futures mamans…",
+   "source": "Le Parisien",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.leparisien.fr/yvelines-78/desormais-cest-le-plan-z-apres-la-fermeture-de-la-maternite-de-trappes-la-galere-des-futures-mamans-15-12-2026-VKO6Q44BARAHXA77CTQJYZ5S5Y.php",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-fbd31bf475d4",
+   "category": "pol",
+   "priority": false,
+   "title": "Syndicats et élus locaux organisent la contestation du projet de maternité unique à Forbach",
+   "source": "ici.fr",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-lorraine-moselle-et-pays-haut/syndicats-et-elus-locaux-organisent-la-contestation-du-projet-de-maternite-unique-a-forbach-5814395",
+   "summary": "Un projet de maternité unique à Forbach menace l",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-31c48600b61d",
+   "category": "pol",
+   "priority": false,
+   "title": "Maternité de Mont-Saint-Martin : le plan de sauvegarde de l’emploi validé",
+   "source": "Lequotidien",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.lequotidien.lu/grande-region/maternite-de-mont-saint-martin-le-plan-de-sauvegarde-de-lemploi-valide/1687861",
+   "summary": "Samedi 12 décembre a eu lieu le dernier accouchement à la maternité de Mont-Saint-Martin. En parallèle de la réorganisation du service pour les parturientes, un plan de sauvegarde de l’emploi a été présenté par le groupe SOS. Il a été validé par les services de l’État.",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
    "pageRead": true
   },
   {
@@ -2125,6 +2247,20 @@
    "summary": "À l’occasion du congrès Paris Santé Femme, un livret du SYNGOF comportant des propos diffamatoires et des affirmations mensongères à l’encontre de la",
    "auto": true,
    "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-968a5aa0cbca",
+   "category": "pol",
+   "priority": false,
+   "title": "Côte d’Ivoire-AIP/L’Ordre des sages-femmes appelle à la retenue face aux accusations sur les réseaux sociaux",
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.aip.ci/cote-divoire-aip-lordre-des-sages-femmes-appelle-a-la-retenue-face-aux-accusations-sur-les-reseaux-sociaux/",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
    "pageRead": true
   },
   {
@@ -2346,24 +2482,17 @@
    "date": "10 décembre 2026",
    "sortDate": "2026-12-10",
    "url": "https://www.aide-sociale.fr/conge-parental-caf/",
-   "summary": "Congé parental d’éducation 2026 : conditions, durée, renouvellement, démarches et indemnisation CAF (PreParE jusqu’à 459,70 €/mois). Guide complet.",
+   "summary": "Ce guide détaille les conditions, la durée et l'indemnisation par la CAF du congé parental d'éducation accessible jusqu'aux trois ans de l'enfant. Les parents peuvent opter pour un arrêt total ou un temps partiel, avec des allocations comme la PreParE pour compenser la perte de revenus. Le dispositif peut débuter après les congés légaux ou à tout moment avant les trois ans de l'enfant, de manière non fractionnable.",
    "auto": true,
    "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-2cbdcd911ee9",
-   "category": "pol",
-   "priority": false,
-   "title": "Piémont Cévenol : électrification, zones économiques et maternité de Ganges abordés en conseil communautaire",
-   "source": "Le réveil de midi",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.lereveildumidi.fr/politique/pi%C3%A9mont-c%C3%A9venol-%C3%A9lectrification,-zones-%C3%A9conomiques-et-maternit%C3%A9-de-ganges-abord%C3%A9s-en-conseil-communautaire",
-   "summary": "Réunis ce mercredi 9 décembre à Gailhan, les élus de la communauté de communes du Piémont cévenol ont adopté une série de délibérations tournées vers l’avenir du territoire.",
-   "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Informe les parents sur leurs droits administratifs et financiers lors de la préparation de l'arrivée de l'enfant ou de la reprise du travail.",
+    "Aide à déculpabiliser les familles dans leurs choix d'organisation en valorisant les options de temps partiel ou d'arrêt total.",
+    "Rappelle qu'en tant que doula, tu ne donnes pas de conseil juridique ou financier, mais tu peux orienter vers les organismes officiels."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-08f8e146d61a",
@@ -3011,144 +3140,25 @@
    "enriched": true
   },
   {
-   "id": "a-b88676317b67",
-   "category": "pol",
-   "priority": false,
-   "title": "\"On nous a abandonnées\" : des salariées mobilisées contre la fermeture de la maternité du Fief de Grimoire à Poitiers",
-   "source": "Radio France",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.radiofrance.fr/ici/podcasts/l-info-d-ici-ici-poitou/on-nous-a-abandonnees-des-salariees-mobilisees-contre-la-fermeture-de-la-maternite-du-fief-de-grimoire-a-poitiers-6674287",
-   "summary": "Des salariées de la clinique du Fief de Grimoire à Poitiers se sont mobilisées pour protester contre la fermeture de leur maternité prévue en septembre 2027. Cette décision réduira l'offre de soins locale, ne laissant que le CHU de Poitiers et la maternité de Châtellerault pour les accouchements dans le secteur. Les professionnelles expriment leur tristesse et leur inquiétude quant à leur avenir professionnel face à cette restructuration.",
-   "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe-toi sur la carte des maternités de ta région pour orienter au mieux les parents en cas de fermeture de structures de proximité.",
-    "Accueille avec empathie les inquiétudes des parents face à la diminution des lieux de naissance disponibles et au sentiment d'isolement territorial.",
-    "Rappelle ton rôle de soutien non médical tout en restant vigilante sur les choix d'orientation des familles vers les structures médicales restantes."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-cd6b9ef397dd",
-   "category": "pol",
-   "priority": false,
-   "title": "\"On ne va pas se laisser faire\" : le personnel de la maternité du Fief de Grimoire dénonce sa fermeture prochaine",
-   "source": "lanouvellerepublique.fr",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.lanouvellerepublique.fr/poitiers/on-ne-va-pas-se-laisser-faire-le-personnel-de-la-maternite-du-fief-de-grimoire-denonce-sa-fermeture-prochaine-1796219840",
-   "summary": "Le personnel de la maternité du Fief de Grimoire à Poitiers a réalisé un débrayage pour contester la fermeture de l'établissement programmée pour septembre 2027. Des sages-femmes et des auxiliaires de puériculture ayant de longues années d'ancienneté expriment leur incompréhension et leur tristesse face à la fin de cette structure de proximité. La mobilisation met en lumière l'impact de ces fermetures sur les équipes soignantes et l'organisation locale des naissances.",
-   "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Discute avec les parents de l'importance de se projeter tôt sur leur lieu de naissance face aux incertitudes liées aux fermetures de maternités.",
-    "Soutiens l'expression émotionnelle des familles qui se sentent touchées par la raréfaction des structures de soins à taille humaine.",
-    "Maintiens une posture neutre sur les décisions politico-sanitaires tout en validant le vécu et le stress que cela peut générer chez les futurs parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ea118d84f6cf",
-   "category": "pol",
-   "priority": false,
-   "title": "Congé supplémentaire de naissance : le financement de la complémentaire santé",
-   "source": "Éditions Tissot",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/conge-supplementaire-de-naissance-financement-de-la-complementaire-sante",
-   "summary": "Le congé supplémentaire de naissance offre un à deux mois d'indemnisation par parent via la Sécurité sociale, mais n'impose pas de maintien de salaire par l'employeur. Des discussions législatives et des conventions collectives commencent à aborder la question de la prise en charge de la complémentaire santé durant cette période de suspension du contrat de travail.",
-   "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les futurs pères ou co-parents sur l'existence de ce nouveau congé et les modalités d'indemnisation actuelles.",
-    "Aider les familles à anticiper les aspects pratiques et budgétaires de l'arrivée de l'enfant en lien avec ces congés.",
-    "Préciser que les aspects juridiques et contractuels du travail doivent être vérifiés auprès des RH ou des représentants du personnel."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-14893a12a8de",
-   "category": "pol",
-   "priority": false,
-   "title": "Congé de naissance 2026 : conditions, durée, indemnisation et impact sur la mutuelle",
-   "source": "Meilleurtaux",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.meilleurtaux.com/comparateur-assurance/mutuelle-sante/toutes-les-mutuelles-santes/mutuelle-maternite/conge-de-naissance.html",
-   "summary": "Un nouveau congé supplémentaire de naissance est entré en vigueur en juillet 2026 pour permettre aux parents de prolonger leur présence auprès du nourrisson après les congés initiaux. D'une durée d'un à deux mois, ce dispositif indemnisé par la Sécurité sociale peut être pris par les deux parents simultanément ou en alternance, et ne doit pas être confondu avec le congé parental d'éducation.",
-   "auto": true,
-   "addedAt": "2026-12-10T20:42:09+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe les familles sur l'existence de ce nouveau droit afin de les aider à anticiper leur organisation financière et logistique pour le post-partum.",
-    "Accompagne les parents dans la réflexion sur la répartition de ce temps partagé pour préserver le bien-être familial des premiers mois.",
-    "Rappelle que la doula n'intervient pas dans les démarches administratives ou juridiques, en orientant si besoin vers les organismes compétents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2a5b3be7ce71",
-   "category": "pol",
-   "priority": false,
-   "title": "Maternité de Landerneau : soignants, élus et habitants se mobilisent contre la menace de fermeture",
-   "source": "Ouest-France",
-   "date": "1 décembre 2026",
-   "sortDate": "2026-12-01",
-   "url": "https://oceane.ouest-france.fr/maternite-de-landerneau-soignants-elus-et-habitants-se-mobilisent-contre-la-menace-de-fermeture",
-   "summary": "La maternité de Landerneau fait face à une suspension temporaire des accouchements en raison d'un manque de pédiatres pour assurer les urgences néonatales. Cette situation suscite l'inquiétude des élus, des soignants et des habitants quant à l'accès aux soins de proximité et pose la question des conditions de transfert sécurisé des nouveau-nés vers un autre hôpital. Un projet de transport par hélicoptère est notamment à l'étude mais nécessite une mise aux normes de l'hélisurface.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les futurs parents la question de l'éloignement géographique des structures et co-créer un plan de naissance incluant le temps de trajet vers la maternité de recours.",
-    "Rester neutre et bienveillante face aux inquiétudes des familles concernant les fermetures de services, sans se prononcer sur les décisions administratives ou politiques des hôpitaux.",
-    "Rappeler clairement que l'évaluation médicale des nouveau-nés et la gestion des urgences relèvent strictement de l'équipe pédiatrique et des services d'urgence."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-cac4b130dc48",
-   "category": "pol",
-   "priority": false,
-   "title": "Allaitement : la discrimination désormais punie par la loi",
-   "source": "Presse Agence",
-   "date": "1 décembre 2026",
-   "sortDate": "2026-12-01",
-   "url": "https://presseagence.fr/paris-constance-de-pelichy-nourrir-son-enfant-ne-devrait-jamais-conduire-une-femme-a-etre-humiliee/",
-   "summary": "Un nouvel amendement inscrit officiellement l'allaitement parmi les motifs de discrimination reconnus par le Code pénal en France. Cette disposition législative vise à interdire l'exclusion des femmes qui nourrissent leur enfant dans les lieux publics ou privés. Elle garantit ainsi une protection juridique aux mères tout en préservant leur liberté de choix dans l'alimentation de leur nouveau-né.",
-   "auto": true,
-   "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez informer les parents sur cette nouvelle protection juridique pour les rassurer quant à leurs droits dans l'espace public.",
-    "Utilisez cette avancée pour encourager la libération de la parole autour des difficultés ou des pressions ressenties lors de l'alimentation de leur enfant.",
-    "Rappelez aux familles que votre rôle est de soutenir leur choix, qu'il s'agisse d'allaitement ou non, sans jamais vous substituer au cadre légal ou médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-6ae0035d5342",
+   "id": "a-d4fc619e12f1",
    "category": "soc",
    "priority": false,
-   "title": "Une nutrition scientifique aide les mères après l'accouchement à maintenir une source de lait stable",
-   "source": "Laodong.vn",
+   "title": "« Un cocon bienveillant » : la princesse Caroline a rencontré les équipes de « Bébé Écoute » quelques semaines après son lancement à Monaco",
+   "source": "Nice-Matin",
    "date": "16 décembre 2026",
    "sortDate": "2026-12-16",
-   "url": "https://fr.laodong.vn/video/dinh-duong-khoa-hoc-giup-me-sau-sinh-duy-tri-nguon-sua-on-dinh-1815828.ldo",
-   "summary": "",
+   "url": "https://www.nicematin.com/societe/vie-associative/un-cocon-bienveillant-la-princesse-caroline-a-rencontre-les-equipes-de-bebe-ecoute-quelques-semaines-apres-son-lancement-a-monaco-10775893",
+   "summary": "Un nouveau dispositif nommé \"Bébé Écoute\" a été inauguré à Monaco pour offrir un espace d'échange et de soutien aux jeunes et futurs parents. Porté par des professionnels de la petite enfance et de la périnatalité, ce service répond à un besoin profond d'écoute exprimé par les familles.",
    "auto": true,
-   "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents de l'existence de réseaux d'écoute locaux pour briser l'isolement pendant la période périnatale.",
+    "Valoriser l'importance d'un espace de parole bienveillant et non jugeant pour soutenir la santé mentale des nouveaux parents.",
+    "Savoir orienter les familles vers ces structures de prévention précoce lorsque le besoin de soutien dépasse le cadre de l'accompagnement non médical."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-ccd8ccfd7fbb",
@@ -3491,6 +3501,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-0f2039919676",
+   "category": "soc",
+   "priority": false,
+   "title": "Sur Instagram, Kym Thiriot a confié relever ce défi intense entre représentations et allaitement en emmenant directement leurs deux jeunes enfants, Marius (3 ans) et Roxane, dans les coulisses du théâtre. Exclusif - - Célébrités à la générale de la comédie mu",
+   "source": "Purepeople",
+   "date": "11 décembre 2026",
+   "sortDate": "2026-12-11",
+   "url": "https://www.purepeople.com/media/exclusif-celebrites-a-la-generale-de-la-comedie-musicale-une-seconde-avant-noel-au-theatre-des-folies-bergere-a-paris-le-11-decembre-2026-il-s-agit-du-musical-une-seconde-avant-noel-adapte-du-roman-a-succes-de-romain-sardou-a-partir-du-11-decembre-2026-au-17-janvier-2027-au-theatre-des-folies-bergere-a-paris-decouvrez-l-enfance-d-un-orphelin-promis-a-une-incroyable-destinee-d-ou-vient-il-comment-s-appelle-t-il-quelle-est-la-verite-derriere-la-legende-au-coeur-du-xixeme-siecle-dans-une-angleterre-industrielle-se-dresse-la-charbonneuse-cite-de-cokecuttle-harold-jeune-orphelin-des-rues-lutte-chaque-jour-pour-sa-survie-il-ne-le-sait-pas-encore-mais-il-est-promis-a-la-plus-incroyable-des-destinees-a-travers-un-spectacle-qui-place-le-reve-au-centre-de-tout-vivez-les-origines-du-personnage-le-plus-celebre-au-monde-spectaculaire-et-poetique-cette-creation-originale-redonnera-a-tous-le-gout-du-merveilleux-et-de-l-impossible-redecouvrez-noel-dont-vous-pensiez-tout-savoir-ou-presque-C-coadic-guirec-bestimage-no-web-belgique-et-suisse-00780367_m8332247",
+   "summary": "Sur Instagram, Kym Thiriot a confié relever ce défi intense entre représentations et allaitement en emmenant directement leurs deux jeunes enfants, Marius (3 ans) et Roxane, dans les coulisses du théâtre. Exclusif - - Célébrités à la générale de la comédie musicale \"Une seconde avant Noël\" au théâtre des Folies Bergère à Paris le 11 décembre 2026. © Coadic Guirec/Bestimage",
+   "auto": true,
+   "addedAt": "2026-12-16T15:52:27+00:00",
+   "pageRead": true
   },
   {
    "id": "a-62d7422f1748",
@@ -4343,27 +4367,6 @@
     "Entendre l'éco-anxiété ou le sentiment d'insécurité que ressentent les parents face à la raréfaction des structures de maternité à proximité.",
     "Discuter avec les futurs parents de leur projet de naissance en tenant compte des temps de trajet actualisés vers la structure médicale choisie.",
     "Rester neutre face aux revendications politiques tout en validant les inquiétudes légitimes des familles concernant l'organisation des soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-316ec4bd9530",
-   "category": "soc",
-   "priority": false,
-   "title": "L’appel inattendu de la Cour des comptes à mieux indemniser le congé parental",
-   "source": "Le Figaro",
-   "date": "23 novembre 2026",
-   "sortDate": "2026-11-23",
-   "url": "https://www.lefigaro.fr/conjoncture/l-appel-inattendu-de-la-cour-des-comptes-a-mieux-indemniser-le-conge-parental-20261123",
-   "summary": "Face aux difficultés d'accès aux modes de garde traditionnels comme les crèches et les assistants maternels, un rapport de la Cour des comptes préconise de mieux indemniser le congé parental. L'institution souligne que la moitié des parents envisagerait de prendre ce congé s'il était financièrement plus accessible.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder la question de l'organisation post-natal et de la reprise du travail de manière ouverte lors des entretiens prénataux.",
-    "Soutenir les parents dans leur réflexion sur le partage du temps auprès de leur nouveau-né en tenant compte des contraintes financières.",
-    "Éviter de prendre position sur les politiques publiques de garde d'enfants, mais offrir un espace d'écoute bienveillant sur leurs choix familiaux."
    ],
    "summaryAI": true,
    "enriched": true
