@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T22:11:10+00:00",
+ "updatedAt": "2026-12-16T00:58:08+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -13,11 +13,11 @@
  ],
  "errors": [
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
-  "Google Actualités « grossesse recommandation HAS OR \"Santé publique France\" » : <unknown>:2:252: not well-formed (invalid token)"
+  "Google Actualités « maternité fermeture OR moratoire » : <unknown>:2:252: not well-formed (invalid token)"
  ],
  "journal": [
-  "22 page(s) d'articles lue(s)",
-  "IA : 10 article(s) résumé(s) et commenté(s)"
+  "31 page(s) d'articles lue(s)",
+  "IA : 16 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -323,7 +323,13 @@
   "a-3919e048268c": "2026-12-13",
   "a-b63d622ff1ee": "2026-12-14",
   "a-b477974241fe": "2026-12-14",
-  "a-c0b7316499e9": "2026-12-14"
+  "a-c0b7316499e9": "2026-12-14",
+  "a-994cfd4da690": "2026-12-15",
+  "a-84313101e85e": "2026-12-15",
+  "a-ff099d0d3b0b": "2026-12-15",
+  "a-7bf32d52953e": "2026-12-15",
+  "a-7f4bd06f4bd2": "2026-12-15",
+  "a-742ef87a41dd": "2026-12-10"
  },
  "articles": [
   {
@@ -704,6 +710,76 @@
     "Encourager systématiquement les parents à profiter des ressources médicales publiques existantes, comme l'entretien prénatal précoce.",
     "Respecter strictement la limite de la profession en rappelant qu'aucun acte ou avis médical ne relève de l'accompagnement de la doula."
    ],
+   "enriched": true
+  },
+  {
+   "id": "a-3728782c490b",
+   "category": "sci",
+   "priority": true,
+   "title": "Santé sexuelle et reproductive : fertilité et santé globale, exploration d’une infertilité, consultation préconceptionnelle",
+   "source": "Haute Autorité de Santé",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.has-sante.fr/jcms/p_3632767/fr/sante-sexuelle-et-reproductive-fertilite-et-sante-globale-exploration-d-une-infertilite-consultation-preconceptionnelle",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-6c27e6ca291e",
+   "category": "sci",
+   "priority": false,
+   "title": "Accoucher et rentrer chez soi en moins de 24 heures : une approche qui fait ses preuves",
+   "source": "Pourquoi Docteur",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56537-Accoucher-rentrer-24-heures-approche-preuves",
+   "summary": "Une étude pilote menée au CHU de Nice a exploré la possibilité pour certaines femmes de quitter la maternité moins de 24 heures après l’accouchement, grâce à un accompagnement médical renforcé à domicile..",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-4b34c0e1d95c",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement en Tunisie : 1 mère sur 2 seulement poursuit jusqu’à 6 mois !",
+   "source": "Tuniscope",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://tuniscope.com/article/446921/actualites/tunisie/allaitement-294516",
+   "summary": "Une étude menée en Tunisie montre que si l'allaitement est quasi universel à la naissance, seulement la moitié des mères le poursuivent jusqu'aux six mois de l'enfant. L'insuffisance perçue de la production de lait et la reprise de l'activité professionnelle sont les principaux facteurs d'arrêt précoce identifiés. L'étude souligne également que l'accompagnement professionnel améliore les connaissances des mères sur les bénéfices de l'allaitement.",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true,
+   "points": [
+    "Renforcer l'information et le soutien autour de la lactation et de la reprise du travail pour rassurer les mères sur leur capacité à allaiter.",
+    "Valoriser l'accompagnement personnalisé en amont pour aider les parents à anticiper les difficultés liées au sevrage ou à la baisse de lait.",
+    "Rappeler que le suivi médical de la lactation relève des professionnels de santé qualifiés, tandis que la doula offre un soutien émotionnel et pratique au quotidien."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-dc414f11a8fe",
+   "category": "sci",
+   "priority": false,
+   "title": "Nouvelle technologie d'incubateurs : double avantage pour les mères et les bébés prématurés.",
+   "source": "Vietnam.vn",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.vietnam.vn/fr/cong-nghe-lo-ap-moi-loi-ich-kep-cho-me-va-tre-sinh-non",
+   "summary": "Des essais cliniques sont menés aux États-Unis sur le Skincubator, un incubateur portable permettant d'augmenter et de prolonger le contact peau à peau pour les bébés prématurés en USIN. Ce dispositif innovant cherche à concilier les exigences médicales de survie des grands prématurés avec les bienfaits essentiels du peau à peau pour le développement et la santé mentale des parents. L'Organisation mondiale de la santé recommande une pratique quotidienne prolongée de ce contact pour les nourrissons nés avant 37 semaines.",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true,
+   "points": [
+    "Sensibiliser les parents de prématurés aux bienfaits scientifiquement prouvés du contact peau à peau, même en milieu médicalisé.",
+    "Proposer un espace d'écoute et de soutien émotionnel aux parents confrontés à l'hospitalisation de leur nouveau-né en unité de soins intensifs.",
+    "Respecter strictement le cadre médical des services de néonatologie tout en valorisant la place essentielle des parents dans le lien précoce."
+   ],
+   "summaryAI": true,
    "enriched": true
   },
   {
@@ -1877,87 +1953,88 @@
    "enriched": true
   },
   {
-   "id": "a-504e054351e8",
-   "category": "sci",
+   "id": "a-444b00250501",
+   "category": "pol",
    "priority": false,
-   "title": "Alcool et grossesse : \"Il n'y a pas de petit verre\", rappelle une nouvelle campagne de prévention",
-   "source": "Outre-mer La 1ère",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://la1ere.franceinfo.fr/guadeloupe/alcool-et-grossesse-il-n-y-a-pas-de-petit-verre-rappelle-une-nouvelle-campagne-de-prevention-1761329.html",
-   "summary": "Une campagne de prévention rappelle qu'aucun seuil de consommation d'alcool n'est sans danger pendant la grossesse, tordant le cou aux idées reçues sur les prétendus petits verres occasionnels ou les boissons moins fortes. L'alcool traverse le placenta et peut provoquer des accouchements prématurés, des retards de croissance ou des troubles du développement fœtal.",
+   "title": "Guinée : le gouvernement annonce le déploiement de 1 861 sages-femmes pour réduire les décès maternels",
+   "source": "Guinee7.com",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.guinee7.com/2026/12/15/guinee-le-gouvernement-annonce-le-deploiement-de-1-861-sages-femmes-pour-reduire-les-deces-maternels/",
+   "summary": "Conakry - En Guinée, le taux de mortalité maternelle s'établit à 501 décès pour 100 000 naissances vivantes, selon le secrétaire général du ministère de la Santé et de l’Hygiène publique, Mory Keïta. Il a fait cette annonce lundi 14 décembre 2026, lo",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Soutenez les futures mères dans leur démarche d'abstinence en valorisant la prévention de manière bienveillante et sans culpabilisation excessive.",
-    "Rappelez l'information scientifique selon laquelle aucun verre d'alcool n'est sûr, tout en évitant de vous substituer au médecin pour évaluer des risques individuels.",
-    "En cas de question ou de difficulté avec l'alcool, encouragez les parents à en parler sans crainte à leur sage-femme, leur médecin ou leur gynécologue."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-d34c165a452f",
-   "category": "sci",
+   "id": "a-16bbb0a64834",
+   "category": "pol",
    "priority": false,
-   "title": "Alcool et grossesse : Santé publique France brise le mythe du « petit verre »",
-   "source": "guadeloupe.franceantilles.fr",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.guadeloupe.franceantilles.fr/actualite/sante/alcool-et-grossesse-sante-publique-france-brise-le-mythe-du-petit-verre-1100883.php",
-   "summary": "Santé publique France rappelle qu'aucun niveau de consommation d'alcool n'est sans risque pendant la grossesse, soulignant la persistance d'idées reçues malgré une bonne connaissance globale des dangers. Les troubles liés à l'alcoolisation fœtale, dont la forme la plus sévère est le SAF, entraînent des conséquences lourdes sur le développement de l'enfant. L'organisme insiste sur le fait qu'il n'est jamais trop tard pour arrêter et que l'arrêt de la consommation est toujours bénéfique à tout moment de la gestation.",
+   "title": "Guinée : « 501 décès pour 100 000 naissances », comment les 4 500 nouveaux agents de santé vont changer la donne",
+   "source": "Africaguinee.com",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.africaguinee.com/guinee-501-deces-pour-100-000-naissances-comment-les-4-500-nouveaux-agents-de-sante-vont-changer-la-donne/",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder la question de la consommation d'alcool avec bienveillance et sans jugement dès le projet d'enfant pour déconstruire les fausses croyances.",
-    "Rappeler de façon factuelle qu'aucun seuil ni aucun type d'alcool n'est sans danger pour le fœtus.",
-    "Orienter systématiquement vers un professionnel de santé en cas de difficulté ou de dépendance, la doula n'ayant pas de rôle thérapeutique."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-4546e7ff1717",
-   "category": "sci",
+   "id": "a-cba6a40e592b",
+   "category": "pol",
    "priority": false,
-   "title": "Une distinction nationale pour Laniado : première place pour l’allaitement maternel exclusif",
-   "source": "נתניה נט",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.netanyanet.co.il/%D0%BDnouvelles/18155-une-distinction-nationale-pour-laniado",
-   "summary": "Un rapport du ministère de la Santé israélien met en avant l'importance de l'allaitement maternel exclusif en maternité et souligne le rôle clé des consultantes en lactation dans cet accompagnement précoce. Les équipes de terrain aident les mères à surmonter les difficultés mécaniques et physiologiques dès les premiers jours suivant la naissance. Cet accompagnement favorise la poursuite de l'allaitement après le retour à domicile et contribue à la protection immunitaire du nouveau-né.",
+   "title": "Guinée : 1 861 sages-femmes à recruter pour renforcer les soins de proximité",
+   "source": "BENIN WEB TV",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://beninwebtv.com/guinee-1-861-sages-femmes-a-recruter-pour-renforcer-les-soins-de-proximite/",
+   "summary": "Plus de 41 % des 4 500 postes ouverts au concours du 19 décembre sont réservés aux sages-femmes, avec une priorité aux structures sanitaires locales.",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Valoriser l'importance d'un soutien précoce et personnalisé pour les parents qui souhaitent allaiter dès la maternité.",
-    "Encourager les familles à solliciter des spécialistes qualifiés en lactation en cas de difficultés spécifiques.",
-    "Orienter les mères vers les professionnels de santé ou consultantes en lactation certifiées pour tout problème médical lié à l'allaitement."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-a7b4212726bd",
-   "category": "sci",
+   "id": "a-f3cb8c94be34",
+   "category": "pol",
    "priority": false,
-   "title": "Ouaddaï : la Semaine nationale de l’allaitement maternel lancée à Abéché",
-   "source": "Tchadinfos",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://tchadinfos.com/2026/11/25/ouaddai-la-semaine-nationale-de-lallaitement-maternel-lancee-a-abeche/",
-   "summary": "Une Semaine nationale de l'allaitement maternel a été lancée pour promouvoir l'allaitement exclusif durant les six premiers premiers mois du nourrisson. Les autorités sanitaires rappellent l'importance de la mise au sein précoce dès la première heure, de donner le colostrum et de proscrire l'eau ou d'autres liquides avant six mois. L'allaitement est également recommandé jusqu'à l'âge de deux ans avec une diversification alimentaire adaptée.",
+   "title": "Recrutement de 4 500 agents de santé : les sages-femmes représentent 41 % de l’effectif",
+   "source": "Mosaiqueguinee.com",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://mosaiqueguinee.com/2026/12/recrutement-de-4-500-agents-de-sante-les-sages-femmes-representent-41-de-leffectif/",
+   "summary": "En Guinée, les décès maternels restent une préoccupation majeure de santé publique. De nombreuses femmes continuent de perdre la vie lors de l’accouchement, faute notamment d’une prise en charge adaptée et d’un accès suffisant aux soins obstétricaux. Face à cette situation, le ministère de la Santé et de l’Hygiène publique entend renforcer les effectifs du […]",
    "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder sereinement le sujet de l'allaitement et du colostrum lors des séances de préparation pour informer les futurs parents des recommandations de santé publique.",
-    "Offrir un espace d'écoute bienveillant sur les difficultés de mise en route de l'allaitement sans jamais se substituer aux conseils médicaux des sages-femmes ou des pédiatres."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-494fe663ff17",
+   "category": "pol",
+   "priority": false,
+   "title": "Avortements clandestins à Ziguinchor : 15 personnes déférées dont un directeur d’ONG et quatre sages-femmes",
+   "source": "Pressafrik",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.pressafrik.com/Avortements-clandestins-a-Ziguinchor-15-personnes-deferees-dont-un-directeur-d-ONG-et-quatre-sages-femmes_a316102.html",
+   "summary": "Selon les informations du journal Libération, au sud-ouest du Sénégal, 15 suspects ont été déférés hier, lundi 14 décembre, par la Section de recherches (Sr) de Ziguinchor pour «association de malfaiteurs, avortements clandestins, complicité d",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-79ae05f566f0",
+   "category": "pol",
+   "priority": false,
+   "title": "Formation des infirmiers et sages-femmes : la COSAS alerte sur les défaillances et réclame des réformes urgentes",
+   "source": "Xibaaru",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.xibaaru.sn/formation-des-infirmiers-et-sages-femmes-la-cosas-alerte-sur-les-defaillances-et-reclame-des-reformes-urgentes/",
+   "summary": "La Coalition des Organisations pour la Santé et l’Action Sociale (COSAS) tire la sonnette d’alarme sur la qualité de la formation des infirmiers et des",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
   },
   {
    "id": "a-565e9f917712",
@@ -1989,10 +2066,17 @@
    "date": "14 décembre 2026",
    "sortDate": "2026-12-14",
    "url": "https://www.republicain-lorrain.fr/social/2026/12/14/maternite-de-mont-saint-martin-le-plan-de-sauvegarde-de-l-emploi-valide",
-   "summary": "Samedi 12 décembre, a eu lieu le dernier accouchement à la maternité de Mont-Saint-Martin. En parallèle de la réorganisation du service pour les ...",
+   "summary": "La maternité de Mont-Saint-Martin a fermé ses portes après son tout dernier accouchement, entraînant la réorientation des futures mères vers d'autres établissements de santé comme l'hôpital de Thionville. Cette fermeture s'accompagne d'une réorganisation du service et de la validation d'un plan de sauvegarde de l'emploi pour le personnel.",
    "auto": true,
    "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Informer les parents de la région sur les changements d'organisation des soins et les orienter vers les nouvelles maternités de recours.",
+    "Offrir un espace de parole aux futures mères anxieuses face à l'éloignement des structures de naissance et à la modification de leur projet de naissance.",
+    "Ne pas s'immiscer dans les décisions de politique de santé publique, mais accompagner les familles dans l'adaptation logistique et émotionnelle induite par ces fermetures."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-6b2ea89ab52d",
@@ -2003,10 +2087,17 @@
    "date": "14 décembre 2026",
    "sortDate": "2026-12-14",
    "url": "https://www.radiomelodie.com/a/23714-il-est-inconcevable-quon-puisse-demanteler-la-maternite-de-sarreguemines-le-syndicat-fo-appelle-a-la-mobilisation-le-7-janvier",
-   "summary": "Il y a quelques jours, le conseil de surveillance de l’hôpital de Forbach s’est réuni et a voté une motion en faveur d’une maternité unique en Moselle-Est, implantée à l’hôpital Marie-Madeleine. Une décision qui fait...",
+   "summary": "Un projet de réorganisation des soins en Moselle-Est prévoit la création d'une maternité unique au détriment de celle de Sarreguemines, suscitant l'opposition des syndicats et des professionnels. Les opposants soulignent les risques liés à l'allongement des temps de trajet pour les familles résidant dans les zones isolées comme le pays de Bitche.",
    "auto": true,
    "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Discuter avec les parents de l'impact potentiel de l'éloignement géographique sur leur logistique de fin de grossesse et leur départ vers la maternité.",
+    "Aider les familles à anticiper les temps de trajet accrus en cas de fermeture de structures locales de proximités.",
+    "Maintenir une posture neutre face aux décisions administratives tout en entendant l'inquiétude légitime des parents concernant l'accès aux soins."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-e6580097bde1",
@@ -2275,18 +2366,25 @@
    "pageRead": true
   },
   {
-   "id": "a-742ef87a41dd",
+   "id": "a-08f8e146d61a",
    "category": "pol",
    "priority": false,
-   "title": "En l’espace de trois ans, il aide deux fois sa femme à accoucher sur le parking du même hôpital, à seulement 4 places d’écart",
-   "source": "Ouest-France",
+   "title": "Nghe An : Les collaborateurs en matière de population ; les agents de santé au niveau de la commune, du hameau et du village ; et les sages-femmes du village recevront des paiements de soutien mensuels à partir de 2027.",
+   "source": "Vietnam.vn",
    "date": "10 décembre 2026",
    "sortDate": "2026-12-10",
-   "url": "https://www.ouest-france.fr/societe/faits-divers/en-lespace-de-trois-ans-il-aide-deux-fois-sa-femme-a-accoucher-sur-le-parking-du-meme-hopital-a-seulement-4-places-decart-000d50ce-f3e2-11f1-af69-3079f260c458",
-   "summary": "",
+   "url": "https://www.vietnam.vn/fr/nghe-an-cong-tac-vien-dan-so-nhan-vien-y-te-khoi-xom-thon-ban-va-co-do-thon-ban-duoc-ho-tro-hang-thang-tu-nam-2027",
+   "summary": "Une résolution adoptée dans la province de Nghe An prévoit des soutiens financiers et matériels pour les agents de santé locaux et les sages-femmes de village. Elle garantit également la gratuité de la contraception et la prise en charge des soins liés à la planification familiale pour les populations vulnérables.",
    "auto": true,
-   "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents sur l'importance de s'entourer de professionnels de santé formés et reconnus pour tous les actes médicaux liés à la contraception.",
+    "Reconnaître la valeur du réseau de proximité et des agents de santé locaux dans l'accès aux soins périnataux.",
+    "Rappeler que la doula n'intervient jamais dans la prescription ou la gestion médicale de la contraception."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-1f49efdd6cea",
@@ -2495,6 +2593,27 @@
    "enriched": true
   },
   {
+   "id": "a-3dca7ba3c849",
+   "category": "pol",
+   "priority": false,
+   "title": "Maternité de Sarlat : plusieurs élus de Dordogne écrivent à la ministre pour éviter toute fermeture",
+   "source": "ici.fr",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/le-depute-sebastien-peytavie-interpelle-le-gouvernement-sur-le-risque-de-ne-plus-jamais-pouvoir-accoucher-a-sarlat-4518352",
+   "summary": "Des élus locaux et nationaux se mobilisent pour alerter la ministre de la Santé sur le risque de fermeture de la maternité de Sarlat, faute de recrutement de médecins. Ils soulignent l'éloignement géographique des autres structures et les risques accrus liés aux naissances imprévues sur la route.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true,
+   "points": [
+    "Discuter avec les parents de la distance séparant leur domicile de la maternité choisie afin d'anticiper le trajet le jour de l'accouchement.",
+    "Accueillir les inquiétudes légitimes des futurs parents face aux fermetures de structures et aux déserts médicaux en valorisant l'écoute émotionnelle.",
+    "Ne pas se prononcer sur les décisions politiques ou la gestion des structures de soins, qui relèvent strictement du domaine institutionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-591d2dcafa06",
    "category": "pol",
    "priority": false,
@@ -2535,20 +2654,6 @@
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-28b713e613d5",
-   "category": "pol",
-   "priority": false,
-   "title": "À Reuilly, un pommier planté en l’honneur des bébés nés en 2026",
-   "source": "lanouvellerepublique.fr",
-   "date": "7 décembre 2026",
-   "sortDate": "2026-12-07",
-   "url": "https://www.lanouvellerepublique.fr/indre/commune/reuilly/a-reuilly-un-pommier-plante-en-l-honneur-des-bebes-nes-en-2026-1796652074",
-   "summary": "Samedi 28 novembre 2026, la municipalité de Reuilly a mis à l’honneur les nouveau-nés de l’année",
-   "auto": true,
-   "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
   },
   {
    "id": "a-47ec3730403f",
@@ -2885,20 +2990,6 @@
    "enriched": true
   },
   {
-   "id": "a-970ed7593975",
-   "category": "pol",
-   "priority": false,
-   "title": "Un accouchement surprise à domicile : cette petite fille est le premier bébé né dans ce village de Vendée depuis dix ans",
-   "source": "lanouvellerepublique.fr",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.lanouvellerepublique.fr/vendee/un-accouchement-surprise-a-domicile-cette-petite-fille-est-le-premier-bebe-ne-dans-ce-village-de-vendee-depuis-dix-ans-1796311147",
-   "summary": "En Vendée, la commune d’Angles n’avait pas connu de naissance depuis dix ans. Le 27 octobre 2026, la petite Lyna est venue au monde chez ses parents.",
-   "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true
-  },
-  {
    "id": "a-ad61ffe0c723",
    "category": "pol",
    "priority": false,
@@ -3025,127 +3116,71 @@
    "enriched": true
   },
   {
-   "id": "a-82fc66b5dba7",
+   "id": "a-cac4b130dc48",
    "category": "pol",
    "priority": false,
-   "title": "C'était il y a 40 ans : la maternité de Château-du-Loir fermait ses portes après des mois de mobilisation",
-   "source": "Actu.fr",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://actu.fr/pays-de-la-loire/montval-sur-loir_72071/cetait-il-y-a-40-ans-la-maternite-de-chateau-du-loir-fermait-ses-portes-apres-des-mois-de-mobilisation_65118153.html",
-   "summary": "Cet article historique retrace la mobilisation locale menée en 1986 contre la fermeture d'une maternité et d'un service de chirurgie en Sarthe. Il met en lumière l'importance des pétitions, des enquêtes auprès des usagers et des actions syndicales pour défendre l'accès aux soins de proximité.",
+   "title": "Allaitement : la discrimination désormais punie par la loi",
+   "source": "Presse Agence",
+   "date": "1 décembre 2026",
+   "sortDate": "2026-12-01",
+   "url": "https://presseagence.fr/paris-constance-de-pelichy-nourrir-son-enfant-ne-devrait-jamais-conduire-une-femme-a-etre-humiliee/",
+   "summary": "Un nouvel amendement inscrit officiellement l'allaitement parmi les motifs de discrimination reconnus par le Code pénal en France. Cette disposition législative vise à interdire l'exclusion des femmes qui nourrissent leur enfant dans les lieux publics ou privés. Elle garantit ainsi une protection juridique aux mères tout en préservant leur liberté de choix dans l'alimentation de leur nouveau-né.",
    "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
+   "addedAt": "2026-12-14T22:11:10+00:00",
    "pageRead": true,
    "points": [
-    "Discutez avec les parents de l'importance de l'accès aux soins de proximité et des enjeux liés à la désertification médicale des maternités.",
-    "Aidez les futurs parents à s'informer sur l'organisation des naissances et l'offre de soins dans leur région pour préparer au mieux leur parcours.",
-    "Maintenez une posture neutre face aux décisions politiques et institutionnelles, en vous concentrant sur l'accompagnement émotionnel des parents face à ces incertitudes."
+    "Vous pouvez informer les parents sur cette nouvelle protection juridique pour les rassurer quant à leurs droits dans l'espace public.",
+    "Utilisez cette avancée pour encourager la libération de la parole autour des difficultés ou des pressions ressenties lors de l'alimentation de leur enfant.",
+    "Rappelez aux familles que votre rôle est de soutenir leur choix, qu'il s'agisse d'allaitement ou non, sans jamais vous substituer au cadre légal ou médical."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-a5b15f395ac4",
-   "category": "pol",
+   "id": "a-6ae0035d5342",
+   "category": "soc",
    "priority": false,
-   "title": "La maternité de Landerneau menacée à son tour : soignants, élus, habitants se mobilisent",
-   "source": "Hit West",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://hitwest.ouest-france.fr/la-maternite-de-landerneau-menacee-a-son-tour-soignants-elus-habitants-se-mobilisent",
-   "summary": "La maternité de Landerneau fait face à une suspension temporaire de ses accouchements en raison d'un manque de pédiatres pour assurer les urgences. Cette situation suscite l'inquiétude des habitants et des élus locaux quant à l'avenir de l'offre de soins de proximité.",
+   "title": "Une nutrition scientifique aide les mères après l'accouchement à maintenir une source de lait stable",
+   "source": "Laodong.vn",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://fr.laodong.vn/video/dinh-duong-khoa-hoc-giup-me-sau-sinh-duy-tri-nguon-sua-on-dinh-1815828.ldo",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Prendre en compte l'anxiété accrue des parents face à l'éloignement des structures de naissance et à la fermeture de maternités proches.",
-    "Discuter avec les familles des plans de naissance alternatifs et des temps de trajet pour rejoindre une autre maternité en cas d'urgence.",
-    "S'abstenir de tout commentaire politique sur la gestion des hôpitaux publics tout en validant le stress logistique des futurs parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-9f88addb17d5",
-   "category": "pol",
+   "id": "a-ccd8ccfd7fbb",
+   "category": "soc",
    "priority": false,
-   "title": "Congé de naissance supplémentaire : l’Assemblée nationale franchit une étape clé",
-   "source": "Les News du Net",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://www.lesnewsdunet.com/lesactus/conge-naissance-supplementaire-etape-cle.html",
-   "summary": "L'Assemblée nationale a voté l'adoption d'un congé de naissance supplémentaire permettant à chaque parent de bénéficier de deux mois indemnisés. Cette avancée législative modifie le calendrier et les droits liés à l'accueil d'un nouveau-né au sein des familles.",
+   "title": "Témoignages : \"J'ai une peur panique d'accoucher\"",
+   "source": "Marie Claire",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.marieclaire.fr/sante/sante-mentale/tokophobie-peur-accouchement-01a26e66-efcd-737e-a076-53d5cd7b20b6",
+   "summary": "Bien que méconnue, la tokophobie toucherait plus d’une femme sur dix, à des degrés divers, selon des chercheurs irlandais de l’université de Cork. Pour Marie Claire, des mères témoignent sur cette phobie de l’accouchement.",
    "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter avec les futurs parents de la manière dont ils envisagent de répartir leur temps auprès du nouveau-né.",
-    "Valoriser l'importance du post-partum et du rôle du co-parent dans l'équilibre des premiers mois de vie.",
-    "Rappeler aux familles de consulter les textes officiels pour connaître précisément les conditions d'attribution de ces congés."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-7ad1b5db309b",
-   "category": "pol",
+   "id": "a-2cb8e297f3da",
+   "category": "soc",
    "priority": false,
-   "title": "Comment demander le congé de naissance – Vidéo pratique",
-   "source": "stephanelarue.com",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://stephanelarue.com/videos-pratiques/?v=Z5CHP8wmCIg",
-   "summary": "Ce contenu pratique aborde les étapes administratives pour demander le congé de naissance et informer l'employeur. Il liste les points de vigilance utiles pour anticiper les démarches liées à l'arrivée de l'enfant.",
+   "title": "Comment expliquer le baby blues du papa ?",
+   "source": "Marie Claire",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.marieclaire.fr/psycho/moi-et-les-autres/baby-blues-papa-01a26dcf-a7bb-7e7c-be8a-7d9e4f1d659a",
+   "summary": "Environ quatre pour cent des pères connaissent un baby blues après la naissance, un état souvent passé sous silence comparé à celui des mères. Ce bouleversement s'explique notamment par le décalage entre la grossesse vécue progressivement par la femme et la prise de conscience parfois brutale du nouveau rôle parental chez l'homme.",
    "auto": true,
-   "addedAt": "2026-11-28T13:59:10+00:00",
+   "addedAt": "2026-12-16T00:58:08+00:00",
    "pageRead": true,
    "points": [
-    "Informe les parents sur l'existence de ce congé et encourage-les à anticiper les démarches administratives dès la grossesse.",
-    "Oriente les familles vers les organismes compétents ou les services RH pour toute question précise sur les durées et les droits.",
-    "Rappelle que tu ne peux pas effectuer les démarches à leur place ni intervenir dans le calcul de leurs indemnités."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a01b5fdfe7d9",
-   "category": "pol",
-   "priority": false,
-   "title": "\"On dégrade les services publics partout\" : près d'un millier de manifestants à Ancenis pour défendre la maternité menacée de fermeture",
-   "source": "France 3 Régions",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/on-degrade-les-services-publics-partout-pres-de-500-manifestants-a-ancenis-pour-defendre-la-maternite-menacee-de-fermeture-3457625.html",
-   "summary": "Une manifestation a rassemblé environ 500 à 1 000 personnes à Ancenis pour protester contre la menace de fermeture de la maternité locale. Les participants et les familles soulignent l'importance de maintenir des structures de proximité pour garantir un suivi adapté et favoriser un post-partum serein.",
-   "auto": true,
-   "addedAt": "2026-11-29T14:01:26+00:00",
-   "pageRead": true,
-   "points": [
-    "Entendre l'anxiété et la colère des parents face à la raréfaction des structures de proximité et à l'allongement potentiel des trajets vers la maternité.",
-    "Offrir un espace de parole sécurisant pour que les futurs parents expriment leurs craintes liées à l'organisation de leur accouchement.",
-    "Rappeler aux familles que l'accompagnement doula est complémentaire au parcours de soins, sans se substituer aux choix des structures hospitalières."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-d807c140ce40",
-   "category": "pol",
-   "priority": false,
-   "title": "Maternité d’Ancenis : manifestation le 28 novembre",
-   "source": "Actu44.fr",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://www.actu44.fr/maternite-dancenis-manifestation-le-28-novembre/",
-   "summary": "Un mouvement de contestation est organisé pour s'opposer à la fermeture des salles de naissance de la maternité d'Ancenis, menacée de transformation en centre de périnatalité malgré un nombre d'accouchements supérieur au seuil réglementaire. Ce projet de reconversion, motivé par des difficultés financières selon l'Agence régionale de santé, impliquerait d'orienter les futures mères vers d'autres structures plus éloignées. Les soignants redoutent un impact négatif sur l'offre de soins locale et une saturation des maternités environnantes.",
-   "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les parents les questions d'organisation territoriale et les rassurer sur les différentes options de lieu de naissance en cas de modification de l'offre locale.",
-    "Intégrer dans l'écoute l'anxiété que peuvent générer l'éloignement des structures et la perspective d'un transfert vers une autre maternité.",
-    "Rappeler clairement sa position non médicale face aux décisions administratives de fermeture, tout en orientant les familles vers les sources d'information officielles."
+    "Pensez à inclure activement le co-parent dans vos échanges pour valider ses ressentis et son vécu émotionnel souvent ignoré.",
+    "Aidez les pères à verbaliser leur choc émotionnel et leurs angoisses face à l'arrivée soudaine de leur bébé.",
+    "Orientez le père vers un professionnel de santé compétent si les symptômes de détresse psychologique persistent."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3622,18 +3657,25 @@
    "enriched": true
   },
   {
-   "id": "a-3dca7ba3c849",
+   "id": "a-28b713e613d5",
    "category": "soc",
    "priority": false,
-   "title": "Maternité de Sarlat : plusieurs élus de Dordogne écrivent à la ministre pour éviter toute fermeture",
-   "source": "ici.fr",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/le-depute-sebastien-peytavie-interpelle-le-gouvernement-sur-le-risque-de-ne-plus-jamais-pouvoir-accoucher-a-sarlat-4518352",
-   "summary": "Le député Sébastien Peytavie, le maire Basile Fanier, et d",
+   "title": "À Reuilly, un pommier planté en l’honneur des bébés nés en 2026",
+   "source": "lanouvellerepublique.fr",
+   "date": "7 décembre 2026",
+   "sortDate": "2026-12-07",
+   "url": "https://www.lanouvellerepublique.fr/indre/commune/reuilly/a-reuilly-un-pommier-plante-en-l-honneur-des-bebes-nes-en-2026-1796652074",
+   "summary": "La municipalité de Reuilly a organisé une cérémonie symbolique pour accueillir les nouveau-nés de l'année en plantant un arbre en leur honneur. Cet événement festif met en valeur le lien social entre les familles et la commune après l'arrivée d'un enfant.",
    "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true,
+   "points": [
+    "Encourager les jeunes parents à tisser du lien social et à participer à des événements communautaires pour lutter contre l'isolement du post-partum.",
+    "Proposer aux parents des rituels symboliques personnalisés pour célébrer l'arrivée de leur bébé et marquer cette transition de vie.",
+    "Soutenir la parentalité dans ses aspects sociétaux sans se substituer aux initiatives locales ou médicales."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-624cb598360e",
@@ -3866,6 +3908,27 @@
    "enriched": true
   },
   {
+   "id": "a-970ed7593975",
+   "category": "soc",
+   "priority": false,
+   "title": "Un accouchement surprise à domicile : cette petite fille est le premier bébé né dans ce village de Vendée depuis dix ans",
+   "source": "lanouvellerepublique.fr",
+   "date": "3 décembre 2026",
+   "sortDate": "2026-12-03",
+   "url": "https://www.lanouvellerepublique.fr/vendee/un-accouchement-surprise-a-domicile-cette-petite-fille-est-le-premier-bebe-ne-dans-ce-village-de-vendee-depuis-dix-ans-1796311147",
+   "summary": "Un couple a vécu un accouchement inopiné à domicile en Vendée, assisté par téléphone par les secours et les pompiers avant un transfert à l'hôpital. La municipalité a ensuite organisé une rencontre pour saluer le sang-froid des parents et des intervenants.",
+   "auto": true,
+   "addedAt": "2026-12-13T19:48:11+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder sereinement avec les parents l'éventualité d'un accouchement rapide ou inattendu à domicile et leur donner des repères sur les numéros d'urgence.",
+    "Valoriser le rôle des secours et l'importance de garder son calme lors d'une naissance imprévue hors de la structure médicale.",
+    "Rappeler que face à une urgence médicale ou un accouchement imminent, le réflexe indispensable est de contacter immédiatement les services de secours professionnels."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-17ccd29026bb",
    "category": "soc",
    "priority": false,
@@ -3948,20 +4011,6 @@
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-cac4b130dc48",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement : la discrimination désormais punie par la loi",
-   "source": "Presse Agence",
-   "date": "1 décembre 2026",
-   "sortDate": "2026-12-01",
-   "url": "https://presseagence.fr/paris-constance-de-pelichy-nourrir-son-enfant-ne-devrait-jamais-conduire-une-femme-a-etre-humiliee/",
-   "summary": "Discriminer une femme qui allaite est désormais un délit. La députée Constance de Pélichy porte cette avancée majeure pour les droits des femmes.",
-   "auto": true,
-   "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
   },
   {
    "id": "a-c1e297997423",
@@ -4315,69 +4364,6 @@
     "Aborder la question de l'organisation post-natal et de la reprise du travail de manière ouverte lors des entretiens prénataux.",
     "Soutenir les parents dans leur réflexion sur le partage du temps auprès de leur nouveau-né en tenant compte des contraintes financières.",
     "Éviter de prendre position sur les politiques publiques de garde d'enfants, mais offrir un espace d'écoute bienveillant sur leurs choix familiaux."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-26c066317c95",
-   "category": "soc",
-   "priority": false,
-   "title": "Accouchements suspendus à Landerneau : comment vivez-vous le fait de changer d’établissement ? [Appel à témoignages]",
-   "source": "Le Télégramme",
-   "date": "23 novembre 2026",
-   "sortDate": "2026-11-23",
-   "url": "https://www.letelegramme.fr/finistere/landerneau-29800/accouchements-suspendus-a-landerneau-comment-vivez-vous-le-fait-de-changer-detablissement-appel-a-temoignages-7165219.php",
-   "summary": "Un média local recueille les témoignages de parents confrontés à la suspension des accouchements dans une maternité de Landerneau. Cette situation les oblige à modifier leur lieu de naissance initialement prévu.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace d'écoute sécurisant pour libérer la parole des parents anxieux face aux modifications imprévues de leur lieu de naissance.",
-    "Aider les familles à exprimer leurs émotions et leurs craintes face aux bouleversements de leur parcours de fin de grossesse.",
-    "Respecter strictement le cadre non médical en évitant tout commentaire sur la gestion administrative ou les choix de l'établissement de santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-372a45ff91f6",
-   "category": "soc",
-   "priority": false,
-   "title": "Maison-Né: une maison de la parentalité pour les futurs et jeunes parents",
-   "source": "Familiscope",
-   "date": "23 novembre 2026",
-   "sortDate": "2026-11-23",
-   "url": "https://www.familiscope.fr/sorties-famille/ateliers-enfants/maison-ne-une-maison-de-la-parentalite-pour-les-futurs-et-jeunes-parents-32976",
-   "summary": "Maison-Né est un réseau parisien fondé par des professionnels de santé qui réunit en un même lieu des espaces dédiés à la grossesse, au bien-être et au soutien à la parentalité. Ce centre pluridisciplinaire rassemble différents intervenants tels que des sages-femmes, des psychologues et des ostéopathes pour accompagner les familles.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Repérer les structures pluridisciplinaires locales pour orienter les parents vers des professionnels de santé adaptés.",
-    "Comprendre l'offre de soins et de bien-être disponible autour de la grossesse pour mieux informer les familles sur leurs options.",
-    "Maintenir une posture d'accompagnement non médical en orientant clairement vers les sages-femmes et thérapeutes du réseau selon les besoins."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2b9423324301",
-   "category": "soc",
-   "priority": false,
-   "title": "Enceinte de 8 mois, elle finit le marathon de New York en 4 h 06",
-   "source": "u-Trail",
-   "date": "23 novembre 2026",
-   "sortDate": "2026-11-23",
-   "url": "https://www2.u-trail.com/enceinte-de-8-mois-elle-finit-le-marathon-de-new-york-en-4-h-06/",
-   "summary": "Une femme enceinte de trente-quatre semaines a achevé le marathon de New York avec l'accord de son médecin, suscitant de vives réactions partagées entre admiration et inquiétude sur les réseaux sociaux. Cet événement met en lumière les débats sociétaux concernant la pratique sportive intense pendant la grossesse et les jugements extérieurs portés sur les choix des futures mères.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter sans jugement des représentations sociales autour du corps des femmes enceintes et de la pratique sportive.",
-    "Soutenir les parents face à la pression et aux injonctions contradictoires de l'entourage ou des réseaux sociaux concernant la grossesse.",
-    "Roujours rappeler que la validation médicale est indispensable pour toute activité physique intense et ne jamais se substituer à l'avis d'un médecin."
    ],
    "summaryAI": true,
    "enriched": true
