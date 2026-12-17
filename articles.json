@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:52:27+00:00",
+ "updatedAt": "2026-12-17T11:31:14+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "27 page(s) d'articles lue(s)",
-  "IA : 12 article(s) résumé(s) et commenté(s)"
+  "23 page(s) d'articles lue(s)",
+  "IA : 18 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -332,7 +332,14 @@
   "a-6ae0035d5342": "2026-12-16",
   "a-9489723ef8b6": "2026-12-16",
   "a-3728782c490b": "2026-12-15",
-  "a-2cbdcd911ee9": "2026-12-10"
+  "a-2cbdcd911ee9": "2026-12-10",
+  "a-62064f2a9a5b": "2026-12-17",
+  "a-c0840f2ec299": "2026-12-15",
+  "a-cc0454fa0ef5": "2026-12-15",
+  "a-968a5aa0cbca": "2026-12-14",
+  "a-0f2039919676": "2026-12-11",
+  "a-ea118d84f6cf": "2026-12-07",
+  "a-d39307f1d044": "2026-12-07"
  },
  "articles": [
   {
@@ -758,6 +765,27 @@
    "enriched": true
   },
   {
+   "id": "a-42f8e1846739",
+   "category": "sci",
+   "priority": false,
+   "title": "Un tiers des bébés « allergiques à l'arachide » ne le serait pas : ce que révèle une étude sur 778 nourrissons",
+   "source": "Futura Santé",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://www.futura-sciences.com/sante/actualites/allergies-tiers-bebes-allergiques-arachide-ne-seraient-pas-ce-revele-etude-778-nourrissons-k8p9-140194/#xtor%3DRSS-8",
+   "summary": "Une étude récente montre qu'environ un tiers des nourrissons diagnostiqués comme allergiques à l'arachide ne le seraient pas réellement. Ce sur-diagnostic découle de tests standard jugés trop imprécis, entraînant des mesures d'évitement strictes et contraignantes pour les familles.",
+   "auto": true,
+   "addedAt": "2026-12-17T11:31:14+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec prudence les suspicions d'allergies alimentaires chez les tout-petits et encourager les parents à consulter un médecin ou un allergologue pour des examens approfondis.",
+    "Informer les parents sur les risques de sur-diagnostic et les rassurer face aux inquiétudes liées aux allergies en début de vie.",
+    "Ne jamais poser de diagnostic d'allergie ni conseiller d'évitement alimentaire de soi-même, cela relève strictement du suivi médical pédiatrique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-6c27e6ca291e",
    "category": "sci",
    "priority": false,
@@ -821,6 +849,27 @@
    "enriched": true
   },
   {
+   "id": "a-ccd8ccfd7fbb",
+   "category": "sci",
+   "priority": false,
+   "title": "Témoignages : \"J'ai une peur panique d'accoucher\"",
+   "source": "Marie Claire",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.marieclaire.fr/sante/sante-mentale/tokophobie-peur-accouchement-01a26e66-efcd-737e-a076-53d5cd7b20b6",
+   "summary": "La tokophobie, ou peur panique de l'accouchement, touche une frange significative des femmes enceintes et peut être liée à des antécédents traumatiques, des fausses-couches ou un climat sociétal anxiogène. Si les craintes modérées sont courantes, cette phobie intense nécessite une orientation vers des professionnels de santé pour un accompagnement psychologique adapté.",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true,
+   "points": [
+    "Être particulièrement attentif aux expressions d'une peur excessive de l'accouchement lors des discussions avec les parents.",
+    "Offrir une écoute bienveillante et sécurisante, tout en orientant systématiquement vers des professionnels de santé ou en psychothérapie pour la prise en charge de la phobie.",
+    "Ne jamais poser de diagnostic de tokophobie soi-même mais reconnaître la souffrance psychologique exprimée sans la banaliser."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-59edad83deb4",
    "category": "sci",
    "priority": false,
@@ -837,6 +886,27 @@
     "Aborder la question des lieux de sommeil de manière ouverte et sans culpabilité pour comprendre les habitudes réelles de la famille la nuit.",
     "Fournir des informations claires sur la sécurité du couchage, notamment sur les risques liés aux canapés et aux lits d'adultes, en tenant compte de la fatigue des parents.",
     "Laisser aux professionnels de santé le soin de poser les diagnostics ou de prescrire des consignes médicales strictes, tout en soutenant l'écoute des recommandations."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-5e6aa0b22fde",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement, nuits sans sommeil, épuisement : ces pharmacies prennent aussi soin des jeunes mamans après l'accouchement",
+   "source": "Doctissimo",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/allaitement-nuits-sans-sommeil-epuisement-ces-pharmacies-prennent-aussi-soin-des-jeunes-mamans-apres-laccouchement-839142.htm",
+   "summary": "Certaines pharmacies proposent désormais des consultations post-natales gratuites et dédiées aux jeunes mères afin de leur offrir un espace d'écoute et de prévention. Ces entretiens permettent d'aborder aussi bien les aspects pratiques liés au bébé que la santé physique et psychologique de la mère, notamment en matière de fatigue et de reprise du travail.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true,
+   "points": [
+    "Oriente les mères en post-partum vers ces nouveaux dispositifs de proximité et de santé publique lorsqu'elles expriment un besoin d'écoute et de soutien psychologique.",
+    "Adapte ton écoute en veillant à ne pas centrer tous les échanges uniquement sur le nourrisson, mais en accordant une place centrale au vécu et à la santé de la mères.",
+    "Rappelle que ces consultations en pharmacie ou auprès de sages-femmes complètent le suivi de santé, la doula n'effectuant ni diagnostic ni consultation médicale."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1907,69 +1977,6 @@
    "enriched": true
   },
   {
-   "id": "a-eb0e6f478f3c",
-   "category": "sci",
-   "priority": false,
-   "title": "Agir en périnatalité : la prévention au cœur de notre système de santé",
-   "source": "Agence régionale de santé Ile-de-France",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.iledefrance.ars.sante.fr/agir-en-perinatalite-la-prevention-au-coeur-de-notre-systeme-de-sante",
-   "summary": "L'Agence régionale de santé Île-de-France et la CRSA organisent une journée régionale dédiée à la prévention en périnatalité. Cet événement rassemble des experts, des professionnels de santé et des représentants des usagers pour échanger sur les parcours de prévention et la coordination des acteurs.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "S'informer sur les initiatives locales de prévention en santé périnatale pour mieux orienter les familles vers les réseaux de soins adaptés.",
-    "Valoriser dans ses accompagnements l'importance de la prévention précoce et du dialogue entre les différents professionnels qui entourent les parents.",
-    "Se positionner comme un relai d'information non médical en complément des parcours de santé institutionnels."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-dd561274f009",
-   "category": "sci",
-   "priority": false,
-   "title": "Anémie ferriprive de la grossesse : le fer IV fait le plein",
-   "source": "JIM.fr",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.jim.fr/viewarticle/an%C3%A9mie-ferriprive-grossesse-fer-iv-fait-plein-2026a10019wv",
-   "summary": "Cet article traite de l'utilisation du fer par voie intraveineuse pour traiter l'anémie ferriprive pendant la grossesse. Il aborde une pratique médicale courante liée à la prise en charge de la fatigue et des carences maternelles.",
-   "auto": true,
-   "addedAt": "2026-11-27T14:50:24+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter de la fatigue et de l'importance de la vitalité avec les futurs parents tout en orientant vers les professionnels de santé pour le bilan.",
-    "Informer sur l'existence de solutions médicales face à l'anémie sans jamais suggérer de traitement personnel.",
-    "Renvoyer systématiquement vers le médecin ou la sage-femme pour toute prescription ou analyse biologique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a93f972bb5d0",
-   "category": "sci",
-   "priority": false,
-   "title": "« Zéro alcool pendant la grossesse » : un message essentiel à rappeler",
-   "source": "Le Progrès",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.leprogres.fr/magazine-sante/2026/11/26/zero-alcool-pendant-la-grossesse-un-message-essentiel-a-rappeler",
-   "summary": "Santé publique France rappelle la règle du zéro alcool pendant toute la grossesse face aux risques de troubles du spectre de l'alcoolisation fœtale. Aucun seuil de consommation n'est considéré comme sans danger pour le fœtus.",
-   "auto": true,
-   "addedAt": "2026-11-27T14:50:24+00:00",
-   "pageRead": true,
-   "points": [
-    "Transmettre cette information de prévention de manière bienveillante et sans jugement lors des entretiens prénataux.",
-    "Soutenir la future mère et son entourage dans le maintien de cette règle en valorisant les alternatives festives sans alcool.",
-    "Éviter tout diagnostic ou évaluation médicale de la consommation, en orientant vers le corps médical en cas de besoin d'accompagnement."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-b5245534939e",
    "category": "pol",
    "priority": false,
@@ -2033,6 +2040,27 @@
    "enriched": true
   },
   {
+   "id": "a-850ae6d4acfa",
+   "category": "pol",
+   "priority": false,
+   "title": "Sénégal : la formation des infirmiers et sages-femmes en crise",
+   "source": "APAnews - Agence de Presse Africaine",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://fr.apanews.net/health/senegal-la-formation-des-infirmiers-et-sages-femmes-en-crise/",
+   "summary": "Des organisations alertent sur la dégradation de la qualité de la formation initiale des sages-femmes et des infirmiers au Sénégal, en raison de la multiplication d'établissements privés ne respectant pas toujours les normes d'encadrement. Cette situation soulève des inquiétudes quant à la préparation pratique de ces professionnels pour assurer les soins de proximité.",
+   "auto": true,
+   "addedAt": "2026-12-17T11:31:14+00:00",
+   "pageRead": true,
+   "points": [
+    "Valoriser l'importance de la formation rigoureuse et de l'expérience pratique des soignants qui entourent les familles.",
+    "Être attentive au vécu des parents vis-à-vis des compétences des équipes médicales qu'ils rencontrent, sans jamais juger ou remettre en cause les professionnels.",
+    "Respecter strictement son rôle d'accompagnante non médicale et ne pas se substituer aux compétences cliniques des sages-femmes."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-444b00250501",
    "category": "pol",
    "priority": false,
@@ -2041,10 +2069,17 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://www.guinee7.com/2026/12/15/guinee-le-gouvernement-annonce-le-deploiement-de-1-861-sages-femmes-pour-reduire-les-deces-maternels/",
-   "summary": "Conakry - En Guinée, le taux de mortalité maternelle s'établit à 501 décès pour 100 000 naissances vivantes, selon le secrétaire général du ministère de la Santé et de l’Hygiène publique, Mory Keïta. Il a fait cette annonce lundi 14 décembre 2026, lo",
+   "summary": "Le gouvernement guinéen a annoncé le recrutement et le déploiement massif de près de 1 900 sages-femmes dans les postes de santé du pays. Cette mesure vise à réduire significativement le taux de mortalité maternelle en renforçant l'accès aux soins de proximité pour les femmes enceintes.",
    "auto": true,
    "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Souligner l'importance cruciale d'un suivi médical régulier et de la présence de sages-femmes qualifiées pour sécuriser la grossesse et l'accouchement.",
+    "Soutenir les parents dans leur accès aux structures de soin et valoriser le rôle indispensable du corps médical dans la prévention des risques périnataux.",
+    "Ne pas intervenir dans la gestion des politiques de santé publique ou le déploiement des effectifs médicaux, qui relèvent des autorités sanitaires."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-16bbb0a64834",
@@ -2117,20 +2152,6 @@
    "pageRead": true
   },
   {
-   "id": "a-c0840f2ec299",
-   "category": "pol",
-   "priority": false,
-   "title": "« Désormais, c’est le plan Z » : après la fermeture de la maternité de Trappes, la galère des futures mamans…",
-   "source": "Le Parisien",
-   "date": "15 décembre 2026",
-   "sortDate": "2026-12-15",
-   "url": "https://www.leparisien.fr/yvelines-78/desormais-cest-le-plan-z-apres-la-fermeture-de-la-maternite-de-trappes-la-galere-des-futures-mamans-15-12-2026-VKO6Q44BARAHXA77CTQJYZ5S5Y.php",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-16T15:52:27+00:00",
-   "pageRead": true
-  },
-  {
    "id": "a-fbd31bf475d4",
    "category": "pol",
    "priority": false,
@@ -2139,10 +2160,17 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-lorraine-moselle-et-pays-haut/syndicats-et-elus-locaux-organisent-la-contestation-du-projet-de-maternite-unique-a-forbach-5814395",
-   "summary": "Un projet de maternité unique à Forbach menace l",
+   "summary": "Un projet de regroupement des maternités locales entraîne une contestation syndicale et politique, les opposants soulignant les risques liés à l'allongement des temps de trajet pour les futures mères. Cette réorganisation soulève des inquiétudes quant à l'accès aux soins de proximité en zone rurale et à la charge pour les services d'urgence.",
    "auto": true,
    "addedAt": "2026-12-16T15:52:27+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Échanger avec les parents sur leurs trajets prévus vers la maternité pour anticiper le facteur géographique et l'éloignement des secours.",
+    "Rappeler aux familles que les doulas n'ont pas de rôle médical à jouer en cas d'urgence sur la route, et orienter vers les professionnels compétents.",
+    "Accueillir l'anxiété liée aux fermetures de structures sans prendre parti dans les débats politiques mais en validant leurs inquiétudes."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-31c48600b61d",
@@ -2153,10 +2181,38 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://www.lequotidien.lu/grande-region/maternite-de-mont-saint-martin-le-plan-de-sauvegarde-de-lemploi-valide/1687861",
-   "summary": "Samedi 12 décembre a eu lieu le dernier accouchement à la maternité de Mont-Saint-Martin. En parallèle de la réorganisation du service pour les parturientes, un plan de sauvegarde de l’emploi a été présenté par le groupe SOS. Il a été validé par les services de l’État.",
+   "summary": "La maternité de Mont-Saint-Martin a fermé ses portes après son dernier accouchement, contraignant les parturientes à se tourner vers d'autres structures hospitalières. Un plan de sauvegarde de l'emploi a été validé pour accompagner les salariés, tandis qu'un centre périnatal de proximité doit ouvrir prochainement pour maintenir certains services de soins.",
    "auto": true,
    "addedAt": "2026-12-16T15:52:27+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Informer les parents de la région sur les changements de circuits de soins et l'ouverture prochaine d'un centre périnatal de proximité.",
+    "Offrir un espace d'écoute aux familles perturbées dans leur projet de naissance par la fermeture de leur maternité de proximité.",
+    "Respecter strictement le champ de non-intervention médicale en redirigeant les questions sur le choix des nouveaux hôpitaux vers les sages-femmes."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-ddfaa5db74c2",
+   "category": "pol",
+   "priority": false,
+   "title": "(+) Maternité de Mont-Saint-Martin : le plan de sauvegarde de l’emploi validé",
+   "source": "Lequotidien",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.lequotidien.lu/grande-region/maternite-de-mont-saint-martin-le-plan-de-sauvegarde-de-lemploi-valide/1687861",
+   "summary": "La maternité de Mont-Saint-Martin a fermé ses portes après le dernier accouchement pratiqué en décembre, entraînant la réorientation des futures mères vers d'autres structures comme l'hôpital de Thionville. Un plan de sauvegarde de l'emploi a été validé pour accompagner les salariés, tandis qu'un centre périnatal de proximité doit ouvrir d'ici début 2027 pour maintenir certains services sur place.",
+   "auto": true,
+   "addedAt": "2026-12-17T11:31:14+00:00",
+   "pageRead": true,
+   "points": [
+    "Informe-toi régulièrement sur les fermetures ou ouvertures de structures de naissance dans ta région pour orienter au mieux les parents vers les maternités et centres de proximité disponibles.",
+    "Comprends que ces restructurations hospitalières peuvent générer de l'anxiété chez les couples quant au lieu de naissance, ce qui nécessite une écoute bienveillante de tes clients.",
+    "Rappelle toujours que la doula ne se substitue pas au parcours de soins médical et que le choix final de la maternité relève de l'équipe médicale."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-565e9f917712",
@@ -2222,20 +2278,6 @@
    "enriched": true
   },
   {
-   "id": "a-e6580097bde1",
-   "category": "pol",
-   "priority": false,
-   "title": "L'entreprise de crèches où un bébé a été oublié après la fermeture s'exprime : \"Nous ne pouvons pas minimiser\"",
-   "source": "Magicmaman",
-   "date": "14 décembre 2026",
-   "sortDate": "2026-12-14",
-   "url": "https://www.magicmaman.com/l-entreprise-de-creches-ou-un-bebe-a-ete-oublie-apres-la-fermeture-s-exprime-nous-ne-pouvons-pas-minimiser,3788466.asp",
-   "summary": "Une crèche a été fermée avant l'horaire prévu, alors qu'un bébé se trouvait encore à l'intérieur. Une enquête a été ouverte suite à une plainte du père.",
-   "auto": true,
-   "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
-  },
-  {
    "id": "a-eb78f03de2fb",
    "category": "pol",
    "priority": false,
@@ -2244,24 +2286,17 @@
    "date": "14 décembre 2026",
    "sortDate": "2026-12-14",
    "url": "https://www.ordre-sages-femmes.fr/2026/le-conseil-national-de-lordre-des-sages-femmes-engage-des-poursuites-contre-le-syngof-et-lassociation-la-femme/",
-   "summary": "À l’occasion du congrès Paris Santé Femme, un livret du SYNGOF comportant des propos diffamatoires et des affirmations mensongères à l’encontre de la",
+   "summary": "Le Conseil national de l'Ordre des sages-femmes a engagé des poursuites judiciaires à l'encontre du SYNGOF et de l'association La Femme suite à la diffusion de propos jugés diffamatoires et mensongers concernant la profession. Cette démarche vise à dénoncer une campagne de dénigrement et à défendre la formation ainsi que les compétences des sages-femmes face à des tensions persistantes.",
    "auto": true,
    "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-968a5aa0cbca",
-   "category": "pol",
-   "priority": false,
-   "title": "Côte d’Ivoire-AIP/L’Ordre des sages-femmes appelle à la retenue face aux accusations sur les réseaux sociaux",
-   "source": "AIP - Agence Ivoirienne de Presse",
-   "date": "14 décembre 2026",
-   "sortDate": "2026-12-14",
-   "url": "https://www.aip.ci/cote-divoire-aip-lordre-des-sages-femmes-appelle-a-la-retenue-face-aux-accusations-sur-les-reseaux-sociaux/",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-16T15:52:27+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Sois attentive aux tensions interprofessionnelles actuelles dans le monde de la périnatalité afin de comprendre les enjeux institutionnels qui traversent le parcours de soins des familles.",
+    "Valorise toujours le rôle central des sages-femmes dans le suivi physiologique de la grossesse et du post-partum auprès des parents que tu accompagnes.",
+    "Rappelle clairement que tu ne prends pas part aux débats syndicaux ou professionnels du corps médical et que tu encourages les parents à échanger avec leurs professionnels de santé référents."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-8b523554334a",
@@ -3161,18 +3196,25 @@
    "enriched": true
   },
   {
-   "id": "a-ccd8ccfd7fbb",
+   "id": "a-f13c71cccd11",
    "category": "soc",
    "priority": false,
-   "title": "Témoignages : \"J'ai une peur panique d'accoucher\"",
+   "title": "Yvelines : enfants poignardés à Noël, la tante écrouée évoque une dépression post-partum",
    "source": "Marie Claire",
-   "date": "15 décembre 2026",
-   "sortDate": "2026-12-15",
-   "url": "https://www.marieclaire.fr/sante/sante-mentale/tokophobie-peur-accouchement-01a26e66-efcd-737e-a076-53d5cd7b20b6",
-   "summary": "Bien que méconnue, la tokophobie toucherait plus d’une femme sur dix, à des degrés divers, selon des chercheurs irlandais de l’université de Cork. Pour Marie Claire, des mères témoignent sur cette phobie de l’accouchement.",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://www.marieclaire.fr/societe/actu-societe/yvelines-enfants-poignardes-noel-tante-ecrouee-evoque-depression-post-partum-01a26e82-1eef-789f-a470-64d3ce0852e5",
+   "summary": "Une jeune femme a commis des actes de violence extrême sur des enfants de sa famille et sur son propre nourrisson, tout en invoquant une grave dépression post-partum. Cet événement tragique met en lumière la détresse psychologique profonde et le risque de passage à l'acte liés aux troubles post-nataux sévères.",
    "auto": true,
-   "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-17T11:31:14+00:00",
+   "pageRead": true,
+   "points": [
+    "Renforcer l'écoute active et bienveillante auprès des jeunes parents pour repérer les signes de détresse psychologique ou d'épuisement extrême dans les premiers mois.",
+    "Savoir orienter rapidement vers des professionnels de santé mentale spécialisés dès que des signaux d'alarme ou de souffrance psychique importante apparaissent.",
+    "Garder à l'esprit qu'en tant que doula, on ne traite pas la pathologie psychiatrique ni la dépression post-partum sévère, qui nécessitent une prise en charge médicale urgente."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-2cb8e297f3da",
@@ -3191,6 +3233,27 @@
     "Pensez à inclure activement le co-parent dans vos échanges pour valider ses ressentis et son vécu émotionnel souvent ignoré.",
     "Aidez les pères à verbaliser leur choc émotionnel et leurs angoisses face à l'arrivée soudaine de leur bébé.",
     "Orientez le père vers un professionnel de santé compétent si les symptômes de détresse psychologique persistent."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-e6580097bde1",
+   "category": "soc",
+   "priority": false,
+   "title": "L'entreprise de crèches où un bébé a été oublié après la fermeture s'exprime : \"Nous ne pouvons pas minimiser\"",
+   "source": "Magicmaman",
+   "date": "14 décembre 2026",
+   "sortDate": "2026-12-14",
+   "url": "https://www.magicmaman.com/l-entreprise-de-creches-ou-un-bebe-a-ete-oublie-apres-la-fermeture-s-exprime-nous-ne-pouvons-pas-minimiser,3788466.asp",
+   "summary": "Un bébé de sept mois a été retrouvé sain et sauf dans son lit après avoir été oublié par erreur dans une micro-crèche parisienne fermée prématurément. Une enquête pour délaissement de mineur a été ouverte par le parquet à la suite de la plainte déposée par le père, tandis que l'entreprise gestionnaire a reconnu la gravité de l'angoisse vécue par la famille.",
+   "auto": true,
+   "addedAt": "2026-12-14T22:11:10+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborde avec les parents le sujet délicat du choix du mode de garde et des critères de confiance, en restant à l'écoute de leurs inquiétudes légitimes.",
+    "Accueille la parole des parents sans jugement lorsqu'ils expriment leurs craintes liées à la sécurité de leur enfant en collectivité.",
+    "Garde à l'esprit que tu ne joues aucun rôle dans la sélection ou l'évaluation des structures d'accueil de la petite enfance, ton rôle étant strictement de soutien émotionnel."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3215,20 +3278,6 @@
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-5e6aa0b22fde",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement, nuits sans sommeil, épuisement : ces pharmacies prennent aussi soin des jeunes mamans après l'accouchement",
-   "source": "Doctissimo",
-   "date": "14 décembre 2026",
-   "sortDate": "2026-12-14",
-   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/allaitement-nuits-sans-sommeil-epuisement-ces-pharmacies-prennent-aussi-soin-des-jeunes-mamans-apres-laccouchement-839142.htm",
-   "summary": "Pour offrir un espace d'écoute aux jeunes mamans, certaines pharmacies proposent des consultations gratuites consacrées au post-partum.",
-   "auto": true,
-   "addedAt": "2026-12-14T22:11:10+00:00",
-   "pageRead": true
   },
   {
    "id": "a-7e158100e25a",
@@ -3501,20 +3550,6 @@
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-0f2039919676",
-   "category": "soc",
-   "priority": false,
-   "title": "Sur Instagram, Kym Thiriot a confié relever ce défi intense entre représentations et allaitement en emmenant directement leurs deux jeunes enfants, Marius (3 ans) et Roxane, dans les coulisses du théâtre. Exclusif - - Célébrités à la générale de la comédie mu",
-   "source": "Purepeople",
-   "date": "11 décembre 2026",
-   "sortDate": "2026-12-11",
-   "url": "https://www.purepeople.com/media/exclusif-celebrites-a-la-generale-de-la-comedie-musicale-une-seconde-avant-noel-au-theatre-des-folies-bergere-a-paris-le-11-decembre-2026-il-s-agit-du-musical-une-seconde-avant-noel-adapte-du-roman-a-succes-de-romain-sardou-a-partir-du-11-decembre-2026-au-17-janvier-2027-au-theatre-des-folies-bergere-a-paris-decouvrez-l-enfance-d-un-orphelin-promis-a-une-incroyable-destinee-d-ou-vient-il-comment-s-appelle-t-il-quelle-est-la-verite-derriere-la-legende-au-coeur-du-xixeme-siecle-dans-une-angleterre-industrielle-se-dresse-la-charbonneuse-cite-de-cokecuttle-harold-jeune-orphelin-des-rues-lutte-chaque-jour-pour-sa-survie-il-ne-le-sait-pas-encore-mais-il-est-promis-a-la-plus-incroyable-des-destinees-a-travers-un-spectacle-qui-place-le-reve-au-centre-de-tout-vivez-les-origines-du-personnage-le-plus-celebre-au-monde-spectaculaire-et-poetique-cette-creation-originale-redonnera-a-tous-le-gout-du-merveilleux-et-de-l-impossible-redecouvrez-noel-dont-vous-pensiez-tout-savoir-ou-presque-C-coadic-guirec-bestimage-no-web-belgique-et-suisse-00780367_m8332247",
-   "summary": "Sur Instagram, Kym Thiriot a confié relever ce défi intense entre représentations et allaitement en emmenant directement leurs deux jeunes enfants, Marius (3 ans) et Roxane, dans les coulisses du théâtre. Exclusif - - Célébrités à la générale de la comédie musicale \"Une seconde avant Noël\" au théâtre des Folies Bergère à Paris le 11 décembre 2026. © Coadic Guirec/Bestimage",
-   "auto": true,
-   "addedAt": "2026-12-16T15:52:27+00:00",
-   "pageRead": true
   },
   {
    "id": "a-62d7422f1748",
