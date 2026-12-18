@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:31:14+00:00",
+ "updatedAt": "2026-12-18T11:02:36+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "23 page(s) d'articles lue(s)",
-  "IA : 18 article(s) résumé(s) et commenté(s)"
+  "16 page(s) d'articles lue(s)",
+  "IA : 0 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -1977,6 +1977,48 @@
    "enriched": true
   },
   {
+   "id": "a-fbc538c1c219",
+   "category": "pol",
+   "priority": false,
+   "title": "La lutte contre la fermeture de la maternité de Landerneau continue !",
+   "source": "CGT Santé Action Sociale",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://cgt-sante-action-sociale.fr/la-lutte-contre-la-fermeture-de-la-maternite-de-landerneau-continue/",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-0e1d131773c6",
+   "category": "pol",
+   "priority": false,
+   "title": "Nouveau congé supplémentaire de naissance : la branche de l’assurance améliore le dispositif, 160 000 salariés et 200 entreprises d’assurance concernées",
+   "source": "L'Argus de l'assurance",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://www.argusdelassurance.com/acteurs-institutionnels/france-assureurs/nouveau-conge-supplementaire-de-naissance-la-branche-de-lassurance-ameliore-le-dispositif-160-000-salaries-et-200-entreprises-dassurance-concernees.2H7L55ARUNAFFFTZOHCBRK5VGI.html",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-b67789bd8470",
+   "category": "pol",
+   "priority": false,
+   "title": "Une nouvelle marche aux flambeaux contre la fermeture de la maternité de l'hôpital de Meulan",
+   "source": "EVASION",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://www.evasionfm.com/une-nouvelle-marche-aux-flambeaux-contre-la-fermeture-de-la-maternite-de-l-hopital-de-meulan",
+   "summary": "D'autres services sont aussi concernés.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-b5245534939e",
    "category": "pol",
    "priority": false,
@@ -2778,6 +2820,20 @@
    "enriched": true
   },
   {
+   "id": "a-f383175f0da1",
+   "category": "pol",
+   "priority": false,
+   "title": "Suspension des accouchements à Landerneau : « Quelle lâcheté ! », quand une députée du Finistère interpelle la ministre de la Santé",
+   "source": "Ouest-France",
+   "date": "8 décembre 2026",
+   "sortDate": "2026-12-08",
+   "url": "https://sante.ouest-france.fr/grossesse/suspension-des-accouchements-a-landerneau-quelle-lachete-quand-une-deputee-du-finistere-interpelle-la-ministre-de-la-sante-efe252f2-f31a-11f1-af69-3079f260c458",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-591d2dcafa06",
    "category": "pol",
    "priority": false,
@@ -3112,67 +3168,74 @@
    "enriched": true
   },
   {
-   "id": "a-17b3279ff13c",
-   "category": "pol",
+   "id": "a-2c4f82f35e41",
+   "category": "soc",
    "priority": false,
-   "title": "La reine Mathilde découvre l’initiative Hôpital Ami des Bébés",
-   "source": "Histoires Royales",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://histoiresroyales.fr/reine-mathilde-decouvre-initiative-hopital-ami-des-bebes/",
-   "summary": "La reine Mathilde de Belgique a visité un hôpital labellisé Initiateur Hôpital Ami des Bébés afin de s'informer sur cet accompagnement de qualité. Ce label, soutenu par l'OMS et l'UNICEF, vise à encourager l'allaitement maternel, le contact peau à peau et le lien précoce dès la naissance. Des rencontres ont eu lieu avec des équipes soignantes et des mères pour valoriser ces pratiques favorisant le bien-être des nourrissons.",
+   "title": "Médicaments contre la dépression post-partum : la demande devrait progresser d’ici 2035 grâce aux traitements oraux",
+   "source": "IndexBox",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://www.indexbox.io/fr/blog/postpartum-depression-drugs-market-demand-to-expand-by-2035-as-oral-therapies-ease-treatment-access/",
+   "summary": "Le marché devrait progresser d’ici 2035. Des traitements oraux ciblés pourraient simplifier leur administration et répondre à des besoins de prise en charge encore insatisfaits.",
    "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez informer les parents sur l'existence de labels de qualité comme l'IHAB dans les maternités pour les aider à choisir leur lieu d'accouchement en fonction de leurs valeurs.",
-    "Encouragez les discussions autour du contact peau à peau et de l'allaitement en s'appuyant sur ces recommandations internationales validées par les professionnels de santé.",
-    "Rappelez que le choix du type d'alimentation et des soins médicaux du nouveau-né relève entièrement de l'équipe médicale et des souhaits éclairés des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-98898e65bbbe",
-   "category": "pol",
+   "id": "a-02bd146aa7f6",
+   "category": "soc",
    "priority": false,
-   "title": "Congé supplémentaire de naissance : quelle nouveauté ?",
-   "source": "Juritravail",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.juritravail.com/Actualite/nouveau-conge-de-naissance-bientot-la-fin-du-conge-parental-deducation/Id/377001",
-   "summary": "Un nouveau congé supplémentaire de naissance indemnisé est entré en vigueur en juillet 2026 pour permettre aux parents de concilier vie professionnelle et familiale après les congés légaux initiaux. Des dispositions transitoires sont prévues pour les familles dont l'enfant est né à partir du début de l'année 2026.",
+   "title": "Achats chez Dior : La «alternative» de Flor de Cuba pour éviter la dépression post-partum",
+   "source": "CiberCuba",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://fr.cibercuba.com/noticias/2026-12-18-u208487-e208487-s27065-nid348517-compras-dior-alternativa-flor-cuba-caer",
+   "summary": "Flor de Cuba a partagé une vidéo amusante dans laquelle elle montre comment elle a interprété le conseil de sa psychologue pour éviter la dépression post-partum : une visite chez Dior à Miami.",
    "auto": true,
-   "addedAt": "2026-12-06T14:16:00+00:00",
-   "pageRead": true,
-   "points": [
-    "Informez les parents sur l'existence de ce nouveau droit social pour leur permettre d'anticiper l'organisation de leur post-partum et le retour au travail.",
-    "Aidez les futurs pères ou co-parents à identifier les démarches et les délais légaux pour prolonger leur présence auprès du nouveau-né.",
-    "Orientez les familles vers les employeurs ou les services administratifs compétents pour toute question précise sur l'indemnisation de ce congé."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-ad61ffe0c723",
-   "category": "pol",
+   "id": "a-31fbaf5a4053",
+   "category": "soc",
    "priority": false,
-   "title": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
-   "source": "Franceinfo Santé",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "L'Assemblée nationale a adopté en première lecture une proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies (DPI-A) dans le cadre de la PMA. Ce test génétique permet de vérifier le nombre de chromosomes des embryons avant leur transfert afin de limiter les fausses couches précoces. Le texte doit désormais être examiné par le Sénat.",
+   "title": "Un bébé est né en plein vol : l’incroyable histoire à bord d’un avion de la compagnie vendéenne Air Caraïbes",
+   "source": "Actu.fr",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://actu.fr/pays-de-la-loire/bellevigny_85019/naissance-en-plein-ciel-lincroyable-histoire-a-bord-dun-a350-de-la-compagnie-vendeenne-air-caraibes_65195638.html",
+   "summary": "Un garçon est né à bord du vol TX541 d’Air Caraïbes en pleine traversée de l’Atlantique. L’équipage et un médecin à bord ont assisté la mère jusqu’à l’atterrissage à Orly. Récit.",
    "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Cette information permet de comprendre les évolutions législatives et médicales autour de la fertilité et du parcours de PMA que traversent certains parents.",
-    "Tu peux offrir un espace d'écoute bienveillant aux couples confrontés aux épreuves de la PMA et aux fausses couches à répétition, sans émettre d'avis sur les choix médicaux.",
-    "Rappelle aux parents que tu ne te substitues pas aux équipes médicales qui réalisent ces examens et analyses génétiques."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-45573fb8c89a",
+   "category": "soc",
+   "priority": false,
+   "title": "Allaitement maternel : ne soyez plus le maillon faible de l'accompagnement",
+   "source": "VIDAL",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://www.vidal.fr/actualites/38608-allaitement-maternel-ne-soyez-plus-le-maillon-faible-de-l-accompagnement.html",
+   "summary": "L’allaitement maternel constitue le mode d’alimentation de référence du nourrisson. 70 % des femmes initient un allaitement maternel à l’accouchement,",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-23273bf14581",
+   "category": "soc",
+   "priority": false,
+   "title": "L'allaitement maternel – fondement du bon développement de l'enfant.",
+   "source": "Vietnam.vn",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-nen-tang-cho-su-phat-trien-khoe-manh-cua-tre",
+   "summary": "Des premières gouttes de colostrum jusqu'aux premiers mois de l'enfant, le lait maternel est une source précieuse de nutriments essentiels à son développement. Grâce à une meilleure sensibilisation des femmes enceintes et des jeunes mères, et au soutien actif du secteur de la santé, l'allaitement maternel devient progressivement le choix privilégié de nombreuses mères.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
   },
   {
    "id": "a-d4fc619e12f1",
@@ -3236,6 +3299,20 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-8ed2e4d09279",
+   "category": "soc",
+   "priority": false,
+   "title": "Surveillée pendant la grossesse, l’activité cérébrale de la mère pourrait indiquer son risque de dépression post-partum",
+   "source": "Marie Claire",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.marieclaire.fr/sante/actu-sante/activite-cerebrale-indique-risque-depression-post-partum-etude-01a26f19-c7f1-765c-8d99-1325feab4b43",
+   "summary": "Des chercheurs découvrent ce qu'il se passe dans le cerveau d'une femme enceinte.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
   },
   {
    "id": "a-e6580097bde1",
@@ -3842,6 +3919,20 @@
    "enriched": true
   },
   {
+   "id": "a-af44296a36b2",
+   "category": "soc",
+   "priority": false,
+   "title": "Maladie de Huntington : le parcours bouleversant d'Anna vers la maternité",
+   "source": "Parents.fr",
+   "date": "6 décembre 2026",
+   "sortDate": "2026-12-06",
+   "url": "https://www.parents.fr/envie-de-bebe/tomber-enceinte/le-combat-danna-pour-devenir-mere-avec-la-maladie-de-huntington-je-me-disais-que-personne-nallait-vouloir-construire-sa-vie-avec-moi-1163044",
+   "summary": "Découvrez le combat inspirant d'Anna pour devenir mère tout en vivant avec la maladie de Huntington. Un récit émouvant et plein d'espoir.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-1c087f8785af",
    "category": "soc",
    "priority": false,
@@ -4276,132 +4367,6 @@
    "points": [
     "Soutenir les mères qui font le choix de l'allaitement prolongé en valorisant leur écoute des besoins de leur enfant face aux pressions de l'entourage ou de la société.",
     "Discuter de la charge mentale et de la conciliation entre l'allaitement et la vie quotidienne pour aider les parents à déculpabiliser dans leur organisation."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-6fccdba5b2cf",
-   "category": "soc",
-   "priority": false,
-   "title": "Tara Groulx réplique aux critiques sur l'allaitement de son fils de 2 ans et demi",
-   "source": "Monde de Stars",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.mondedestars.com/divertissement/tara-groulx-replique-aux-critiques-sur-lallaitement-de-son-fils-de-2-ans-et-demi",
-   "summary": "Une personnalité publique fait face à des critiques sur les réseaux sociaux concernant l'allaitement prolongé de son jeune enfant tout en gérant son quotidien familial. Elle choisit de répondre en montrant que l'enfant est demandeur et en assumant son choix parental face aux jugements extérieurs.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace de parole bienveillant et sans jugement aux parents qui font le choix d'un allaitement long.",
-    "Aider les mères à verbaliser leurs propres choix face aux pressions et aux normes sociales extérieures.",
-    "Rappeler que l'accompagnante ne se positionne pas sur l'âge opportun du sevrage, qui relève du choix intime du parent et de l'enfant."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-495031051089",
-   "category": "soc",
-   "priority": false,
-   "title": "Budget 2027 : le Sénat élargit le prêt à taux zéro natalité à chaque nouvelle naissance",
-   "source": "Public Sénat",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-elargit-le-pret-a-taux-zero-natalite-a-chaque-nouvelle-naissance",
-   "summary": "Le Sénat a adopté un amendement visant à élargir le prêt à taux zéro natalité à chaque nouvelle naissance afin de soutenir l'accès au logement des familles. Ce dispositif fait l'objet de débats politiques et budgétaires quant à sa mise en œuvre et son coût réel.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Accueillir les questionnements matériels des futurs parents sur l'organisation du foyer et l'arrivée d'un nouvel enfant.",
-    "Orioter les familles vers les sources d'information administratives ou les travailleurs sociaux pour les questions de aides financières et de logement.",
-    "Garder à l'esprit que l'accompagnante soutient le projet de vie familial sans s'impliquer dans les décisions économiques ou juridiques."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-4db3e381a7fa",
-   "category": "soc",
-   "priority": false,
-   "title": "Le médecin a attendu “que son collègue finisse de jouer” au basket : une césarienne retardée aurait rendu cet enfant handicapé",
-   "source": "L’Écho Républicain",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://www.lechorepublicain.fr/france-monde/actualites/le-medecin-a-attendu-que-son-collegue-finisse-de-jouer-au-basket-une-cesarienne-retardee-aurait-rendu-cet-enfant-handicape_15090826/",
-   "summary": "Une justice polonaise a accordé une compensation financière à une mère dont la césarienne d'urgence a été retardée de deux heures par un médecin en 2012. Ce délai, causé par l'attente d'un confrère occupé à une activité personnelle, a entraîné un lourd handicap pour l'enfant.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Ce récit met en lumière la question de la confiance envers l'équipe médicale et peut servir à écouter les craintes des parents concernant la prise en charge des urgences.",
-    "Aidez les parents à verbaliser leurs peurs liées à la gestion du temps et des imprévus lors de l'accouchement en milieu hospitalier, tout en valorisant le dialogue avec les soignants.",
-    "Rappelez aux parents que la doula soutient le couple dans sa préparation émotionnelle mais ne se positionne pas en juge des pratiques médicales."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-8711d2aeaeab",
-   "category": "soc",
-   "priority": false,
-   "title": "Ancienne présidente de La Leche League France, Sophie crée un groupe de soutien à l'allaitement dans le Vignoble nantais",
-   "source": "Actu.fr",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://actu.fr/pays-de-la-loire/gorges_44064/ancienne-presidente-de-la-leche-league-france-sophie-cree-un-groupe-de-soutien-a-lallaitement-dans-le-vignoble-nantais_65096285.html",
-   "summary": "Une bénévole expérimentée fonde un nouveau groupe de soutien à l'allaitement dans le Vignoble nantais afin de favoriser l'entraide de mère à mère. Cette démarche repose sur le partage d'expériences variées entre des femmes traversant des réalités maternelles uniques.",
-   "auto": true,
-   "addedAt": "2026-11-25T15:23:38+00:00",
-   "pageRead": true,
-   "points": [
-    "Valorisez l'importance des groupes de soutien par les pairs pour aider les mères à rompre l'isolement autour de l'allaitement.",
-    "Utilisez cette approche d'écoute mutuelle pour guider vos échanges avec les parents sans imposer de modèle unique.",
-    "Sachez orienter les mères vers des associations spécialisées locales dès que leurs questionnements dépassent le cadre de votre accompagnement."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a797da329d78",
-   "category": "soc",
-   "priority": false,
-   "title": "'Train de maternité': Carole Dubuis brise les tabous du post-partum",
-   "source": "rts.ch",
-   "date": "24 novembre 2026",
-   "sortDate": "2026-11-24",
-   "url": "https://www.rts.ch/info/culture/spectacles/2026/article/train-de-maternite-carole-dubuis-brise-les-tabous-du-post-partum-29422125.html",
-   "summary": "À travers une œuvre artistique, l'autrice Carole Dubuis met en lumière la brutalité du choc post-partum et l'ambivalence des émotions maternelles. Elle insiste sur le manque d'information en amont et encourage les futures mères à rechercher du soutien pour ne pas traverser cette période d'extrême vulnérabilité dans la solitude.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez la réalité contrastée et parfois difficile du post-partum dès les séances prénatales pour préparer les futurs parents.",
-    "Validez la vulnérabilité et les doutes exprimés par les jeunes mères en créant un espace d'écoute sécurisant et sans jugement.",
-    "Rappelez régulièrement qu'il est tout à fait normal de demander de l'aide extérieure pendant les premières semaines de vie de l'enfant."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-953946356cd4",
-   "category": "soc",
-   "priority": false,
-   "title": "Versailles (78) : manifestation contre la fermeture des maternités de Trappes et de Meulan-les-Mureaux",
-   "source": "CGT Santé Action Sociale",
-   "date": "23 novembre 2026",
-   "sortDate": "2026-11-23",
-   "url": "https://cgt-sante-action-sociale.fr/versailles-78-manifestation-contre-la-fermeture-des-maternites-de-trappes-et-de-meulan-les-mureaux/",
-   "summary": "Des professionnels de santé et des collectifs ont manifesté pour protester contre la fermeture de plusieurs maternités et dénoncer le manque de moyens dans les services d'urgence et de santé publique. Les contestataires lient cette situation à la dégradation des indicateurs de santé périnatale et à la hausse de la morbimortalité infantile.",
-   "auto": true,
-   "addedAt": "2026-11-23T15:47:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Entendre l'éco-anxiété ou le sentiment d'insécurité que ressentent les parents face à la raréfaction des structures de maternité à proximité.",
-    "Discuter avec les futurs parents de leur projet de naissance en tenant compte des temps de trajet actualisés vers la structure médicale choisie.",
-    "Rester neutre face aux revendications politiques tout en validant les inquiétudes légitimes des familles concernant l'organisation des soins."
    ],
    "summaryAI": true,
    "enriched": true
