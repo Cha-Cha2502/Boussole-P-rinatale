@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:02:36+00:00",
+ "updatedAt": "2026-12-19T10:32:17+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "16 page(s) d'articles lue(s)",
-  "IA : 0 article(s) résumé(s) et commenté(s)"
+  "25 page(s) d'articles lue(s)",
+  "IA : 25 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -339,7 +339,14 @@
   "a-968a5aa0cbca": "2026-12-14",
   "a-0f2039919676": "2026-12-11",
   "a-ea118d84f6cf": "2026-12-07",
-  "a-d39307f1d044": "2026-12-07"
+  "a-d39307f1d044": "2026-12-07",
+  "a-02bd146aa7f6": "2026-12-18",
+  "a-93eb6509eeb6": "2026-12-18",
+  "a-9622dc355d9a": "2026-12-18",
+  "a-0e1d131773c6": "2026-12-17",
+  "a-494fe663ff17": "2026-12-15",
+  "a-f383175f0da1": "2026-12-08",
+  "a-5e1b8616c122": "2026-12-07"
  },
  "articles": [
   {
@@ -723,6 +730,111 @@
    "enriched": true
   },
   {
+   "id": "a-2c4f82f35e41",
+   "category": "sci",
+   "priority": false,
+   "title": "Médicaments contre la dépression post-partum : la demande devrait progresser d’ici 2035 grâce aux traitements oraux",
+   "source": "IndexBox",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://www.indexbox.io/fr/blog/postpartum-depression-drugs-market-demand-to-expand-by-2035-as-oral-therapies-ease-treatment-access/",
+   "summary": "Le marché des médicaments contre la dépression post-partum évolue vers des traitements oraux ciblés pour simplifier l'administration et améliorer la prise en charge. Malgré l'émergence de nouvelles thérapies, l'accès aux soins reste freiné par des contraintes financières et organisationnelles. L'évolution de la demande dépendra fortement des pratiques de prescription et du niveau de prise en charge financière.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true,
+   "points": [
+    "Reste attentive aux signes de détresse psychologique dans les premiers mois pour orienter rapidement vers les professionnels de santé compétents.",
+    "Conduis une écoute attentive et déculpabilisante sur le vécu émotionnel du post-partum, en dehors de toute évaluation médicale.",
+    "N'émets aucun avis sur les traitements médicamenteux ou les molécules abordées, ton rôle étant strictement d'ordre relationnel et informatif général."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-97f056bf1c91",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse : la consommation de psychotropes repart à la hausse, surtout chez les jeunes femmes",
+   "source": "Whatsupdoc",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://www.whatsupdoc-lemag.fr/article/grossesse-la-consommation-de-psychotropes-repart-la-hausse-surtout-chez-les-jeunes-femmes",
+   "summary": "Une étude menée sur des millions de grossesses en France révèle une hausse de la consommation de psychotropes chez les femmes enceintes depuis 2019-2020. Cette augmentation touche particulièrement les jeunes de moins de 25 ans, avec une part importante d'anxiolytiques et d'antidépresseurs. Les auteurs avancent l'hypothèse d'une dégradation de la santé mentale et d'une meilleure acceptation des prises en charge.",
+   "auto": true,
+   "addedAt": "2026-12-19T10:32:17+00:00",
+   "pageRead": true,
+   "points": [
+    "Accueille sans jugement la parole des femmes enceintes concernant leur santé mentale ou leurs traitements en cours.",
+    "Propose un espace d'écoute sécurisant pour libérer la parole sur l'anxiété pendant la grossesse, sans banaliser la souffrance psychique.",
+    "Ne commente jamais la pertinence des prescriptions et rappelle que l'ajustement des médicaments relève exclusivement du médecin ou de la sage-femme."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-c277f7ca50cb",
+   "category": "sci",
+   "priority": false,
+   "title": "L'intelligence artificielle pourrait permettre de prédire ces complications de grossesse",
+   "source": "Magicmaman",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://www.magicmaman.com/l-intelligence-artificielle-pourrait-permettre-de-predire-ces-complications-de-grossesse,3788618.asp",
+   "summary": "Des chercheurs ont développé un modèle d'intelligence artificielle pour prédire sept complications majeures de la grossesse en analysant un vaste ensemble de données médicales et sociodémographiques. L'étude indique que des mesures simples et régulières de la tension artérielle, notamment via le déploiement d'appareils à domicile pour les profils à risque, permettent d'améliorer la détection de la prééclampsie et des naissances prématurées.",
+   "auto": true,
+   "addedAt": "2026-12-19T10:32:17+00:00",
+   "pageRead": true,
+   "points": [
+    "Rappeler aux parents l'importance du suivi régulier des paramètres vitaux comme la tension artérielle, sans pour autant interpréter les résultats médicaux.",
+    "Soutenir les personnes enceintes à risque en valorisant l'écoute de leur corps et l'utilisation d'outils de mesure à domicile prescrits par les professionnels de santé.",
+    "Garder strictement à l'esprit que l'analyse des risques médicaux relève uniquement du corps médical et rediriger vers eux en cas d'inquiétude."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-45573fb8c89a",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement maternel : ne soyez plus le maillon faible de l'accompagnement",
+   "source": "VIDAL",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://www.vidal.fr/actualites/38608-allaitement-maternel-ne-soyez-plus-le-maillon-faible-de-l-accompagnement.html",
+   "summary": "L'allaitement maternel est considéré comme la référence pour l'alimentation du nourrisson. Une grande majorité des femmes initient l'allaitement au moment de l'accouchement.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true,
+   "points": [
+    "Utiliser ces données pour déculpabiliser les parents et ouvrir le dialogue sur leurs choix d'alimentation pour leur nouveau-né.",
+    "Soutenir l'information des parents en amont de la naissance sur la physiologie de la lactation et les premiers moments de vie.",
+    "Orioter les mères vers des consultantes en lactation ou le personnel médical en cas de difficultés techniques ou de douleur."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-23273bf14581",
+   "category": "sci",
+   "priority": false,
+   "title": "L'allaitement maternel – fondement du bon développement de l'enfant.",
+   "source": "Vietnam.vn",
+   "date": "17 décembre 2026",
+   "sortDate": "2026-12-17",
+   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-nen-tang-cho-su-phat-trien-khoe-manh-cua-tre",
+   "summary": "Le lait maternel et le colostrum sont présentés comme des nutriments essentiels favorisant le bon développement de l'enfant. Le personnel hospitalier encourage la mise en place de l'allaitement dès la première heure suivant la naissance et accompagne les mères dans l'apprentissage des bonnes positions.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les futurs parents sur l'importance du peau à peau et des premiers instants de vie pour faciliter la mise en route de l'allaitement.",
+    "Valoriser l'écoute des besoins de la mère et l'importance d'un accompagnement personnalisé par l'équipe soignante en maternité.",
+    "Laisser l'équipe médicale guider les aspects techniques de la mise au sein et se concentrer sur le soutien émotionnel et le confort des parents."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-1ff051e6a455",
    "category": "sci",
    "priority": false,
@@ -865,6 +977,68 @@
     "Être particulièrement attentif aux expressions d'une peur excessive de l'accouchement lors des discussions avec les parents.",
     "Offrir une écoute bienveillante et sécurisante, tout en orientant systématiquement vers des professionnels de santé ou en psychothérapie pour la prise en charge de la phobie.",
     "Ne jamais poser de diagnostic de tokophobie soi-même mais reconnaître la souffrance psychologique exprimée sans la banaliser."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-79ae05f566f0",
+   "category": "sci",
+   "priority": false,
+   "title": "Formation des infirmiers et sages-femmes : la COSAS alerte sur les défaillances et réclame des réformes urgentes",
+   "source": "Xibaaru",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.xibaaru.sn/formation-des-infirmiers-et-sages-femmes-la-cosas-alerte-sur-les-defaillances-et-reclame-des-reformes-urgentes/",
+   "summary": "Au Sénégal, des organisations de santé alertent sur les défaillances et la qualité de la formation des infirmiers et des sages-femmes, pointant du doigt le non-respect des normes par de nombreux établissements privés. Un panel national est organisé pour réformer les curricula, améliorer l'encadrement pédagogique et mieux intégrer les urgences obstétricales. Cette démarche vise à garantir la sécurité des soins face à la forte augmentation des effectifs étudiants.",
+   "auto": true,
+   "addedAt": "2026-12-16T00:58:08+00:00",
+   "pageRead": true,
+   "points": [
+    "Discutez avec les parents de l'importance de la qualité des compétences des équipes qui les accompagnent, tout en valorisant la confiance dans le système de soins.",
+    "Soyez vigilante à ne pas émettre de jugement sur les compétences techniques des soignants et redirigez toujours les parents vers les autorités de santé en cas de doute."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-8ed2e4d09279",
+   "category": "sci",
+   "priority": false,
+   "title": "Surveillée pendant la grossesse, l’activité cérébrale de la mère pourrait indiquer son risque de dépression post-partum",
+   "source": "Marie Claire",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://www.marieclaire.fr/sante/actu-sante/activite-cerebrale-indique-risque-depression-post-partum-etude-01a26f19-c7f1-765c-8d99-1325feab4b43",
+   "summary": "Une étude récente suggère qu'une activité cérébrale accrue observée pendant la grossesse par imagerie médicale pourrait aider à identifier un risque de dépression post-partum. L'article rappelle également la distinction entre le baby blues, un état transitoire fréquent lié aux variations hormonales, et la dépression post-natale qui touche environ 20 % des femmes et peut être favorisée par des conditions de vie difficiles ou un accouchement traumatique.",
+   "auto": true,
+   "addedAt": "2026-12-18T11:02:36+00:00",
+   "pageRead": true,
+   "points": [
+    "Utiliser ces informations pour normaliser le baby blues auprès des parents tout en restant vigilante face aux signes persistants de la dépression post-partum.",
+    "Offrir un espace d'écoute inconditionnel sur le vécu émotionnel de la grossesse et de l'accouchement pour repérer les situations de vulnérabilité.",
+    "Orienter systématiquement vers des professionnels de santé qualifiés dès qu'un besoin de soutien psychologique médicalisé se fait ressentir, sans jamais poser de diagnostic."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-e986bec9139d",
+   "category": "sci",
+   "priority": false,
+   "title": "Hôpital Béchir Hamza : le maintien de l’allaitement maternel exclusif pendant les six premiers mois demeure insuffisant.",
+   "source": "Espacemanager",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://espacemanager.com/hopital-bechir-hamza-le-maintien-de-lallaitement-maternel-exclusif-pendant-les-six-premiers-mois-demeure-insuffisant/",
+   "summary": "Une étude menée en Tunisie met en lumière la forte baisse du maintien de l'allaitement maternel exclusif jusqu'aux six mois de l'enfant, malgré un taux de démarrage initial très élevé. L'insuffisance lactée perçue, la reprise du travail, l'hospitalisation post-natale et le manque d'éducation prénatale figurent parmi les principales causes d'arrêt précoce identifiées par les chercheurs.",
+   "auto": true,
+   "addedAt": "2026-12-19T10:32:17+00:00",
+   "pageRead": true,
+   "points": [
+    "Renforcer l'information prénatale sur la physiologie de la lactation pour aider les parents à anticiper les freins potentiels comme la reprise du travail.",
+    "Soutenir la confiance des mères dans leur capacité à allaiter en valorisant leurs ressentis et en proposant des pistes pratiques non médicales.",
+    "Connaître ses limites en redirigeant vers des consultantes en lactation certifiées ou le corps médical en cas de difficultés physiologiques ou de doute sur la prise de poids du nourrisson."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1809,169 +1983,22 @@
    "enriched": true
   },
   {
-   "id": "a-30630d4336e8",
-   "category": "sci",
+   "id": "a-460b872bba0e",
+   "category": "pol",
    "priority": false,
-   "title": "La grossesse modifie le système d'élimination des déchets du cerveau pendant des années après la naissance",
-   "source": "Ma Clinique",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://ma-clinique.fr/la-grossesse-modifie-le-systeme-delimination-des-dechets-du-cerveau-pendant-des-annees-apres-la-naissance",
-   "summary": "Une étude par IRM montre que la grossesse modifie temporairement le système d'élimination des déchets du cerveau en agissant sur le plexus choroïde et les canaux périvasculaires. Ces modifications de structure et de circulation des fluides peuvent persister jusqu'à deux ans après l'accouchement.",
+   "title": "« Le droit de naître sur un territoire est un droit fondamental » : l’avenir de la maternité de Sarreguemines inquiète FO",
+   "source": "Moselle TV",
+   "date": "19 décembre 2026",
+   "sortDate": "2026-12-19",
+   "url": "https://moselle.tv/le-droit-de-naitre-sur-un-territoire-est-un-droit-fondamental-lavenir-de-la-maternite-de-sarreguemines-inquiete-fo/",
+   "summary": "Un projet de maternité unique en Moselle-Est suscite de vives inquiétudes parmi les élus et le personnel soignant quant à l'avenir du service de Sarreguemines. Les opposants alertent sur les risques de cette fermeture pour l'accès aux soins des populations locales et appellent à la mobilisation. Ce débat illustre les tensions territoriales autour de la réorganisation des structures de naissance.",
    "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
+   "addedAt": "2026-12-19T10:32:17+00:00",
    "pageRead": true,
    "points": [
-    "Valider auprès des mères que la fatigue cognitive ou les changements ressentis après l'accouchement ont une base physiologique réelle.",
-    "Rappeler que ces modifications cérébrales font partie des adaptations naturelles à long terme de la maternité sans chercher à interpréter les images médicales.",
-    "Soutenir le repos des jeunes mères en tenant compte de ces adaptations physiologiques durables dans le cerveau."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-6982c66e7e69",
-   "category": "sci",
-   "priority": false,
-   "title": "La maternité de Salon-de-Provence reconnue pour ses pratiques de soins",
-   "source": "mesinfos",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://mesinfos.fr/13300-salon-de-provence/la-maternite-de-salon-de-provence-reconnue-pour-ses-pratiques-de-soins-344086.html",
-   "summary": "La maternité de l'hôpital de Salon-de-Provence a renouvelé son obtention du label Initiative Hôpital Ami des Bébés, qui valorise l'engagement pour le bien-être périnatal. Cette labellisation repose sur la formation homogène de l'ensemble du personnel, la promotion de la visite prénatale et des ateliers de parentalité, ainsi que sur l'implication active des deux parents dès les premiers gestes du nouveau-né.",
-   "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "S'informer sur les critères du label IHAB pour mieux orienter les parents vers des structures hospitalières bienveillantes et respectueuses de la physiologie.",
-    "Valoriser dans sa pratique l'autonomie et la place active des deux co-parents, notamment autour des premiers soins du bébé comme le bain.",
-    "Rappeler aux parents l'importance de se projeter en amont en visitant les maternités et en participant à des ateliers de préparation adaptés."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-9fffb9289fea",
-   "category": "sci",
-   "priority": false,
-   "title": "« Ça en valait vraiment la peine » : elle donne naissance à des quadruplés avec l’aide de 30 soignants",
-   "source": "Parents.fr",
-   "date": "29 novembre 2026",
-   "sortDate": "2026-11-29",
-   "url": "https://www.parents.fr/actualites/accouchement/ca-en-valait-vraiment-la-peine-elle-donne-naissance-a-des-quadruples-avec-laide-de-30-soignants-1162224",
-   "summary": "Une femme a donné naissance à des quadruplés au Royaume-Uni après une grossesse multiple à haut risque nécessitant cinq semaines d'hospitalisation et un cerclage du col utérin. Les futurs parents ont bénéficié d'un suivi spécialisé et d'un accompagnement psychologique pour traverser cette période d'alitement et d'anxiété.",
-   "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Soutenez l'importance d'un accompagnement psychologique précoce face aux grossesses multiples et aux situations médicales complexes.",
-    "Aidez les parents alités ou hospitalisés à exprimer leurs craintes face à la prématurité et au repos forcé, sans interférer avec les consignes médicales.",
-    "Orientez systématiquement vers l'équipe médicale pour toute question relative aux risques physiques et aux interventions comme le cerclage."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3e9a402f3bb8",
-   "category": "sci",
-   "priority": false,
-   "title": "Un soutien supplémentaire pour votre allaitement.",
-   "source": "Vietnam.vn",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://www.vietnam.vn/fr/them-diem-tua-tren-hanh-trinh-nuoi-con-bang-sua-me",
-   "summary": "Un séminaire récent a permis à des dizaines de mères d'échanger sur l'allaitement et d'obtenir des réponses sur la production lactée. Des professionnels de santé y ont présenté des techniques de stimulation ainsi que la prise en charge médicale des engorgements et des mastites.",
-   "auto": true,
-   "addedAt": "2026-11-28T13:59:10+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilise ces informations pour proposer une écoute bienveillante autour des questionnements fréquents des premiers jours d'allaitement.",
-    "Encourage les mères à verbaliser leurs difficultés de succion ou de production de lait sans jamais poser de diagnostic sur un éventuel engorgement pathologique.",
-    "oriente immédiatement vers un médecin ou une consultante en lactation certifiée dès l'apparition de signes de mastite ou de douleur anormale."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ecd905e8b63d",
-   "category": "sci",
-   "priority": false,
-   "title": "Allaitement : Un soutien adéquat est nécessaire pour éviter une augmentation du stress post-partum.",
-   "source": "Vietnam.vn",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-can-ho-tro-dung-cach-tranh-gia-tang-ap-luc-sau-sinh",
-   "summary": "Un atelier organisé à Hanoï a mis en avant les bienfaits de l'allaitement tout en soulignant les difficultés maternelles face à la production de lait et au bien-être mental. Les experts rappellent l'importance des recommandations de l'OMS concernant les 1 000 premiers jours et l'allaitement exclusif pour soutenir la santé des mères et des nourrissons.",
-   "auto": true,
-   "addedAt": "2026-11-29T14:01:26+00:00",
-   "pageRead": true,
-   "points": [
-    "Valoriser l'écoute active autour du vécu émotionnel de l'allaitement pour prévenir le stress post-partum et la charge mentale des mères.",
-    "Soutenir les parents dans leurs choix d'alimentation du nourrisson en leur partageant les repères officiels de l'OMS sans aucune pression.",
-    "Orienter systématiquement vers des professionnels de santé qualifiés en lactation en cas de difficultés physiologiques ou de baisse de moral persistante."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-7b08dd4bfef1",
-   "category": "sci",
-   "priority": false,
-   "title": "La tendance à supprimer les tétées nocturnes pour aider les bébés à mieux dormir est-elle vraiment une bonne idée ?",
-   "source": "Vietnam.vn",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://www.vietnam.vn/fr/trao-luu-cat-cu-bu-dem-de-tre-ngu-ngon-hon-co-thuc-su-tot",
-   "summary": "Des experts réunis lors d'un séminaire ont rappelé les bienfaits majeurs du lait maternel pour le nourrisson et la mère, en s'appuyant sur les recommandations officielles. Ils soulignent que l'introduction précoce de compléments ou la suppression des tétées de nuit sans accompagnement risquent de perturber la stimulation et de diminuer la production lactée.",
-   "auto": true,
-   "addedAt": "2026-11-29T14:01:26+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les futurs parents sur la physiologie de la lactation et l'importance des tétées nocturnes pour maintenir la production de lait.",
-    "Proposer une écoute bienveillante aux mères fatiguées qui envisagent de modifier le rythme des tétées, sans juger leurs choix.",
-    "R rappeler aux parents que les questions médicales sur l'apurement de la lactation ou la diversification relèvent du médecin ou de la consultante en lactation."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3e15da5e2bfd",
-   "category": "sci",
-   "priority": false,
-   "title": "Stress pendant la grossesse : les semaines où il survient pourraient compter pour la mère et le bébé",
-   "source": "Doctissimo",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/stress-pendant-la-grossesse-les-semaines-ou-il-survient-pourraient-compter-pour-la-mere-et-le-bebe-833876.htm",
-   "summary": "Des recherches analysant le stress prénatal semaine après semaine mettent en évidence des liens entre les périodes de tension vécues pendant la grossesse et la santé mentale maternelle post-natale ainsi que les réactions des nourrissons. De fortes proportions de femmes enceintes rapportent des symptômes de stress ou d'anxiété, qui peuvent également être associés à des risques obstétricaux comme la prématurité. L'étude de Michigan State University montre l'intérêt d'observer les variations du stress au fil des semaines plutôt que de le mesurer en une seule fois.",
-   "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Proposer un espace d'écoute bienveillant et régulier pour permettre aux futures mères d'exprimer leurs fluctuations de stress au fil des semaines de grossesse.",
-    "Accompagner les parents sans dramatiser le stress ressenti, en leur rappelant qu'il existe des variations normales et des pistes de soutien émotionnel.",
-    "Rappeler que la gestion du stress relève du bien-être et de l'écoute, mais orienter vers des professionnels de santé qualifiés en cas de symptômes dépressifs ou de difficultés médicales."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-d4516d3158ea",
-   "category": "sci",
-   "priority": false,
-   "title": "Un profil neural unique pour la dépression du post-partum",
-   "source": "Docteur Imago",
-   "date": "27 novembre 2026",
-   "sortDate": "2026-11-27",
-   "url": "https://docteurimago.fr/actualite/medical-technique/un-profil-neural-unique-pour-la-depression-du-post-partum/",
-   "summary": "Une étude récente met en évidence un profil neural unique lié à la dépression du post-partum, touchant les zones cérébrales impliquées dans les soins maternels et les interactions avec l'enfant. Ces troubles anxieux et dépressifs, qui concernent une part significative des accouchées, nécessitent des prises en charge spécifiques distinctes des dépressions classiques.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez la vulnérabilité psychologique du post-partum avec bienveillance pour libérer la parole des parents sur leur vécu émotionnel.",
-    "Soyez attentive aux signes de repli ou de difficulté dans le lien parent-enfant, tout en gardant à l'esprit qu'il s'agit d'un trouble neurobiologique hors de votre champ de compétence.",
-    "Orientez systématiquement vers des professionnels de santé qualifiés dès que vous suspectez une dépression du post-partum."
+    "Informe-toi sur l'état de l'offre de soins locale pour orienter au mieux les parents vers les structures adaptées.",
+    "Ouvre un espace d'écoute bienveillant pour permettre aux parents d'exprimer leurs craintes face à l'éloignement des lieux de naissance.",
+    "Rappelle ton rôle non médical : tu soutiens le vécu émotionnel et pratique, mais tu ne peux pas intervenir sur la politique hospitalière."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1985,24 +2012,38 @@
    "date": "18 décembre 2026",
    "sortDate": "2026-12-18",
    "url": "https://cgt-sante-action-sociale.fr/la-lutte-contre-la-fermeture-de-la-maternite-de-landerneau-continue/",
-   "summary": "",
+   "summary": "La fermeture prolongée de la maternité de Landerneau entraîne une forte mobilisation des usagers, des élus et des soignants pour exiger sa réouverture. Les manifestants relient ces fermetures de proximité aux préoccupations plus larges concernant les indicateurs de mortalité infantile en France. La lutte locale se poursuit à travers de nouvelles actions de contestation et de concertation politique.",
    "auto": true,
    "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Sois à l'écoute de l'anxiété que la fermeture des structures de proximité peut générer chez les futurs parents.",
+    "Aide les parents à formaliser leur projet de naissance en tenant compte des temps de trajet actualisés vers les maternités.",
+    "Évite de prendre position sur les choix politiques ou sanitaires, et centre ton accompagnement sur le soutien émotionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
-   "id": "a-0e1d131773c6",
+   "id": "a-242d310f4732",
    "category": "pol",
    "priority": false,
-   "title": "Nouveau congé supplémentaire de naissance : la branche de l’assurance améliore le dispositif, 160 000 salariés et 200 entreprises d’assurance concernées",
-   "source": "L'Argus de l'assurance",
-   "date": "17 décembre 2026",
-   "sortDate": "2026-12-17",
-   "url": "https://www.argusdelassurance.com/acteurs-institutionnels/france-assureurs/nouveau-conge-supplementaire-de-naissance-la-branche-de-lassurance-ameliore-le-dispositif-160-000-salaries-et-200-entreprises-dassurance-concernees.2H7L55ARUNAFFFTZOHCBRK5VGI.html",
-   "summary": "",
+   "title": "L’émouvant dernier jour de la maternité de Mont-Saint-Martin : « On pleure toutes depuis ce matin »",
+   "source": "Le Republicain Lorrain",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://www.republicain-lorrain.fr/sante/2026/12/18/l-emouvant-dernier-jour-de-la-maternite-de-mont-saint-martin-on-pleure-toutes-depuis-ce-matin",
+   "summary": "La maternité de l'hôpital de Mont-Saint-Martin a définitivement fermé ses portes après une dernière journée marquée par l'émotion du personnel soignant. Les salariés de l'établissement font l'objet de mesures de reclassement vers d'autres structures de soins ou de périnatalité. Cette fermeture illustre les évolutions de la carte sanitaire et de l'offre de soins locale.",
    "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-19T10:32:17+00:00",
+   "pageRead": true,
+   "points": [
+    "Prendre conscience des difficultés d'accès aux structures de naissance locales pour adapter l'écoute face à l'anxiété des parents concernant leur lieu d'accouchement.",
+    "Aider les familles à anticiper leur parcours logistique en cas de fermeture de maternité de proximité dans leur secteur géographique.",
+    "Rappeler aux parents que le choix et la validation de l'équipe médicale restent de la responsabilité des professionnels de santé et des réseaux de soins."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-b67789bd8470",
@@ -2013,10 +2054,17 @@
    "date": "17 décembre 2026",
    "sortDate": "2026-12-17",
    "url": "https://www.evasionfm.com/une-nouvelle-marche-aux-flambeaux-contre-la-fermeture-de-la-maternite-de-l-hopital-de-meulan",
-   "summary": "D'autres services sont aussi concernés.",
+   "summary": "Un rassemblement a eu lieu aux Mureaux pour s'opposer à la fermeture de la maternité locale ainsi que d'autres services hospitaliers. Des syndicats se sont mobilisés pour réclamer le maintien et le développement de l'offre de soins sur le territoire. Cette situation témoigne des tensions autour de l'accès aux structures de périnatalité.",
    "auto": true,
    "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents la question de l'accès aux soins et des temps de trajet pour se rendre à la maternité de leur choix.",
+    "Être à l'écoute des inquiétudes des futurs parents face aux menaces de fermeture de structures de santé proches de chez eux.",
+    "Rappeler son rôle d'accompagnement émotionnel et pratique tout en orientant vers les réseaux de santé locaux pour les aspects logistiques."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-b5245534939e",
@@ -2132,10 +2180,16 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://www.africaguinee.com/guinee-501-deces-pour-100-000-naissances-comment-les-4-500-nouveaux-agents-de-sante-vont-changer-la-donne/",
-   "summary": "",
+   "summary": "En Guinée, le ministère de la Santé organise le recrutement de 4 500 nouveaux agents de santé pour renforcer le système sanitaire dans les zones rurales. Plus de 40 % de ces postes sont attribués à des sages-femmes afin d'améliorer l'accès aux soins maternels et néonatals. L'ensemble de ces nouveaux professionnels sera déployé à l'intérieur du pays pour corriger les disparités territoriales.",
    "auto": true,
    "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Vous pouvez échanger avec les parents sur l'importance de l'accès aux soins de proximité et sur les réalités de la prise en charge médicale selon les territoires.",
+    "Gardez en tête que le suivi médical de la grossesse et de l'accouchement relève exclusivement de ces professionnels de santé qualifiés, votre rôle se limitant au soutien émotionnel et informationnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-cba6a40e592b",
@@ -2146,10 +2200,16 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://beninwebtv.com/guinee-1-861-sages-femmes-a-recruter-pour-renforcer-les-soins-de-proximite/",
-   "summary": "Plus de 41 % des 4 500 postes ouverts au concours du 19 décembre sont réservés aux sages-femmes, avec une priorité aux structures sanitaires locales.",
+   "summary": "La Guinée déploie un vaste plan de recrutement incluant 1 861 sages-femmes pour pallier le manque de personnel dans les structures de santé de proximité. Cette mesure vise à réduire le taux de mortalité maternelle, actuellement estimé à 501 décès pour 100 000 naissances vivantes. D'autres vagues de recrutement sont d'ores et déjà planifiées pour les années à venir.",
    "auto": true,
    "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Servez-vous de ces informations pour encourager les parents à s'informer sur le parcours de soins institutionnel et l'importance du suivi par des sages-femmes.",
+    "Rappelez dans vos accompagnements que la sécurité médicale de la naissance repose sur ces professionnels formés, dont vous complétez l'action par une écoute bienveillante."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-f3cb8c94be34",
@@ -2160,38 +2220,16 @@
    "date": "15 décembre 2026",
    "sortDate": "2026-12-15",
    "url": "https://mosaiqueguinee.com/2026/12/recrutement-de-4-500-agents-de-sante-les-sages-femmes-representent-41-de-leffectif/",
-   "summary": "En Guinée, les décès maternels restent une préoccupation majeure de santé publique. De nombreuses femmes continuent de perdre la vie lors de l’accouchement, faute notamment d’une prise en charge adaptée et d’un accès suffisant aux soins obstétricaux. Face à cette situation, le ministère de la Santé et de l’Hygiène publique entend renforcer les effectifs du […]",
+   "summary": "Face aux enjeux majeurs de santé publique liés à la mortalité maternelle, les autorités sanitaires guinéennes font de la formation et du recrutement des sages-femmes une priorité. Près de 41 % des nouveaux postes de santé ouverts sont consacrés à cette profession pour améliorer la prise en charge des accouchements. L'objectif est de garantir un meilleur accès aux soins obstétricaux à l'ensemble des populations.",
    "auto": true,
    "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-494fe663ff17",
-   "category": "pol",
-   "priority": false,
-   "title": "Avortements clandestins à Ziguinchor : 15 personnes déférées dont un directeur d’ONG et quatre sages-femmes",
-   "source": "Pressafrik",
-   "date": "15 décembre 2026",
-   "sortDate": "2026-12-15",
-   "url": "https://www.pressafrik.com/Avortements-clandestins-a-Ziguinchor-15-personnes-deferees-dont-un-directeur-d-ONG-et-quatre-sages-femmes_a316102.html",
-   "summary": "Selon les informations du journal Libération, au sud-ouest du Sénégal, 15 suspects ont été déférés hier, lundi 14 décembre, par la Section de recherches (Sr) de Ziguinchor pour «association de malfaiteurs, avortements clandestins, complicité d",
-   "auto": true,
-   "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-79ae05f566f0",
-   "category": "pol",
-   "priority": false,
-   "title": "Formation des infirmiers et sages-femmes : la COSAS alerte sur les défaillances et réclame des réformes urgentes",
-   "source": "Xibaaru",
-   "date": "15 décembre 2026",
-   "sortDate": "2026-12-15",
-   "url": "https://www.xibaaru.sn/formation-des-infirmiers-et-sages-femmes-la-cosas-alerte-sur-les-defaillances-et-reclame-des-reformes-urgentes/",
-   "summary": "La Coalition des Organisations pour la Santé et l’Action Sociale (COSAS) tire la sonnette d’alarme sur la qualité de la formation des infirmiers et des",
-   "auto": true,
-   "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Abordez avec les familles la question des ressources obstétricales disponibles et l'importance de s'entourer d'une équipe médicale adaptée.",
+    "Valorisez le rôle pivot de la sage-femme dans le parcours de santé, tout en réaffirmant votre positionnement de non-thérapeute."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-fbd31bf475d4",
@@ -2820,20 +2858,6 @@
    "enriched": true
   },
   {
-   "id": "a-f383175f0da1",
-   "category": "pol",
-   "priority": false,
-   "title": "Suspension des accouchements à Landerneau : « Quelle lâcheté ! », quand une députée du Finistère interpelle la ministre de la Santé",
-   "source": "Ouest-France",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://sante.ouest-france.fr/grossesse/suspension-des-accouchements-a-landerneau-quelle-lachete-quand-une-deputee-du-finistere-interpelle-la-ministre-de-la-sante-efe252f2-f31a-11f1-af69-3079f260c458",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
-  },
-  {
    "id": "a-591d2dcafa06",
    "category": "pol",
    "priority": false,
@@ -3168,34 +3192,6 @@
    "enriched": true
   },
   {
-   "id": "a-2c4f82f35e41",
-   "category": "soc",
-   "priority": false,
-   "title": "Médicaments contre la dépression post-partum : la demande devrait progresser d’ici 2035 grâce aux traitements oraux",
-   "source": "IndexBox",
-   "date": "18 décembre 2026",
-   "sortDate": "2026-12-18",
-   "url": "https://www.indexbox.io/fr/blog/postpartum-depression-drugs-market-demand-to-expand-by-2035-as-oral-therapies-ease-treatment-access/",
-   "summary": "Le marché devrait progresser d’ici 2035. Des traitements oraux ciblés pourraient simplifier leur administration et répondre à des besoins de prise en charge encore insatisfaits.",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-02bd146aa7f6",
-   "category": "soc",
-   "priority": false,
-   "title": "Achats chez Dior : La «alternative» de Flor de Cuba pour éviter la dépression post-partum",
-   "source": "CiberCuba",
-   "date": "18 décembre 2026",
-   "sortDate": "2026-12-18",
-   "url": "https://fr.cibercuba.com/noticias/2026-12-18-u208487-e208487-s27065-nid348517-compras-dior-alternativa-flor-cuba-caer",
-   "summary": "Flor de Cuba a partagé une vidéo amusante dans laquelle elle montre comment elle a interprété le conseil de sa psychologue pour éviter la dépression post-partum : une visite chez Dior à Miami.",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
-  },
-  {
    "id": "a-31fbaf5a4053",
    "category": "soc",
    "priority": false,
@@ -3204,38 +3200,17 @@
    "date": "17 décembre 2026",
    "sortDate": "2026-12-17",
    "url": "https://actu.fr/pays-de-la-loire/bellevigny_85019/naissance-en-plein-ciel-lincroyable-histoire-a-bord-dun-a350-de-la-compagnie-vendeenne-air-caraibes_65195638.html",
-   "summary": "Un garçon est né à bord du vol TX541 d’Air Caraïbes en pleine traversée de l’Atlantique. L’équipage et un médecin à bord ont assisté la mère jusqu’à l’atterrissage à Orly. Récit.",
+   "summary": "Une passagère a accouché d'un petit garçon en plein vol lors d'une traversée transatlantique entre la Guadeloupe et Paris. Grâce à la présence d'un médecin à bord et à la réactivité de l'équipage, la naissance s'est déroulée dans de bonnes conditions. La compagnie aérienne a ensuite offert des avantages particuliers au nouveau-né pour célébrer l'événement.",
    "auto": true,
    "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-45573fb8c89a",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement maternel : ne soyez plus le maillon faible de l'accompagnement",
-   "source": "VIDAL",
-   "date": "17 décembre 2026",
-   "sortDate": "2026-12-17",
-   "url": "https://www.vidal.fr/actualites/38608-allaitement-maternel-ne-soyez-plus-le-maillon-faible-de-l-accompagnement.html",
-   "summary": "L’allaitement maternel constitue le mode d’alimentation de référence du nourrisson. 70 % des femmes initient un allaitement maternel à l’accouchement,",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-23273bf14581",
-   "category": "soc",
-   "priority": false,
-   "title": "L'allaitement maternel – fondement du bon développement de l'enfant.",
-   "source": "Vietnam.vn",
-   "date": "17 décembre 2026",
-   "sortDate": "2026-12-17",
-   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-nen-tang-cho-su-phat-trien-khoe-manh-cua-tre",
-   "summary": "Des premières gouttes de colostrum jusqu'aux premiers mois de l'enfant, le lait maternel est une source précieuse de nutriments essentiels à son développement. Grâce à une meilleure sensibilisation des femmes enceintes et des jeunes mères, et au soutien actif du secteur de la santé, l'allaitement maternel devient progressivement le choix privilégié de nombreuses mères.",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Discuter avec les parents des recommandations concernant les voyages en fin de grossesse et la nécessité de vérifier les politiques des compagnies aériennes.",
+    "Valoriser l'importance d'un soutien humain bienveillant et solidaire lors d'événements imprévus ou intenses autour de la naissance.",
+    "Reconnaître que la gestion médicale d'un accouchement d'urgence en mobilité relève strictement des professionnels de santé compétents."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-d4fc619e12f1",
@@ -3280,6 +3255,27 @@
    "enriched": true
   },
   {
+   "id": "a-8d7fa1e872f0",
+   "category": "soc",
+   "priority": false,
+   "title": "Presque au terme, une femme enceinte prend l'avion entre la Guadeloupe et Paris... Et accouche dans les airs",
+   "source": "Magicmaman",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://www.magicmaman.com/presque-au-terme-une-femme-enceinte-prend-l-avion-entre-la-guadeloupe-et-paris-et-accouche-dans-les-airs,3788519.asp",
+   "summary": "Une femme enceinte proche du terme a accouché à bord d'un avion reliant la Guadeloupe à Paris. L'intervention d'un médecin présent parmi les passagers a permis de mener l'accouchement à bien avant l'atterrissage. Ce type d'événement s'est déjà produit par le passé sur cette même compagnie aérienne.",
+   "auto": true,
+   "addedAt": "2026-12-19T10:32:17+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder la question de la mobilité et des limites des déplacements en fin de grossesse lors des séances de préparation.",
+    "Offrir un espace d'écoute pour rassurer les parents sur la gestion des imprévus et la capacité d'adaptation face à l'inattendu.",
+    "R rappeler que la sécurité médicale en cas de naissance inopinée dépend entièrement de la présence de professionnels qualifiés."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-2cb8e297f3da",
    "category": "soc",
    "priority": false,
@@ -3299,20 +3295,6 @@
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-8ed2e4d09279",
-   "category": "soc",
-   "priority": false,
-   "title": "Surveillée pendant la grossesse, l’activité cérébrale de la mère pourrait indiquer son risque de dépression post-partum",
-   "source": "Marie Claire",
-   "date": "15 décembre 2026",
-   "sortDate": "2026-12-15",
-   "url": "https://www.marieclaire.fr/sante/actu-sante/activite-cerebrale-indique-risque-depression-post-partum-etude-01a26f19-c7f1-765c-8d99-1325feab4b43",
-   "summary": "Des chercheurs découvrent ce qu'il se passe dans le cerveau d'une femme enceinte.",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
   },
   {
    "id": "a-e6580097bde1",
@@ -3927,10 +3909,17 @@
    "date": "6 décembre 2026",
    "sortDate": "2026-12-06",
    "url": "https://www.parents.fr/envie-de-bebe/tomber-enceinte/le-combat-danna-pour-devenir-mere-avec-la-maladie-de-huntington-je-me-disais-que-personne-nallait-vouloir-construire-sa-vie-avec-moi-1163044",
-   "summary": "Découvrez le combat inspirant d'Anna pour devenir mère tout en vivant avec la maladie de Huntington. Un récit émouvant et plein d'espoir.",
+   "summary": "Une femme atteinte de la maladie de Huntington, une pathologie neuro-dégénérative héréditaire, partage son parcours de dépistage lourd et les répercussions de sa condition sur sa vie personnelle et son désir d'enfant. Le témoignage met en avant la complexité psychologique et médicale des démarches d'accès à la parentalité face à la maladie.",
    "auto": true,
    "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Faire preuve d'une grande empathie face aux parcours de procréation complexes, qui peuvent impliquer des deuils ou des peurs profondes liés à la santé.",
+    "Offrir un espace de parole bienveillant aux parents traversant des situations de handicap ou de maladies génétiques sans porter de jugement.",
+    "Reconnaître strictement les limites de son rôle d'accompagnante non médicale face à des pathologies lourdes et orienter vers les structures et spécialistes adaptés."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-1c087f8785af",
