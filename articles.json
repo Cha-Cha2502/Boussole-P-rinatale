@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:32:17+00:00",
+ "updatedAt": "2026-12-20T10:40:32+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "25 page(s) d'articles lue(s)",
-  "IA : 25 article(s) résumé(s) et commenté(s)"
+  "8 page(s) d'articles lue(s)",
+  "IA : 8 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -346,7 +346,9 @@
   "a-0e1d131773c6": "2026-12-17",
   "a-494fe663ff17": "2026-12-15",
   "a-f383175f0da1": "2026-12-08",
-  "a-5e1b8616c122": "2026-12-07"
+  "a-5e1b8616c122": "2026-12-07",
+  "a-fb8daba36267": "2026-12-20",
+  "a-1335c7d57d7a": "2026-12-11"
  },
  "articles": [
   {
@@ -730,6 +732,48 @@
    "enriched": true
   },
   {
+   "id": "a-d03fa18a6359",
+   "category": "sci",
+   "priority": false,
+   "title": "Oran : Formation au profit des professionnels de la santé pour promouvoir l'allaitement maternel",
+   "source": "lavoiedalgerie.dz",
+   "date": "20 décembre 2026",
+   "sortDate": "2026-12-20",
+   "url": "https://lavoiedalgerie.dz/oran-formation-au-profit-des-professionnels-de-la-sante-pour-promouvoir-lallaitement-maternel/2026/20/00/",
+   "summary": "Une session de formation destinée aux professionnels de santé a été organisée à Oran pour promouvoir l'allaitement maternel et harmoniser les pratiques d'accompagnement des mères. Encadrée par des spécialistes de la néonatologie, elle insiste sur l'importance d'un soutien précoce dès les premières heures suivant l'accouchement pour préserver la santé de la mère et du nourrisson.",
+   "auto": true,
+   "addedAt": "2026-12-20T10:40:32+00:00",
+   "pageRead": true,
+   "points": [
+    "Rappelez aux parents que l'accompagnement précoce dès les premiers jours est un facteur clé pour soutenir la mise en route de l'allaitement.",
+    "Valorisez dans vos conseils non médicaux l'importance d'une information cohérente et partagée entre les différents acteurs qui entourent la famille.",
+    "Laissez aux professionnels de santé le soin d'aborder les aspects médicaux complexes de la lactation tout en restant dans votre rôle de soutien pratique et émotionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-82340c7df7ee",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement et QI : les bébés allaités auraient-ils vraiment 3,8 points de plus à l'âge adulte ?",
+   "source": "Doctissimo",
+   "date": "19 décembre 2026",
+   "sortDate": "2026-12-19",
+   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/allaitement-et-qi-les-bebes-allaites-auraient-ils-vraiment-38-points-de-plus-a-lage-adulte-839097.htm",
+   "summary": "Une étude brésilienne de long terme a mis en évidence une association statistique entre la durée de l'allaitement et le niveau de QI mesuré à l'âge adulte, avec un écart moyen de près de quatre points. Les auteurs rappellent toutefois qu'il s'agit d'une observation de groupe et non d'une relation de cause à effet directe, le développement intellectuel dépendant de multiples facteurs environnementaux et familiaux.",
+   "auto": true,
+   "addedAt": "2026-12-20T10:40:32+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilisez ces données pour déculpabiliser les mères qui ne peuvent pas allaiter ou qui arrêtent tôt, en leur rappelant que l'intelligence dépend de nombreux facteurs.",
+    "Soutenez chaque parent dans ses choix d'alimentation du nourrisson sans véhiculer de pression liée à la performance cognitive future de l'enfant.",
+    "Ne posez pas de conclusions médicales ou développementales basées sur des corrélations statistiques et encouragez le dialogue avec le pédiatre si des questions surviennent."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-2c4f82f35e41",
    "category": "sci",
    "priority": false,
@@ -1039,6 +1083,27 @@
     "Renforcer l'information prénatale sur la physiologie de la lactation pour aider les parents à anticiper les freins potentiels comme la reprise du travail.",
     "Soutenir la confiance des mères dans leur capacité à allaiter en valorisant leurs ressentis et en proposant des pistes pratiques non médicales.",
     "Connaître ses limites en redirigeant vers des consultantes en lactation certifiées ou le corps médical en cas de difficultés physiologiques ou de doute sur la prise de poids du nourrisson."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-c08b61676ba1",
+   "category": "sci",
+   "priority": false,
+   "title": "Les sages-femmes au bucher ?",
+   "source": "Le Club de Mediapart",
+   "date": "15 décembre 2026",
+   "sortDate": "2026-12-15",
+   "url": "https://blogs.mediapart.fr/claudine-schalck-et-gerard-emmanuel-da-silva/blog/151226/les-sages-femmes-au-bucher",
+   "summary": "L'Organisation mondiale de la santé recommande un meilleur accès aux sages-femmes pour garantir un suivi global et continu de la grossesse au post-partum. Les recherches démontrent qu'un tel accompagnement réduit les interventions inutiles, favorise la physiologie et améliore la satisfaction et la sécurité des parents.",
+   "auto": true,
+   "addedAt": "2026-12-20T10:40:32+00:00",
+   "pageRead": true,
+   "points": [
+    "Encourager les parents à rechercher un suivi global et personnalisé avec une sage-femme pour sécuriser leur parcours périnatal.",
+    "Valoriser dans son écoute l'importance d'un accompagnement centré sur le respect de la physiologie et l'autonomie des parents.",
+    "Maintenir strictement sa posture non médicale en orientant systématiquement les parents vers les sages-femmes pour toutes les questions de santé."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1920,69 +1985,6 @@
    "enriched": true
   },
   {
-   "id": "a-7ed4923cdf1d",
-   "category": "sci",
-   "priority": false,
-   "title": "Stress pendant la grossesse : des effets différents selon le sexe du bébé",
-   "source": "Parents.fr",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://www.parents.fr/actualites/grossesse/enceinte-dune-fille-ou-dun-garcon-le-stress-de-la-maman-naurait-pas-les-memes-effets-selon-une-etude-1162263",
-   "summary": "Deux études américaines montrent que les impacts du stress maternel varient selon le sexe du fœtus et le moment de la grossesse où il survient. Les filles présenteraient une sensibilité particulière au milieu de la grossesse, tandis que les garçons réagiraient davantage au stress de fin de grossesse. Dans les deux cas, un stress important durant ces périodes est associé à des bébés plus difficiles à apaiser à l'âge de six mois.",
-   "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilisez ces données pour rassurer les parents sur le fait que le stress fait partie de la vie, tout en leur proposant des espaces de parole pour exprimer leurs inquiétudes.",
-    "Proposez des outils de relaxation et de gestion du stress adaptés à chaque trimestre de la grossesse, sans jamais culpabiliser la future maman.",
-    "Rappelez que la doula offre un soutien émotionnel et pratique, mais orientez vers un professionnel de santé en cas de détresse psychologique avérée."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-700fb956db6f",
-   "category": "sci",
-   "priority": false,
-   "title": "Prise en charge d’Ebola : maintenir la grossesse plutôt qu’évacuer l'utérus, un tournant clinique ( gynécologue obstétricien )",
-   "source": "ACP | Agence Congolaise de Presse",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://acp.cd/province/prise-en-charge-debola-maintenir-la-grossesse-plutot-quevacuer-luterus-un-tournant-clinique-gynecologue-obstetricien/",
-   "summary": "Un gynécologue obstétricien rapporte un cas clinique marquant à Beni, où le maintien de la grossesse malgré une infection à virus Ebola a permis la guérison conjointe de la mère et du fœtus. Cette prise en charge privilégie la poursuite de la gestation plutôt que l'évacuation systématique de l'utérus face à cette pathologie grave.",
-   "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Reconnaissez le champ strictement médical de la gestion des pathologies graves et des infections pendant la grossesse.",
-    "Soutenez émotionnellement les parents confrontés à des pathologies lourdes en respectant les décisions prises par l'équipe soignante.",
-    "Maintenez votre rôle d'écoute et d'information non médicale sans jamais interférer dans les choix cliniques ou thérapeutiques."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-9cbfa4bf2a34",
-   "category": "sci",
-   "priority": false,
-   "title": "Post-partum : près d'une femme sur trois estime avoir besoin de soins psychologiques, selon une étude américaine",
-   "source": "Doctissimo",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://www.doctissimo.fr/psychologie/news-psychologie/post-partum-pres-dune-femme-sur-trois-estime-avoir-besoin-de-soins-psychologiques-selon-une-etude-americaine-834286.htm",
-   "summary": "Une étude américaine révèle qu'environ 28 % des femmes expriment un besoin de soutien en santé mentale après l'accouchement, soulignant que cette souffrance psychologique peut exister en dehors de tout diagnostic formel. L'enquête met également en lumière l'existence de barrières d'accès, puisque près d'un tiers des mères ayant exprimé ce besoin n'ont pas pu bénéficier de soins adaptés.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Normaliser l'expression d'un besoin de soutien psychologique après la naissance en rassurant les mères sur la fréquence de ces ressentis.",
-    "Prêter attention aux signes discrets de mal-être ou de surcharge mentale chez les jeunes mères, même lorsque leur quotidien semble bien organisé.",
-    "Se positionner comme un relais d'écoute et orienter systématiquement vers des psychologues ou des structures spécialisées en cas de souffrance psychique, sans poser de diagnostic."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-460b872bba0e",
    "category": "pol",
    "priority": false,
@@ -1999,6 +2001,27 @@
     "Informe-toi sur l'état de l'offre de soins locale pour orienter au mieux les parents vers les structures adaptées.",
     "Ouvre un espace d'écoute bienveillant pour permettre aux parents d'exprimer leurs craintes face à l'éloignement des lieux de naissance.",
     "Rappelle ton rôle non médical : tu soutiens le vécu émotionnel et pratique, mais tu ne peux pas intervenir sur la politique hospitalière."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-aaf04ea65895",
+   "category": "pol",
+   "priority": false,
+   "title": "Une marche aux flambeaux nocturne pour défendre la maternité et l’hôpital de Meulan-Les Mureaux",
+   "source": "Le Journal des Deux Rives",
+   "date": "19 décembre 2026",
+   "sortDate": "2026-12-19",
+   "url": "https://journal-deux-rives.com/2026/12/une-marche-aux-flambeaux-nocturne-pour-defendre-la-maternite-et-lhopital-de-meulan-les-mureaux/",
+   "summary": "Une mobilisation citoyenne et syndicale a eu lieu pour défendre le maintien de la maternité du Centre Hospitalier Intercommunal de Meulan-Les Mureaux face aux menaces de fermeture. Cette contestation fait suite à des débats économiques remettant en cause la rentabilité de ce service public de santé.",
+   "auto": true,
+   "addedAt": "2026-12-20T10:40:32+00:00",
+   "pageRead": true,
+   "points": [
+    "Soyez attentive au sentiment d'insécurité que la menace de fermeture des maternités locales peut générer chez les femmes enceintes.",
+    "Aidez les futurs parents à identifier concrètement leurs options de repli et les structures de proximité disponibles pour leur accouchement.",
+    "Évitez de prendre position sur les aspects administratifs ou budgétaires des choix hospitaliers, et concentrez-vous sur le vécu émotionnel des parents."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2041,6 +2064,27 @@
     "Prendre conscience des difficultés d'accès aux structures de naissance locales pour adapter l'écoute face à l'anxiété des parents concernant leur lieu d'accouchement.",
     "Aider les familles à anticiper leur parcours logistique en cas de fermeture de maternité de proximité dans leur secteur géographique.",
     "Rappeler aux parents que le choix et la validation de l'équipe médicale restent de la responsabilité des professionnels de santé et des réseaux de soins."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-472f35d32a15",
+   "category": "pol",
+   "priority": false,
+   "title": "Prolonger son congé maternité : congé pathologique, congés payés, congé de naissance ou congé parental, que peut refuser l’ employeur",
+   "source": "Hassan KOHEN",
+   "date": "18 décembre 2026",
+   "sortDate": "2026-12-18",
+   "url": "https://kohenavocats.com/prolonger-conge-maternite-conge-pathologique-conges-payes-naissance-parental-employeur/",
+   "summary": "À l'issue du congé maternité, les parents font souvent face à la fatigue, à la recherche de modes de garde et à la difficulté de la reprise. Pour prolonger leur arrêt, plusieurs dispositifs légaux existent, tels que le congé pathologique postnatal, les congés payés ou le congé parental, chacun soumis à des règles strictes d'information de l'employeur.",
+   "auto": true,
+   "addedAt": "2026-12-20T10:40:32+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents sur l'existence des différents congés et dispositifs possibles pour prolonger le post-partum sans se substituer à un conseiller juridique.",
+    "Accueillir la vulnérabilité et l'angoisse de la reprise du travail en validant le besoin de soutien émotionnel des mères à cette période charnière.",
+    "R rappeler que l'attribution de certains congés, comme le congé pathologique, relève exclusivement du parcours médical et des professionnels de santé habilités."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3187,6 +3231,27 @@
     "Utilise ces informations pour valoriser le rôle clé des sages-femmes libérales dans le parcours de soin périnatal auprès des familles.",
     "Encourage les parents à s'adresser à leur sage-femme pour toute question de santé, de suivi gynécologique ou postnatal.",
     "Rappelle que tu ne te prononces pas sur les aspects tarifaires, conventionnels ou syndicaux de la profession médicale et maïeutique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-6a050ea3b288",
+   "category": "soc",
+   "priority": false,
+   "title": "Elle sort son tire-lait en plein concert et brise les tabous autour de l’allaitement",
+   "source": "The Body Optimist",
+   "date": "19 décembre 2026",
+   "sortDate": "2026-12-19",
+   "url": "https://www.ma-grande-taille.com/psycho/vie-de-maman/elle-sort-tire-lait-plein-concert-brise-tabous-autour-allaitement-450102",
+   "summary": "Une créatrice de contenus a publiquement utilisé son tire-lait lors d'un concert pour nourrir son enfant, illustrant les difficultés et les tabous persistants liés à l'allaitement en public. Cet événement fait écho à de multiples situations où l'alimentation ou l'expression du lait maternel dans des espaces partagés font l'objet de jugements, de restrictions, voire de sanctions.",
+   "auto": true,
+   "addedAt": "2026-12-20T10:40:32+00:00",
+   "pageRead": true,
+   "points": [
+    "Validez et normalisez le besoin des mères de nourrir ou de tirer leur lait en dehors de chez elles, sans se soucier du regard des autres.",
+    "Offrez un espace de parole aux mères qui subissent des pressions ou des remarques déplaisantes lorsqu'elles allaitent dans l'espace public.",
+    "Rappelez aux parents les repères légaux sur le droit d'allaiter en public tout en orientant vers des associations de soutien en cas de discrimination."
    ],
    "summaryAI": true,
    "enriched": true
