@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:47:31+00:00",
+ "updatedAt": "2026-12-22T12:29:55+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,11 +12,13 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
+  "Google Actualités « \"santé périnatale\" OR périnatalité » : <unknown>:2:252: not well-formed (invalid token)",
+  "Google Actualités « allaitement OR \"baby blues\" OR doula » : <unknown>:2:252: not well-formed (invalid token)"
  ],
  "journal": [
-  "12 page(s) d'articles lue(s)",
-  "IA : 12 article(s) résumé(s) et commenté(s)"
+  "7 page(s) d'articles lue(s)",
+  "IA : 7 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -351,7 +353,10 @@
   "a-1335c7d57d7a": "2026-12-11",
   "a-3147b5a38fc0": "2026-12-21",
   "a-c0179e29a1a6": "2026-12-21",
-  "a-7392ad4d79d5": "2026-12-20"
+  "a-7392ad4d79d5": "2026-12-20",
+  "a-6d28222fbe17": "2026-12-22",
+  "a-1dca77bb3a34": "2026-12-22",
+  "a-aa15419df08c": "2026-12-21"
  },
  "articles": [
   {
@@ -770,6 +775,27 @@
    "points": [
     "Aborder le sujet de la diversification alimentaire avec bienveillance, sans culpabiliser les parents sur leurs choix de mode de consommation.",
     "Partager des informations factuelles sur les tendances de recherche concernant la santé des tout-petits tout en rappelant que chaque famille fait de son mieux selon ses ressources."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-7aa2ad92d59c",
+   "category": "sci",
+   "priority": false,
+   "title": "Eczéma chez bébé : le microbiote maternel jouerait un rôle, selon une étude",
+   "source": "Parents.fr",
+   "date": "21 décembre 2026",
+   "sortDate": "2026-12-21",
+   "url": "https://www.parents.fr/actualites/bebe/eczema-chez-le-bebe-le-risque-pourrait-se-jouer-des-la-grossesse-selon-une-etude-1164099",
+   "summary": "Une étude récente suggère un lien entre la composition du microbiote intestinal de la femme enceinte et le risque de voir son enfant développer de l'eczéma. Les chercheurs ont observé des différences dans la flore intestinale des mères dont les bébés ont développé une dermatite atopique, ouvrant de nouvelles pistes de prévention.",
+   "auto": true,
+   "addedAt": "2026-12-22T12:29:55+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder l'importance de l'alimentation et de la santé intestinale pendant la grossesse comme un sujet global de bien-être, sans donner de prescription médicale.",
+    "Encourager les parents à échanger avec leur médecin ou sage-femme s'ils s'interrogent sur les allergies ou les problèmes de peau de leur nouveau-né.",
+    "Ne pas poser de diagnostic ni affirmer qu'un microbiote déséquilibré provoquera à coup sûr de l'eczéma chez l'enfant."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1965,22 +1991,22 @@
    "enriched": true
   },
   {
-   "id": "a-cd08ec5fca03",
-   "category": "sci",
+   "id": "a-d9261e5243e2",
+   "category": "pol",
    "priority": false,
-   "title": "Le SPF Santé publique veut généraliser le label Hôpital Ami des Bébés aux maternités",
-   "source": "Le Spécialiste",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.lespecialiste.be/fr/actualites/le-spf-sante-publique-veut-generaliser-le-label-hopital-ami-des-bebes-aux-maternites.html",
-   "summary": "À l'occasion des vingt ans de l'Initiative Hôpital Ami des Bébés en Belgique, les autorités souhaitent généraliser ce label aux maternités. Ce projet promeut des pratiques fondées sur la science, telles que le contact peau à peau, la proximité entre la mère et l'enfant, ainsi qu'un soutien adapté à l'alimentation du nouveau-né, quel que soit le choix des parents.",
+   "title": "À Alès, les sages-femmes alertent sur une maternité au bord de la rupture",
+   "source": "Sud Radio",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.sudradio.fr/sud-radio/a-ales-les-sages-femmes-alertent-sur-une-maternite-au-bord-de-la-rupture",
+   "summary": "La maternité d'Alès-Cévennes réduira ses effectifs de sages-femmes au 1er janvier 2027 en raison d'un déficit budgétaire et d'une baisse des naissances. Les soignantes dénnoncent cette décision, craignant une surcharge de travail et une dégradation de la qualité des soins pour les mères et les nouveau-nés.",
    "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
+   "addedAt": "2026-12-22T12:29:55+00:00",
    "pageRead": true,
    "points": [
-    "Appuie-toi sur les principes de l'IHAB (peau à peau, proximité) pour rassurer les parents sur les pratiques physiologiques validées scientifiquement.",
-    "Renforce l'information des parents sur le respect de leurs choix concernant l'alimentation de leur nouveau-né, qu'ils optent pour l'allaitement ou non.",
-    "Garde à l'esprit que tu ne remplaces pas les protocoles hospitaliers, mais tu peux aider les parents à s'approprier ces bonnes pratiques pour leur retour à la maison."
+    "Échanger avec les parents sur les tensions dans les hôpitaux pour les aider à préparer leur projet de naissance avec réalisme.",
+    "Valider et écouter les inquiétudes des futurs parents face aux conditions de prise en charge en structure médicale.",
+    "Rappeler son rôle de soutien non médical qui ne se substitue pas aux équipes soignantes malgré les difficultés de ces dernières."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2041,6 +2067,48 @@
    "points": [
     "Valoriser auprès des parents l'intérêt des structures de proximité et des équipes soignantes qui prennent le temps de connaître l'histoire de chaque patiente.",
     "Discuter avec les couples de leurs préférences en matière de lieu de naissance et de l'importance du lien de confiance avec l'équipe médicale."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-07accbedd9e3",
+   "category": "pol",
+   "priority": false,
+   "title": "État civil en maternité : fermeture exceptionnelle de la permanence du 28 décembre au 3 janvier",
+   "source": "Kremlin-Bicêtre",
+   "date": "21 décembre 2026",
+   "sortDate": "2026-12-21",
+   "url": "https://www.kremlinbicetre.fr/actualites/etat-civil-en-maternite-fermeture-exceptionnelle-de-la-permanence-du-28-decembre-au-3-janvier/",
+   "summary": "La permanence de l'état civil située au sein de la maternité de l'Hôpital Bicêtre fermera exceptionnellement du 28 décembre au 3 janvier. Durant cette période, les déclarations de naissance devront s'effectuer sur rendez-vous auprès des services municipaux.",
+   "auto": true,
+   "addedAt": "2026-12-22T12:29:55+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents qui doivent accoucher pendant cette période des démarches administratives alternatives à anticiper.",
+    "Aider les familles à dédramatiser les contraintes logistiques liées aux formalités de naissance en fin d'année.",
+    "Rappeler aux parents que les aspects administratifs relèvent de l'organisation civile et les orienter vers les bons interlocuteurs."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-bae35323f544",
+   "category": "pol",
+   "priority": false,
+   "title": "Mont-Saint-Martin : fermeture de la maternité, vers Thionville ou",
+   "source": "Dosya Haber",
+   "date": "21 décembre 2026",
+   "sortDate": "2026-12-21",
+   "url": "https://dosyahaber.com/post/mont-saint-martin-fermeture-de-la-maternite-vers-thionville-ou-17537384617763",
+   "summary": "La maternité de Mont-Saint-Martin a définitivement fermé ses portes, entraînant une réorganisation des naissances vers les hôpitaux de Thionville et de Briey. Cette fermeture fait suite à un volume insuffisant de naissances et à des difficultés de recrutement d'obstétriciens, malgré l'opposition locale. Des mesures spécifiques, comme un parcours coordonné et un hébergement temporaire, ont été exigées pour sécuriser les patientes.",
+   "auto": true,
+   "addedAt": "2026-12-22T12:29:55+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents l'impact de l'éloignement des maternités pour anticiper leurs trajets et rassurer sur les recours d'urgence.",
+    "Informer les familles sur l'existence de dispositifs d'hébergement temporaire et de parcours coordonnés en cas de grossesse fragile.",
+    "R rappeler clairement sa position de non-médicale en orientant systématiquement vers le 15 ou les numéros dédiés en cas de doute sur l'acheminement."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3165,69 +3233,6 @@
     "Intégrer dans les discussions avec les futurs parents un plan B incluant les trajets vers des maternités alternatives en cas de fermeture.",
     "Soutenir l'expression des craintes face à l'aléa organisationnel des structures de santé proches de leur domicile.",
     "Orienter systématiquement les parents vers les consignes officielles de l'établissement pour toute décision médicale de transfert."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-e01053b42934",
-   "category": "pol",
-   "priority": false,
-   "title": "Le service d’accouchement fermera pour plusieurs jours à Amos",
-   "source": "Radio-Canada",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://ici.radio-canada.ca/article/info/2305175/accouchement-obstetrique-ferme-amos",
-   "summary": "Un établissement hospitalier annonce des fermetures temporaires de son service d'accouchement sur plusieurs périodes en raison de contraintes organisationnelles. Durant ces interruptions, les femmes enceintes doivent se présenter à l'hôpital pour être évaluées puis potentiellement transférées vers un autre centre selon leur état clinique.",
-   "auto": true,
-   "addedAt": "2026-12-10T20:42:09+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les parents sur la nécessité d'anticiper les imprévus logistiques et de connaître les alternatives en cas de fermeture de maternité.",
-    "Soutenir l'anxiété liée à l'incertitude des lieux de naissance en préparant des plans de secours personnalisés.",
-    "Rappeler que l'organisation des soins et l'orientation médicale relèvent strictement de la responsabilité des équipes hospitalières."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-0c145455f97d",
-   "category": "pol",
-   "priority": false,
-   "title": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons",
-   "source": "Franceinfo Santé",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "Une proposition de loi visant à autoriser en France le diagnostic préimplantatoire des aneuploïdies (DPI-A) a été adoptée en première lecture par les députés. Cet examen génétique, réalisé sur les embryons lors d'un parcours de PMA, permet de vérifier le nombre de chromosomes avant l'implantation. Son objectif est de limiter les échecs d'implantation et les interruptions précoces de grossesse.",
-   "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe-toi sur ce débat législatif pour comprendre le parcours émotionnel complexe des parents confrontés à des fausses couches répétées.",
-    "Valide la souffrance de ces couples tout en évitant d'émettre un avis sur la pertinence médicale de ce type de test génétique.",
-    "Oriente les parents vers des professionnels de santé spécialisés ou des groupes de parole adaptés pour le deuil périnatal et les parcours de PMA."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ca18ffdbbc40",
-   "category": "pol",
-   "priority": false,
-   "title": "L'Assemblée nationale vote l'autorisation, dans certains cas, du DPI-A, un dépistage des anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
-   "source": "Franceinfo Santé",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "L'Assemblée nationale a voté en première lecture l'autorisation encadrée du DPI-A, un test génétique réalisé sur des embryons en FIV pour dépister les anomalies chromosomiques. Ce dispositif vise à réduire les fausses couches précoces et les échecs de grossesse en évitant le transfert d'embryons porteurs d'anomalies incompatibles avec la vie. Le texte doit désormais être examiné par le Sénat.",
-   "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Reste à l'écoute des questions des parents sur les nouveautés législatives encadrant l'assistance médicale à la procréation.",
-    "Maintiens une posture d'écoute neutre sans prendre position sur les choix de dépistage génétique des embryons.",
-    "Rappelle ton rôle de soutien non médical face à la charge émotionnelle des parcours d'AMP."
    ],
    "summaryAI": true,
    "enriched": true
