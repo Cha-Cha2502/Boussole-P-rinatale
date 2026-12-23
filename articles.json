@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:29:55+00:00",
+ "updatedAt": "2026-12-23T12:04:40+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,13 +12,11 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
-  "Google Actualités « \"santé périnatale\" OR périnatalité » : <unknown>:2:252: not well-formed (invalid token)",
-  "Google Actualités « allaitement OR \"baby blues\" OR doula » : <unknown>:2:252: not well-formed (invalid token)"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "7 page(s) d'articles lue(s)",
-  "IA : 7 article(s) résumé(s) et commenté(s)"
+  "16 page(s) d'articles lue(s)",
+  "IA : 6 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -356,7 +354,10 @@
   "a-7392ad4d79d5": "2026-12-20",
   "a-6d28222fbe17": "2026-12-22",
   "a-1dca77bb3a34": "2026-12-22",
-  "a-aa15419df08c": "2026-12-21"
+  "a-aa15419df08c": "2026-12-21",
+  "a-f5bbf3c3a53b": "2026-12-22",
+  "a-0be40e531c09": "2026-12-15",
+  "a-00e6a5234250": "2026-12-13"
  },
  "articles": [
   {
@@ -740,6 +741,20 @@
    "enriched": true
   },
   {
+   "id": "a-6bd1ca567129",
+   "category": "sci",
+   "priority": false,
+   "title": "Périnatalité : vers une politique enfin à la hauteur ?",
+   "source": "Le Quotidien du Médecin",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.lequotidiendumedecin.fr/actu-medicale/perinatalite-vers-une-politique-enfin-la-hauteur",
+   "summary": "Stable entre 2014 et 2021, la mortalité périnatale - qui prend en compte les enfants mort-nés et les décès dans les 7 premiers jours de vie - a augmenté entre 2021 et 2024, atteignant 11,2 décès pour 1 000 naissances en 2024. Tandis que la mortalité infantile (jusqu’à un an) continue d’augmenter, avec 4,08 décès pour 1 000 naissances vivantes, plaçant la France au 21ᵉ rang européen sur 27 en 2024.",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
+  },
+  {
    "id": "a-a25a1333731a",
    "category": "sci",
    "priority": false,
@@ -796,6 +811,27 @@
     "Aborder l'importance de l'alimentation et de la santé intestinale pendant la grossesse comme un sujet global de bien-être, sans donner de prescription médicale.",
     "Encourager les parents à échanger avec leur médecin ou sage-femme s'ils s'interrogent sur les allergies ou les problèmes de peau de leur nouveau-né.",
     "Ne pas poser de diagnostic ni affirmer qu'un microbiote déséquilibré provoquera à coup sûr de l'eczéma chez l'enfant."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-29031805676e",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement maternel exclusif, une étude met en lumière les freins socioculturels",
+   "source": "SenePlus",
+   "date": "21 décembre 2026",
+   "sortDate": "2026-12-21",
+   "url": "https://www.seneplus.com/article/allaitement-maternel-exclusif-une-etude-met-en-lumiere-les-freins-socioculturels",
+   "summary": "Une étude menée dans le nord du Sénégal montre le recul de l'allaitement maternel exclusif, freiné par des croyances traditionnelles, des contraintes quotidiennes et la pression de l'entourage familial. Elle met également en avant les difficultés liées à la prise en charge de la malnutrition infantile et suggère d'impliquer l'ensemble de la famille et des leaders communautaires dans la sensibilisation.",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true,
+   "points": [
+    "Prêtez attention aux pressions familiales et aux croyances locales qui influencent les choix d'alimentation des nourrissons lors des entretiens avec les parents.",
+    "Proposez un espace de discussion bienveillant pour aborder les doutes liés à l'allaitement sans jamais juger les pratiques ou l'influence des proches.",
+    "Rappelez que l'accompagnement non médical ne se substitue pas aux conseils pédipatriques en cas de difficultés avérées de nutrition ou de santé de l'enfant."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1511,6 +1547,27 @@
    "enriched": true
   },
   {
+   "id": "a-22bb30d25db3",
+   "category": "sci",
+   "priority": false,
+   "title": "Hépatite B à Zinder : près de 4 % des femmes enceintes portent le virus",
+   "source": "www.hubscientifiqueafricain.com",
+   "date": "10 décembre 2026",
+   "sortDate": "2026-12-10",
+   "url": "https://www.hubscientifiqueafricain.com/post/hepatite-b-aghbs-femmes-enceintes-zinder-niger-hamidine",
+   "summary": "Une étude menée à Zinder révèle qu'environ 4 % des femmes enceintes sont porteuses du virus de l'hépatite B. Le texte indique également que les accouchements pratiqués à domicile augmentent les risques associés.",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder l'importance du dépistage prénatal des infections virales lors des discussions sur le suivi de grossesse.",
+    "Rappeler aux parents que les choix de lieux de naissance comportent des implications sanitaires à discuter avec un professionnel de santé.",
+    "Rester dans son rôle d'écoute et orienter systématiquement vers le corps médical pour toute question relative aux pathologies et aux risques infectieux."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-0b346349346a",
    "category": "sci",
    "priority": false,
@@ -1928,67 +1985,18 @@
    "enriched": true
   },
   {
-   "id": "a-0cb80304b631",
-   "category": "sci",
+   "id": "a-af66f8c804d2",
+   "category": "pol",
    "priority": false,
-   "title": "POST-PARTUM : Toutes les femmes ne se sentent pas prêtes, mais pas de culpabilité !",
-   "source": "Santé log",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.santelog.com/actualites/post-partum-toutes-les-femmes-ne-se-sentent-pas-pretes-mais-pas-de-culpabilite",
-   "summary": "Une étude menée auprès de femmes en post-partum immédiat montre que le sentiment de se sentir prête à s'occuper seule de son nouveau-né dépend principalement de l'anxiété et de la flexibilité psychologique. Ce ressenti varie selon la perception qu'a la mère de ses propres ressources à un instant donné, indépendamment de sa douleur physique ou de son expérience.",
+   "title": "La préfecture de Moselle répond à la polémique concernant la potentielle fermeture de la maternité à Sarreguemines",
+   "source": "Radio Mélodie",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.radiomelodie.com/a/flash/19781-la-prefecture-de-moselle-repond-a-la-polemique-concernant-la-potentielle-fermeture-de-la-maternite-a-sarreguemines",
+   "summary": "Le 3 décembre dernier, le conseil de surveillance du CHIC Unisanté+ qui regroupe les hôpitaux de Forbach et Sarreguemines a voté en faveur d’un site d’accouchement unique à Forbach.Dans un communiqué l’ARS soutient « la...",
    "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Accueille sans jugement les doutes et l'anxiété des jeunes mères face aux soins du nouveau-né, même en l'absence de complications physiques.",
-    "Adapte ton accompagnement en proposant un soutien émotionnel renforcé qui valorise les ressources de la mère à son propre rythme.",
-    "Rappelle-toi que ton rôle est d'accompagner le bien-être émotionnel sans poser de diagnostic sur l'état anxieux ou psychologique de la parente."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-356200d54d03",
-   "category": "sci",
-   "priority": false,
-   "title": "Grossesse et alcool : le mythe du petit verre sans danger",
-   "source": "Unidivers",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://unidivers.fr/grossesse-alcool-mythe-petit-verre/",
-   "summary": "Une campagne de santé publique rappelle qu'aucun seuil de consommation d'alcool n'est considéré comme sûr pendant la grossesse et réaffirme le principe du zéro alcool. Bien que la grande majorité de la population connaisse cette recommandation, une part non négligeable de personnes persiste à croire qu'un verre occasionnel reste inoffensif.",
-   "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborde la question de la consommation d'alcool pendant la grossesse sous un angle informatif et préventif, en tenant compte de la pression sociale exercée par l'entourage.",
-    "Soutiens les futures mères dans leur démarche de refus de l'alcool lors d'événements festifs en renforçant leur confiance face aux injonctions extérieures.",
-    "Orientes toujours les parents vers les professionnels de santé ou les campagnes officielles pour toute question relative aux risques de l'alcool sur le fœtus."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-10b03cab1e48",
-   "category": "sci",
-   "priority": false,
-   "title": "Ernée. \"Notre objectif n'est pas de promouvoir ni d'idéaliser l'allaitement\" : des rencontres pour guider les futurs parents",
-   "source": "lecourrierdelamayenne.fr",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.lecourrierdelamayenne.fr/actualite-42465-ernee-notre-objectif-n-est-pas-de-promouvoir-ni-d-idealiser-l-allaitement-des-rencontres-pour-guider-les-futurs-parents",
-   "summary": "Une communauté professionnelle territoriale de santé dans le Nord-ouest mayennais propose des ateliers gratuits consacrés à l'allaitement, animés par des professionnels de santé. Ces rencontres visent à guider les futurs parents de manière neutre, sans idéaliser ni promouvoir obligatoirement cette pratique. L'initiative s'inscrit dans une démarche locale d'information et d'accompagnement à la parentalité.",
-   "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Valorise une approche déculpabilisante de l'alimentation du nourrisson, qu'il s'agisse d'allaitement ou de biberon, à l'image de ces ateliers neutres.",
-    "Oriente les parents vers ces espaces locaux d'information pour compléter ton accompagnement émotionnel par des ressources de santé de terrain.",
-    "Oriente systématiquement vers les professionnels de santé référents (médecins, sages-femmes, kinésithérapeutes) pour toute question médicale ou technique sur l'allaitement."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
   },
   {
    "id": "a-d9261e5243e2",
@@ -2010,6 +2018,34 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-5b2910ad9b09",
+   "category": "pol",
+   "priority": false,
+   "title": "Aucun accouchement prévu pendant les fêtes à La Tuque",
+   "source": "Radio-Canada",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTURCU2JncUlGbmM3YjlnQzRpclVoUGszV0NEeHRpdl9EUFFNeXVocUVIVS02ZllHUDVtSm5KRUIybl9mZDBzc0N5aHFMelFZQ1lzcm5mUVNCNEtycWRSb1FqVDAxam1jRjY5SWZUOU9BVmZkRGNwTXBqdG5sZk5MRVpMZWNZYkZxQ0tV?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-70f3cd640d58",
+   "category": "pol",
+   "priority": false,
+   "title": "Abidjan : accouchements clandestins, défaut d’hygiène… 11 établissements fermés",
+   "source": "Linfodrome",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.linfodrome.com/societe/129121-abidjan-accouchements-clandestins-defaut-d-hygiene-11-etablissements-fermes",
+   "summary": "La Police sanitaire de Côte d’Ivoire a annoncé le 21 décembre, la fermeture de 11 établissements, notamment des centres médicaux, des maternités, des structures dentaires et une boulangerie, à Abidjan, à la suite d’investigations.",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
   },
   {
    "id": "a-607c6f6cb9eb",
@@ -2698,6 +2734,27 @@
    "enriched": true
   },
   {
+   "id": "a-cb482f21365b",
+   "category": "pol",
+   "priority": false,
+   "title": "Contraception et Interruption volontaire de grossesse (IVG)",
+   "source": "Les services de l'Etat dans le Gers",
+   "date": "11 décembre 2026",
+   "sortDate": "2026-12-11",
+   "url": "https://www.gers.gouv.fr/actions-de-letat/droits-des-femmes-et-legalite-entre-les-femmes-et-les-hommes/sante-des-femmes/contraception-et-interruption-volontaire-de-grossesse-ivg",
+   "summary": "La contraception est devenue gratuite pour les jeunes femmes de moins de 26 ans et la contraception d'urgence est accessible sans ordonnance en pharmacie pour toutes. Le texte rappelle également les dispositifs d'information, les structures d'écoute et les droits légaux encadrant l'interruption volontaire de grossesse en France.",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilisez ces informations factuelles pour orienter de manière neutre les personnes qui s'interrogent sur la contraception ou l'interruption de grossesse vers les structures compétentes.",
+    "Soutenez l'expression des parents dans leurs choix de planification familiale en écoutant leurs besoins sans émettre de jugement personnel.",
+    "Rappelez clairement que la prescription médicale et la réalisation des actes relèvent exclusivement des professionnels de santé et des centres habilités."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-eb0422116a86",
    "category": "pol",
    "priority": false,
@@ -3156,86 +3213,88 @@
    "enriched": true
   },
   {
-   "id": "a-50da7616b001",
-   "category": "pol",
+   "id": "a-136affc8c1a3",
+   "category": "soc",
    "priority": false,
-   "title": "Congé supplémentaire de naissance, un progrès historique qui en appelle d’autres",
-   "source": "Le SAF",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://lesaf.org/conge-supplementaire-de-naissance-un-progres-historique-qui-en-appelle-dautres/",
-   "summary": "Un syndicat professionnel d'avocats salue l'adoption d'un rapport sur le congé supplémentaire de naissance et met en place un mécanisme de solidarité pour maintenir une partie des revenus de ses membres. Le texte souligne l'insuffisance des indemnités étatiques actuelles et plaide pour une meilleure prise en charge de la parentalité et de l'égalité au sein des couples.",
+   "title": "Momora lance un modèle de soins post-partum inspiré de la Corée du Sud.",
+   "source": "Vietnam.vn",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.vietnam.vn/fr/momora-ra-mat-mo-hinh-cham-soc-sau-sinh-lay-cam-hung-tu-han-quoc",
+   "summary": "Momora a annoncé le lancement au Vietnam de sa marque de centres de soins post-partum haut de gamme, axée sur le développement d'un modèle d'hébergement combiné à un soutien aux soins post-partum pour les mères et les bébés, s'appuyant sur l'expérience de la Corée du Sud.",
    "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder la question financière et les congés parentaux avec les futurs parents pour les aider anticiper la réalité administrative et budgétaire de l'arrivée de l'enfant.",
-    "Soutenir la réflexion du couple autour de l'égalité et de la répartition des rôles dès le post-partum, en tenant compte de leurs contraintes professionnelles respectives."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-07bd67b2adaa",
-   "category": "pol",
+   "id": "a-65fe84349daa",
+   "category": "soc",
    "priority": false,
-   "title": "\"Il faut des garanties\" : la députée Mélanie Thomin interpelle l'État après la suspension des accouchements à Landerneau",
-   "source": "ici.fr",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://www.ici.fr/bretagne/finistere-29/landerneau/il-faut-des-garanties-la-deputee-melanie-thomin-interpelle-l-etat-apres-la-suspension-des-accouchements-a-landerneau-5605084",
-   "summary": "La maternité de Landerneau fait face à une suspension temporaire de ses accouchements en raison d'une pénurie de médecins réanimateurs pédiatriques au CHU de Brest. Des élus locaux interpellent l'État pour obtenir des garanties sur la réouverture du service et s'inquiètent d'une possible fermeture définitive liée aux tensions sur les ressources humaines de l'hôpital public.",
+   "title": "Bébé : pourquoi l'exercice physique est bénéfique quand on allaite",
+   "source": "Pourquoi Docteur",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56636-Bebe-l-exercice-physique-benefique-allaite",
+   "summary": "Faire de l’exercice physique quand on allaite est lié à une hausse du nombre de vésicules extracellulaires, des petites structures qui transportent des molécules essentielles à l’immunité et au métabolisme du nouveau-né..",
    "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Aider les parents suivis dans des maternités de proximité à élaborer un plan de naissance modulable qui intègre l'éventualité d'un transfert vers une autre structure.",
-    "Offrir un espace de parole sécurisant pour apaiser l'anxiété que peuvent générer l'incertitude des plannings hospitaliers et la fermeture des structures locales."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-a1bd91675512",
-   "category": "pol",
+   "id": "a-b5160ebf17ef",
+   "category": "soc",
    "priority": false,
-   "title": "Présidentielle 2027 : que proposent Attal, Philippe, Glucksmann et Mélenchon pour les médecins et les maternités ?",
-   "source": "Whatsupdoc-lemag.fr",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://www.whatsupdoc-lemag.fr/article/presidentielle-2027-que-proposent-attal-philippe-glucksmann-et-melenchon-pour-les-medecins",
-   "summary": "Plusieurs représentants politiques ont débattu au congrès Pari(s) Santé femmes des enjeux liés à la fermeture des petites maternités, à la pénurie de personnel et à la répartition territoriale des soins. Les discussions abordent la nécessité de garantir la sécurité des patientes lors des transferts en cas de complication et d'encourager le développement des structures physiologiques comme les maisons de naissance.",
+   "title": "« Je ne vais pas la lâcher » : la mère tue son bébé, le père, médecin, reste à ses côtés et alerte sur la psychose du post-partum",
+   "source": "Ouest-France",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.ouest-france.fr/faits-divers/meurtres/je-ne-vais-pas-la-lacher-la-mere-tue-son-bebe-le-pere-medecin-reste-a-ses-cotes-et-alerte-sur-la-psychose-du-post-partum-937aa3c4-f4a6-11f1-af69-3079f260c458",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe-toi sur la carte des maternités de ta région pour savoir quels établissements ferment ou se regroupent, afin de rassurer au mieux les parents sur leurs options de lieu de naissance.",
-    "Rappelle aux parents que le choix du lieu de naissance dépend de critères de sécurité médicale stricts évalués par les professionnels de santé.",
-    "Concentre ton rôle sur l'accompagnement émotionnel et la préparation psychologique, sans intervenir dans les décisions d'organisation sanitaire ou politique."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-22f71fd8195b",
-   "category": "pol",
+   "id": "a-22a8a55cada4",
+   "category": "soc",
    "priority": false,
-   "title": "Le service d’accouchement fermera du 8 au 21 décembre à Amos",
-   "source": "Radio-Canada",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://ici.radio-canada.ca/article/info/2305175/accouchement-obstetrique-ferme-amos",
-   "summary": "Le service d'accouchement de l'hôpital d'Amos fait l'objet d'une fermeture temporaire de près de deux semaines. Durant cette période, les parturientes doivent se rendre sur place afin d'être évaluées et potentiellement transférées vers un autre centre si le travail est actif et que la sécurité est assurée.",
+   "title": "Une épouse terrorisée à Moulins : violences conjugales et conséquences dramatiques après un accouchement",
+   "source": "La Montagne",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.lamontagne.fr/moulins-03000/faits-divers/une-epouse-terrorisee-a-moulins-violences-conjugales-et-consequences-dramatiques-apres-un-accouchement_15114966/",
+   "summary": "Un homme a été condamné à huit mois de prison avec sursis probatoire pendant deux ans par le tribunal de Moulins notamment pour violences envers sa conjointe. Son attitude contrôlante avait conduit à retarder des soins à l’hôpital après l’accouchement. Ça a failli très mal finir.",
    "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Intégrer dans les discussions avec les futurs parents un plan B incluant les trajets vers des maternités alternatives en cas de fermeture.",
-    "Soutenir l'expression des craintes face à l'aléa organisationnel des structures de santé proches de leur domicile.",
-    "Orienter systématiquement les parents vers les consignes officielles de l'établissement pour toute décision médicale de transfert."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-3d6a4a55ba93",
+   "category": "soc",
+   "priority": false,
+   "title": "Café allaitement par l’association Ti Nao, au cœur de la naissance, Clinique Jules Verne, Nantes",
+   "source": "Unidivers",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://unidivers.fr/event/cafe-allaitement-par-lassociation-ti-nao-au-coeur-de-la-naissance-clinique-jules-verne-nantes-2027-02-06t1000000100/",
+   "summary": "À Nantes, l’événement « Café allaitement par l’association Ti Nao, au cœur de la naissance, Clinique Jules Verne, Nantes » est annoncé le samedi 6 février 2027.…",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-ab928ce94e94",
+   "category": "soc",
+   "priority": false,
+   "title": "Café allaitement par l’association Ti Nao, au cœur de la naissance Clinique Jules Verne Nantes",
+   "source": "Unidivers",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://unidivers.fr/event/cafe-allaitement-par-lassociation-ti-nao-au-coeur-de-la-naissance-clinique-jules-verne-nantes-2027-02-06/",
+   "summary": "À Nantes, l’événement « Café allaitement par l’association Ti Nao, au cœur de la naissance Clinique Jules Verne Nantes » est annoncé le samedi 6 février 2027, de…",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
   },
   {
    "id": "a-110a6d6b3d98",
@@ -4360,89 +4419,6 @@
     "Soutenir la pratique du peau à peau dans le discours et valoriser ses bienfaits pour le lien d'attachement.",
     "Accueillir avec empathie les récits de parcours néonatals difficiles et le bouleversement émotionnel des premiers jours.",
     "Laisser l'équipe médicale encadrer les aspects techniques et sécuritaires de la prématurité à l'hôpital."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-60702c760034",
-   "category": "soc",
-   "priority": false,
-   "title": "\"Il lui disait de se calmer, que c'était ridicule\" : un médecin régulateur du Samu jugé six ans après la mort de Sarah, décédée des suites d'une grossesse extra-utérine malgré ses appels au 15",
-   "source": "Franceinfo Santé",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/il-lui-disait-de-se-calmer-que-c-etait-ridicule-un-medecin-regulateur-du-samu-juge-six-ans-apres-la-mort-de-sarah-decedee-des-suites-d-une-grossesse-extra-uterine-malgre-ses-appels-au-15_8300997.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "Un médecin régulateur du Samu est jugé à la suite du décès en 2020 d'une jeune femme enceinte de 24 ans, morte d'une hémorragie interne causée par une grossesse extra-utérine après que ses appels de détresse n'aient pas été pris au sérieux. Son compagnon témoigne de la détresse de la victime face au refus d'envoyer des secours lors des appels au 15.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Rappeler aux parents l'importance de faire écouter leurs intuitions et de ne pas hésiter à insister ou à rappeler les urgences en cas de symptômes inhabituels ou intenses en début de grossesse.",
-    "Renforcer son écoute active face à l'angoisse des femmes enceintes et valider systématiquement leur ressenti physique sans jamais banaliser une douleur.",
-    "Connaître ses strictes limites non médicales en orientant immédiatement vers le 15 ou les urgences devant tout signe d'alerte grave, sans tenter d'interpréter des symptômes médicaux."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-462d6713624d",
-   "category": "soc",
-   "priority": false,
-   "title": "NÎMES La maternité de la polyclinique Grand Sud ouvre ses portes aux futurs parents le 3 décembre",
-   "source": "www.objectifsud.fr",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.objectifsud.fr/sante/nimes-la-maternite-de-la-polyclinique-grand-sud-ouvre-ses-portes-aux-futurs-parents-le-3-decembre-172711.php",
-   "summary": "La maternité de la polyclinique Grand Sud à Nîmes organise une journée portes ouvertes pour permettre aux futurs parents de découvrir les lieux et de rencontrer les équipes. Cet établissement, récemment labellisé Initiative hôpital ami des bébés, propose des ateliers, des visites et des initiations aux premiers secours du nourrisson.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Encourager les parents à participer aux visites de maternité pour se familiariser avec les lieux de naissance et poser leurs questions aux équipes.",
-    "Discuter avec les parents de leurs choix en matière de lieu de naissance en tenant compte des labels de qualité comme l'IHAB.",
-    "Rappeler aux familles que les ateliers de premiers secours et d'information proposés en structure sont d'excellents compléments à l'accompagnement global."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-7f305ea9f303",
-   "category": "soc",
-   "priority": false,
-   "title": "Dépression post-partum : au domicile, les TISF aux avant-postes d'un repérage encore défaillant",
-   "source": "Enfance & Jeunesse Infos",
-   "date": "26 novembre 2026",
-   "sortDate": "2026-11-26",
-   "url": "https://www.enfancejeunesseinfos.fr/depression-post-partum-au-domicile-les-tisf-aux-avant-postes-dun-reperage-encore-defaillant/",
-   "summary": "Le repérage de la dépression périnatale et des phobies d'impulsion reste insuffisant, laissant de nombreuses mères isolées face à leur souffrance psychique. Des professionnels rappellent lors d'un colloque l'importance d'une écoute attentive pour libérer la parole sur ces pensées violentes et involontaires qui ne traduisent aucune intention de nuire.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Soyez particulièrement attentive aux signes de détresse psychologique ou de culpabilité excessive chez les jeunes parents lors de vos visites à domicile.",
-    "Offrez un espace d'écoute bienveillant et sans jugement pour libérer la parole sur les pensées intrusives, tout en orientant rapidement vers un professionnel de santé mentale spécialisé dès que nécessaire.",
-    "Rappelez-vous que vous ne posez aucun diagnostic : votre rôle est de repérer la souffrance et de faire le lien avec le réseau médical ou psychologique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-c629733a7a0c",
-   "category": "soc",
-   "priority": false,
-   "title": "Tara Groulx et son fils répondent aux critiques sur l’allaitement à 2 ans",
-   "source": "Noovo Moi",
-   "date": "25 novembre 2026",
-   "sortDate": "2026-11-25",
-   "url": "https://www.noovomoi.ca/en-vedette/actualites-potins/article/tara-groulx-et-son-fils-repondent-aux-critiques-sur-lallaitement-a-2-ans/",
-   "summary": "Une mère partage son expérience sur l'allaitement au long cours d'un enfant de deux ans et demi malgré les critiques reçues sur les réseaux sociaux. Elle choisit de se fier aux besoins de son fils plutôt qu'aux jugements extérieurs.",
-   "auto": true,
-   "addedAt": "2026-11-26T14:52:48+00:00",
-   "pageRead": true,
-   "points": [
-    "Soutenir les mères qui font le choix de l'allaitement prolongé en valorisant leur écoute des besoins de leur enfant face aux pressions de l'entourage ou de la société.",
-    "Discuter de la charge mentale et de la conciliation entre l'allaitement et la vie quotidienne pour aider les parents à déculpabiliser dans leur organisation."
    ],
    "summaryAI": true,
    "enriched": true
