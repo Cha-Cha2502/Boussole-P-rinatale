@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:04:40+00:00",
+ "updatedAt": "2026-12-24T12:14:06+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "16 page(s) d'articles lue(s)",
-  "IA : 6 article(s) résumé(s) et commenté(s)"
+  "21 page(s) d'articles lue(s)",
+  "IA : 16 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -357,7 +357,8 @@
   "a-aa15419df08c": "2026-12-21",
   "a-f5bbf3c3a53b": "2026-12-22",
   "a-0be40e531c09": "2026-12-15",
-  "a-00e6a5234250": "2026-12-13"
+  "a-00e6a5234250": "2026-12-13",
+  "a-b5160ebf17ef": "2026-12-22"
  },
  "articles": [
   {
@@ -741,6 +742,27 @@
    "enriched": true
   },
   {
+   "id": "a-301174b1996c",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse : une étude portant sur 15 000 femmes révèle ce qu'une simple prise de sang pourrait permettre de détecter",
+   "source": "Magicmaman",
+   "date": "24 décembre 2026",
+   "sortDate": "2026-12-24",
+   "url": "https://www.magicmaman.com/grossesse-une-etude-portant-sur-15-000-femmes-revele-ce-qu-une-simple-prise-de-sang-pourrait-permettre-de-detecter,3788760.asp",
+   "summary": "Une étude menée par des chercheurs hongrois suggère qu'une simple prise de sang réalisée avant la 20e semaine de grossesse pourrait aider à repérer les femmes à risque de développer une prééclampsie. L'analyse des données de plus de 15 000 patientes montre que le volume plaquettaire moyen était plus élevé chez celles ayant présenté cette complication hypertensive. La prééclampsie, qui touche une minorité de femmes dans le monde, peut impacter gravement la santé de la mère et du fœtus.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Rappeler aux parents que le suivi médical régulier avec des examens biologiques et des échographies est essentiel pour anticiper les complications de la grossesse.",
+    "Informer sans inquiéter sur les signes de la prééclampsie tout en renvoyant systématiquement vers la sage-femme ou le médecin pour tout diagnostic ou contrôle.",
+    "Ne pas interpréter les résultats de prises de sang, ce rôle relevant exclusivement des professionnels de santé qualifiés."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-6bd1ca567129",
    "category": "sci",
    "priority": false,
@@ -749,10 +771,38 @@
    "date": "23 décembre 2026",
    "sortDate": "2026-12-23",
    "url": "https://www.lequotidiendumedecin.fr/actu-medicale/perinatalite-vers-une-politique-enfin-la-hauteur",
-   "summary": "Stable entre 2014 et 2021, la mortalité périnatale - qui prend en compte les enfants mort-nés et les décès dans les 7 premiers jours de vie - a augmenté entre 2021 et 2024, atteignant 11,2 décès pour 1 000 naissances en 2024. Tandis que la mortalité infantile (jusqu’à un an) continue d’augmenter, avec 4,08 décès pour 1 000 naissances vivantes, plaçant la France au 21ᵉ rang européen sur 27 en 2024.",
+   "summary": "Un rapport récent remis au ministère de la Santé met en lumière une hausse de la mortalité périnatale en France entre 2021 et 2024, après une période de stabilité. La mortalité infantile continue également d'augmenter, plaçant le pays parmi les moins bien classés à l'échelle européenne. Ces conclusions appellent à une prise de conscience et à des actions concrètes des autorités sanitaires pour améliorer la situation.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Accueillir avec beaucoup de bienveillance les questionnements ou les inquiétudes des parents concernant la sécurité des soins en période périnatale.",
+    "Encourager le dialogue entre les futurs parents et l'équipe médicale pour qu'ils se sentent acteurs et informés tout au long du parcours.",
+    "Garder à l'esprit les limites de son accompagnement non médical face à des enjeux de santé publique complexes, en privilégiant toujours une orientation médicale adaptée."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-65fe84349daa",
+   "category": "sci",
+   "priority": false,
+   "title": "Bébé : pourquoi l'exercice physique est bénéfique quand on allaite",
+   "source": "Pourquoi Docteur",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56636-Bebe-l-exercice-physique-benefique-allaite",
+   "summary": "Une étude menée par la Mayo Clinic montre qu'une séance d'exercice physique modéré chez les mères allaitantes augmente la concentration de vésicules extracellulaires dans le lait maternel. Ces structures microscopiques transportent des molécules clés pour l'immunité et le métabolisme du nourrisson. D'autres recherches restent nécessaires pour mesurer précisément l'impact direct de ces éléments sur la santé à long terme des bébés.",
+   "auto": true,
+   "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true,
+   "points": [
+    "Tu peux rassurer les mères sur le fait qu'une activité physique modérée est tout à fait compatible avec l'allaitement et potentiellement bénéfique.",
+    "Partage ces informations sous forme de curiosité scientifique positive pour encourager le bien-être maternel sans imposer de routine sportive.",
+    "Rappelle que l'avis d'un professionnel de santé reste indispensable pour valider la reprise du sport après l'accouchement."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-a25a1333731a",
@@ -1943,43 +1993,22 @@
    "enriched": true
   },
   {
-   "id": "a-a74ecaa345b1",
-   "category": "sci",
+   "id": "a-42057150dead",
+   "category": "pol",
    "priority": false,
-   "title": "Périnatalité : le collectif No FakeMed alerte sur la montée en puissance de \"dérives pseudothérapeutiques\"",
-   "source": "Actusoins",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.actusoins.com/perinatalite-le-collectif-no-fakemed-alerte-sur-la-montee-en-puissance-de-derives-pseudotherapeutiques.html",
-   "summary": "Un collectif d'experts de santé alerte sur la multiplication des pratiques alternatives et pseudothérapeutiques dans le domaine de la périnatalité. Les auteurs critiquent l'usage de discours culpabilisants et mettent en garde contre les manipulations physiques des nourrissons, qu'ils jugent inutiles et potentiellement dangereuses.",
+   "title": "Mont-Saint-Martin. Maternité : les accouchements ont cessé, le suivi des patientes se poursuit",
+   "source": "Le Republicain Lorrain",
+   "date": "24 décembre 2026",
+   "sortDate": "2026-12-24",
+   "url": "https://www.republicain-lorrain.fr/sante/2026/12/24/maternite-les-accouchements-ont-cesse-le-suivi-des-patientes-se-poursuit",
+   "summary": "La maternité de Mont-Saint-Martin a cessé de pratiquer les accouchements depuis le mois de décembre. Malgré cette fermeture du service obstétrique, le suivi gynécologique et périnatal continue d'être assuré sur place pour les patientes. Pour les naissances et les urgences, les futures mères doivent désormais se tourner vers l'hôpital de Thionville.",
    "auto": true,
-   "addedAt": "2026-12-06T14:16:00+00:00",
+   "addedAt": "2026-12-24T12:14:06+00:00",
    "pageRead": true,
    "points": [
-    "Soyez particulièrement vigilante à ne jamais poser de diagnostic, proposer de soins ou suggérer des manipulations sur le corps du nourrisson.",
-    "Encouragez les parents à orienter toutes leurs questions médicales ou liées aux pleurs et aux douleurs de leur bébé vers des professionnels de santé diplômés.",
-    "Valorisez une posture d'écoute bienveillante, d'information neutre et de soutien émotionnel sans céder à la tentation de proposer des solutions miracles."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-40590daff5fc",
-   "category": "sci",
-   "priority": false,
-   "title": "Les effets du \"cerveau de grossesse\" perdureraient plusieurs années après l'accouchement, révèle cette étude",
-   "source": "Magicmaman",
-   "date": "2 décembre 2026",
-   "sortDate": "2026-12-02",
-   "url": "https://www.magicmaman.com/les-effets-du-cerveau-de-grossesse-perdureraient-plusieurs-annees-apres-l-accouchement-revele-cette-etude,3788155.asp",
-   "summary": "Une étude présentée lors d'un congrès médical s'est intéressée aux modifications cérébrales survenant pendant la grossesse grâce à des IRM. Elle montre que si les plexus choroïdes retrouvent leur taille initiale après l'accouchement, certains espaces périvasculaires liés au drainage cérébral évoluent différemment et ces changements peuvent perdurer plusieurs années.",
-   "auto": true,
-   "addedAt": "2026-12-03T04:45:22+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilise ces données scientifiques pour déculpabiliser les mères qui ressentent des modifications cognitives ou de la fatigue bien après l'accouchement.",
-    "Valorise l'écoute et la validation de leur vécu psychologique et physique sur le long terme sans chercher à l'expliquer médicalement.",
-    "Garde à l'esprit que ces recherches relèvent de la neurologie et de la physiologie, des domaines qui échappent totalement à ton champ d'intervention."
+    "Aider les parents à anticiper leur trajet et leur plan de naissance en tenant compte des fermetures de maternités locales dans leur région.",
+    "Offrir un espace d'écoute pour soulager l'anxiété liée à l'éloignement des structures d'urgence et à la réorganisation des parcours de soins.",
+    "Rappeler que la doula ne se substitue pas aux structures médicales d'urgence et orienter les familles vers les bons interlocuteurs en cas de besoin."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1993,10 +2022,101 @@
    "date": "23 décembre 2026",
    "sortDate": "2026-12-23",
    "url": "https://www.radiomelodie.com/a/flash/19781-la-prefecture-de-moselle-repond-a-la-polemique-concernant-la-potentielle-fermeture-de-la-maternite-a-sarreguemines",
-   "summary": "Le 3 décembre dernier, le conseil de surveillance du CHIC Unisanté+ qui regroupe les hôpitaux de Forbach et Sarreguemines a voté en faveur d’un site d’accouchement unique à Forbach.Dans un communiqué l’ARS soutient « la...",
+   "summary": "Suite à un vote en faveur d'un regroupement des accouchements sur un site unique à Forbach, la préfecture de Moselle et l'agence régionale de santé ont apporté des précisions. L'objectif affiché de cette réorganisation hospitalière est de consolider les équipes médicales et de garantir la continuité des services sur le territoire. Cette décision s'inscrit dans un contexte de restructuration visant à éviter la mise en concurrence des établissements locaux.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Être informée des modifications de l'offre de soins locale pour informer correctement les familles sur les maternités disponibles.",
+    "Soutenir émotionnellement les parents confrontés à des changements de dernière minute dans leur lieu d'accouchement prévu.",
+    "Maintenir une posture neutre face aux décisions administratives et médicales sans émettre de jugement sur les choix de restructuration des hôpitaux."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-b3731fd6d43c",
+   "category": "pol",
+   "priority": false,
+   "title": "Les pères et les coparents bénéficieront de cinq jours supplémentaires de congé de naissance, mais ne pourront les prendre qu'à partir d'avril 2027",
+   "source": "Business AM",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://fr.businessam.be/les-peres-et-les-coparents-beneficieront-de-cinq-jours-supplementaires-de-conge-de-naissance-mais-ne-pourront-les-prendre-qua-partir-davril-2027/",
+   "summary": "Un projet de loi fédéral prévoit d'allonger le congé de naissance de cinq jours pour les pères et les coparents, applicable aux enfants nés dès 2026 mais effectif à partir d'avril 2027. Ces jours supplémentaires, indemnisés à hauteur de 82 pour cent du salaire pour les salariés, peuvent être transférés à la mère en l'absence de coparent reconnu. Cette mesure vise à favoriser l'équilibre entre la vie professionnelle et les responsabilités familiales des nouveaux parents.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents sur l'évolution de leurs droits administratifs et l'allongement futur du congé de naissance pour le coparent.",
+    "Encourager le dialogue au sein du couple sur l'implication du second parent et la répartition du temps partagé auprès du nouveau-né.",
+    "Rappeler que la doula n'intervient pas dans les démarches administratives mais peut orienter vers les textes officiels."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-22f2d1a76e4a",
+   "category": "pol",
+   "priority": false,
+   "title": "3,5 % de retraite en plus et 20 semaines de congé de naissance : voilà comment les décrets adoptés par le Parlement lors de la dernière session de la législature vont t'affecter en 2027",
+   "source": "Madrid Secreto",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://madridsecreto.co/fr/augmentation-des-retraites-et-20-semaines-de-conge-de-naissance-en-2027/",
+   "summary": "Plusieurs décrets adoptés par le Congrès modifient l'organisation familiale en portant le congé de naissance et de garde à vingt semaines pour chaque parent, avec des modalités de report possibles jusqu'aux huit ans de l'enfant. Les familles monoparentales voient quant à elles leur congé passer à trente-quatre semaines. De surcroît, le cadre réglementaire prévoit des ajustements concernant les congés pour événements familiaux graves.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Discuter avec les parents de l'impact de ces congés allongés sur leur organisation pratique dans la durée du post-partum et au-delà.",
+    "Soutenir l'importance pour le coparent de s'approprier ce temps long auprès de l'enfant et de la mère.",
+    "Maintenir une posture d'écoute neutre sans donner d'avis juridique sur l'application exacte de ces réformes."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-a81a688be911",
+   "category": "pol",
+   "priority": false,
+   "title": "Natalité : ces communes françaises misent sur les primes à la naissance",
+   "source": "Orange Actualités",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://actu.orange.fr/france/natalite-ces-communes-francaises-misent-sur-les-primes-a-la-naissance-l-express-via-6medias-CNT000002uiKcW.html",
+   "summary": "Plusieurs municipalités françaises en zone rurale mettent en place des primes à la naissance, sous forme de bons d'achat pour les commerces locaux, afin de stimuler la démographie et lutter contre la baisse de population. Ces dispositifs s'adressent aux familles domiciliées dans la commune concernée. Cette initiative locale cherche à répondre aux difficultés de maintien des services publics et des classes scolaires.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Mentionner aux parents l'existence possible d'aides locales ou municipales méconnues lors de l'arrivée d'un enfant.",
+    "Discuter de l'impact de l'environnement rural et des initiatives locales sur le lien social des jeunes familles.",
+    "Rester centré sur l'accompagnement relationnel et non sur les aspects financiers ou administratifs de ces primes."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-0edab89f1428",
+   "category": "pol",
+   "priority": false,
+   "title": "Une clinique d’allaitement spécialisée verra le jour à Sept-Îles",
+   "source": "Le Nord-Côtier",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://lenord-cotier.com/2026/12/23/une-clinique-dallaitement-verra-le-jour-a-sept-iles/",
+   "summary": "Une nouvelle clinique d'allaitement spécialisée ouvrira ses portes à Sept-Îles en avril 2027 pour offrir un accompagnement gratuit et prénatal aux mères. Cette structure permettra d'assurer un suivi complet, du début de l'allaitement jusqu'au sevrage, incluant le dépistage de complications comme les mastites ou les freins de langue restreints. Ce service viendra combler un manque local en matière de soutien spécialisé pour les jeunes familles.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Tu peux informer les parents de ta région de l'existence de telles ressources spécialisées pour les orienter en cas de difficultés complexes.",
+    "Rappelle aux futurs parents qu'il est possible de préparer son projet d'allaitement dès la grossesse grâce à un accompagnement dédié.",
+    "Garde en tête que le diagnostic des freins de langue ou des mastites relève du domaine médical ou de professionnels certifiés comme les consultantes en lactation."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-d9261e5243e2",
@@ -2027,25 +2147,18 @@
    "source": "Radio-Canada",
    "date": "22 décembre 2026",
    "sortDate": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTURCU2JncUlGbmM3YjlnQzRpclVoUGszV0NEeHRpdl9EUFFNeXVocUVIVS02ZllHUDVtSm5KRUIybl9mZDBzc0N5aHFMelFZQ1lzcm5mUVNCNEtycWRSb1FqVDAxam1jRjY5SWZUOU9BVmZkRGNwTXBqdG5sZk5MRVpMZWNZYkZxQ0tV?oc=5",
-   "summary": "",
+   "url": "http://ici.radio-canada.ca/article/info/2309058/accouchement-la-tuque-periode-fetes",
+   "summary": "En raison de la fermeture du service obstétrique local, les femmes enceintes de La Tuque doivent effectuer un trajet de 135 kilomètres pour accoucher à Shawinigan. Les autorités sanitaires prévoient les déplacements à l'avance pour sécuriser les accouchements prévus et rappellent l'importance des mesures de prévention contre les virus hivernaux. Cette situation met en lumière les défis logistiques et financiers liés à l'organisation des soins périnataux en zones éloignées.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-70f3cd640d58",
-   "category": "pol",
-   "priority": false,
-   "title": "Abidjan : accouchements clandestins, défaut d’hygiène… 11 établissements fermés",
-   "source": "Linfodrome",
-   "date": "22 décembre 2026",
-   "sortDate": "2026-12-22",
-   "url": "https://www.linfodrome.com/societe/129121-abidjan-accouchements-clandestins-defaut-d-hygiene-11-etablissements-fermes",
-   "summary": "La Police sanitaire de Côte d’Ivoire a annoncé le 21 décembre, la fermeture de 11 établissements, notamment des centres médicaux, des maternités, des structures dentaires et une boulangerie, à Abidjan, à la suite d’investigations.",
-   "auto": true,
-   "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Aborde la question de la distance et du plan de naissance avec les parents vivant en zone rurale pour anticiper les trajets vers la maternité.",
+    "Soutiens émotionnellement les familles confrontées à l'éloignement des structures de soins et au stress logistique que cela engendre.",
+    "Oriente systématiquement les parents vers les consignes sanitaires officielles sans te substituer aux recommandations des autorités de santé."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-607c6f6cb9eb",
@@ -2375,6 +2488,27 @@
     "Valoriser l'importance de la formation rigoureuse et de l'expérience pratique des soignants qui entourent les familles.",
     "Être attentive au vécu des parents vis-à-vis des compétences des équipes médicales qu'ils rencontrent, sans jamais juger ou remettre en cause les professionnels.",
     "Respecter strictement son rôle d'accompagnante non médicale et ne pas se substituer aux compétences cliniques des sages-femmes."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-c5737c0a3a0d",
+   "category": "pol",
+   "priority": false,
+   "title": "Un gynécologue-obstétricien condamné au tribunal après la mort d'un bébé à la maternité de Vitré",
+   "source": "France 3 Régions",
+   "date": "16 décembre 2026",
+   "sortDate": "2026-12-16",
+   "url": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/un-gynecologue-obstetricien-condamne-au-tribunal-apres-la-mort-d-un-bebe-a-la-maternite-de-vitre-3467198.html",
+   "summary": "Un gynécologue-obstétricien a été lourdement condamné après le décès d'un nouveau-né survenu en juillet 2022 à la suite d'un accouchement complexe instrumenté par ventouse. Le tribunal a mis en évidence le non-respect des recommandations médicales face à une situation de grossesse à risque marquée par un diabète gestationnel et un retard de croissance.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec bienveillance les inquiétudes des parents concernant la sécurité en maternité et les interventions médicales d'urgence.",
+    "Rappeler aux parents que les professionnels de santé encadrent les grossesses à risque selon des protocoles stricts de surveillance.",
+    "Maintenir fermement sa posture non médicale en évitant tout commentaire sur les choix techniques ou judiciaires liés aux actes obstétricaux."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3108,111 +3242,6 @@
    "enriched": true
   },
   {
-   "id": "a-591d2dcafa06",
-   "category": "pol",
-   "priority": false,
-   "title": "Congés de naissance : 257 jours indemnisés pour un couple de femmes, 85 au plus pour 2 pères si le second n'est pas reconnu parent",
-   "source": "JeChange",
-   "date": "7 décembre 2026",
-   "sortDate": "2026-12-07",
-   "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/conges-naissance-257-jours-couple-femmes-85-deux-peres-second-pere-non-reconnu",
-   "summary": "Les règles d'indemnisation des congés liés à l'arrivée d'un enfant varient selon la composition du couple et la reconnaissance juridique de la parentalité. Un couple de femmes peut cumuler jusqu'à 257 jours de congés indemnisés, tandis que le total est plus restreint pour deux pères si le second parent n'est pas reconnu en France.",
-   "auto": true,
-   "addedAt": "2026-12-07T16:46:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Sois attentive aux complexités juridiques et administratives que rencontrent les couples de même sexe lors de l'arrivée de leur enfant.",
-    "Tu peux informer les parents sur l'existence des différents types de congés (maternité, paternité et accueil de l'enfant, congé supplémentaire de naissance) sans pour autant donner de conseils juridiques formels.",
-    "Rappelle-toi que ton rôle est d'offrir un soutien émotionnel face à ces questionnements administratifs, tout en orientant vers les services compétents pour les démarches de filiation."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3f86e39ce1a0",
-   "category": "pol",
-   "priority": false,
-   "title": "La maternité de Sarlat n'a plus qu'un an pour trouver des médecins avant de perdre son agrément",
-   "source": "ici.fr",
-   "date": "7 décembre 2026",
-   "sortDate": "2026-12-07",
-   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/la-maternite-de-sarlat-n-a-plus-qu-un-an-pour-trouver-des-medecins-avant-de-perdre-son-agrement-9798897",
-   "summary": "La maternité de Sarlat en Dordogne risque une fermeture définitive si elle ne parvient pas à recruter une équipe complète de médecins avant l'expiration de son autorisation d'exercer fin décembre 2027. Les accouchements y sont suspendus depuis mai 2024 en raison d'un manque de praticiens, contraignant les femmes enceintes à se tourner vers d'autres structures éloignées.",
-   "auto": true,
-   "addedAt": "2026-12-07T16:46:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe-toi sur la carte des maternités locales pour orienter au mieux les parents vers les structures de soins ouvertes.",
-    "Accueille avec empathie les inquiétudes liées aux fermetures de maternités et au stress des longs trajets pour accoucher.",
-    "Rappelle toujours que l'évaluation médicale des risques de transport relève strictement des professionnels de santé habilités."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-47ec3730403f",
-   "category": "pol",
-   "priority": false,
-   "title": "Congé supplémentaire de naissance : il faut le débuter avant le 1er avril 2027",
-   "source": "Stéphane Larue News",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://stephanelarue.com/conge-supplementaire-de-naissance-il-faut-le-debuter-avant-le-1er-avril-2027/",
-   "summary": "Un congé supplémentaire de naissance a été instauré pour les enfants nés ou adoptés depuis le 1er janvier 2026, s'ajoutant aux congés de maternité, de paternité ou d'adoption. Pour les enfants nés entre janvier et juin 2026, ce congé doit impérativement débuter avant le 1er avril 2027. Il est ouvert à divers statuts professionnels sous conditions d'affiliation et offre une indemnisation journalière dégressive sur deux mois.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Partager cette information administrative avec les couples pour qu'ils puissent anticiper l'organisation de leur post-partum et l'impact financier de ce congé.",
-    "Encourager les parents à vérifier rapidement leurs droits auprès des organismes sociaux afin de respecter les dates limites de mise en place.",
-    "Accompagner les parents dans la réflexion globale sur leur équilibre familial et la reprise du travail, sans intervenir sur les démarches administratives ou légales elles-mêmes."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-14b11a35042c",
-   "category": "pol",
-   "priority": false,
-   "title": "Suspension des accouchements à la maternité de Landerneau : \"on est les oubliés\"",
-   "source": "ici.fr",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://www.ici.fr/bretagne/finistere-29/landerneau/suspension-des-accouchements-a-la-maternite-de-landerneau-on-est-les-oublies-6664840",
-   "summary": "Une mobilisation a eu lieu à Landerneau pour dénoncer la suspension temporaire des accouchements dans la maternité locale, décidée par l'Agence régionale de santé en raison d'un manque de pédiatres réanimateurs. Des familles et des soignants ont exprimé leur attachement à cette structure de proximité perçue comme un lieu bienveillant et sécurisant. Cette situation met en lumière l'inquiétude des usagers face à la fragilisation des services périnataux de proximité.",
-   "auto": true,
-   "addedAt": "2026-12-06T14:16:00+00:00",
-   "pageRead": true,
-   "points": [
-    "Prenez en compte l'anxiété que les fermetures ou suspensions de maternités locales peuvent générer chez les futures mères que vous accompagnez.",
-    "Encouragez les parents à anticiper leur plan de naissance en envisageant plusieurs options de structures d'accouchement en cas de modification des parcours.",
-    "Rappelez aux familles que votre rôle est de les soutenir émotionnellement dans ces contextes incertains, sans interférer dans les décisions médicales ou administratives."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2bc33b8933ea",
-   "category": "pol",
-   "priority": false,
-   "title": "Maternité de Landerneau : l’ARS annonce qu’« à ce jour, les conditions de sécurité ne permettent pas de reprendre » les accouchements",
-   "source": "Ouest-France",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://www.ouest-france.fr/sante/hopital/maternite-de-landerneau-des-conditions-de-securite-qui-ne-permettent-pas-de-reprendre-les-accouchements-selon-lars-b81b31a6-f00c-11f1-bc2f-c3f38f7e51a5",
-   "summary": "L'Agence régionale de santé a indiqué que la maternité de Landerneau ne peut pas rouvrir ses services d'accouchements en raison de conditions de sécurité jugées insuffisantes. Cette situation illustre les difficultés d'organisation et les fermetures temporaires ou prolongées qui touchent certaines structures de soins périnataux.",
-   "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder avec les parents l'éventualité d'un changement de lieu de naissance pour les préparer à cette éventualité logistique.",
-    "Renforcer l'écoute autour de l'anxiété que génère l'incertitude liée aux fermetures de maternités locales.",
-    "Rappeler aux familles que le choix de la structure de remplacement relève strictement de l'équipe médicale."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-136affc8c1a3",
    "category": "soc",
    "priority": false,
@@ -3221,38 +3250,80 @@
    "date": "23 décembre 2026",
    "sortDate": "2026-12-23",
    "url": "https://www.vietnam.vn/fr/momora-ra-mat-mo-hinh-cham-soc-sau-sinh-lay-cam-hung-tu-han-quoc",
-   "summary": "Momora a annoncé le lancement au Vietnam de sa marque de centres de soins post-partum haut de gamme, axée sur le développement d'un modèle d'hébergement combiné à un soutien aux soins post-partum pour les mères et les bébés, s'appuyant sur l'expérience de la Corée du Sud.",
+   "summary": "Un nouveau modèle de centres de soins post-partum haut de gamme, inspiré d'une tradition coréenne, a été lancé pour accompagner les jeunes parents. Ce dispositif propose un hébergement temporaire combinant un soutien quotidien, une aide à l'allaitement, des conseils en nutrition et un accompagnement pour les soins du nouveau-né. L'objectif principal est de permettre aux mères de se reposer et de récupérer physiquement et psychologiquement après l'accouchement.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Discuter avec les parents de l'importance cruciale du repos et du soutien logistique et émotionnel à leur retour à la domicile.",
+    "Valoriser l'écoute des besoins de la mère en post-partum et l'aider à anticiper son réseau de soutien pour les premières semaines avec bébé.",
+    "Rappeler que si des structures spécialisées existent, un accompagnement à domicile adapté peut aussi grandement contribuer au bien-être des jeunes parents sans se limiter à des solutions médicales."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
-   "id": "a-65fe84349daa",
+   "id": "a-fb5f1d05c7f2",
    "category": "soc",
    "priority": false,
-   "title": "Bébé : pourquoi l'exercice physique est bénéfique quand on allaite",
-   "source": "Pourquoi Docteur",
-   "date": "22 décembre 2026",
-   "sortDate": "2026-12-22",
-   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56636-Bebe-l-exercice-physique-benefique-allaite",
-   "summary": "Faire de l’exercice physique quand on allaite est lié à une hausse du nombre de vésicules extracellulaires, des petites structures qui transportent des molécules essentielles à l’immunité et au métabolisme du nouveau-né..",
+   "title": "L'ARS Grand Est répond à la polémique concernant la potentielle fermeture de la maternité à Sarreguemines",
+   "source": "Radio Mélodie",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.radiomelodie.com/a/flash/19781-lars-grand-est-repond-a-la-polemique-concernant-la-potentielle-fermeture-de-la-maternite-a-sarreguemines",
+   "summary": "Le conseil de surveillance de regroupement hospitalier a voté en faveur d'un site d'accouchement unique à Forbach, entraînant des réactions et une prise de position de l'ARS Grand Est. L'agence régionale de santé soutient ce projet de regroupement pour consolider les équipes médicales et garantir la continuité des soins sur le territoire. Cette décision s'inscrit dans un contexte de restructuration des établissements de santé locaux.",
    "auto": true,
-   "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Échanger avec les futurs parents sur leurs choix de lieu de naissance et l'impact potentiel des restructurations locales sur leur projet de naissance.",
+    "Accueillir l'inquiétude ou le stress des parents face aux modifications de l'offre de soins périnataux dans leur secteur.",
+    "Rappeler aux familles que la doula ne se prononce pas sur les choix stratégiques des hôpitaux mais offre un soutien émotionnel face aux incertitudes."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
-   "id": "a-b5160ebf17ef",
+   "id": "a-bb67282d572c",
    "category": "soc",
    "priority": false,
-   "title": "« Je ne vais pas la lâcher » : la mère tue son bébé, le père, médecin, reste à ses côtés et alerte sur la psychose du post-partum",
-   "source": "Ouest-France",
+   "title": "« À Noël, nous avons annoncé l'arrivée de notre deuxième bébé à toute la famille » : le témoignage de Morgann",
+   "source": "Parents.fr",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.parents.fr/etre-parent/maman/psycho-maman/a-noel-nous-avons-annonce-larrivee-de-notre-deuxieme-bebe-a-toute-la-famille-le-temoignage-de-morgann-1164049",
+   "summary": "Une jeune maman partage son expérience de l'annonce de sa deuxième grossesse à sa famille à l'occasion des fêtes de fin d'année. Elle évoque le choix de cette période, notamment motivé par les restrictions alimentaires du réveillon et la réunion de ses proches. Le couple a ainsi partagé la nouvelle avec émotion, suscitant des réactions variées et chaleureuses de la part de leur entourage.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents la question de l'annonce de la grossesse au premier trimestre et la gestion des restrictions alimentaires en société.",
+    "Accueillir la charge émotionnelle liée au regard des proches lors d'une nouvelle grossesse et l'agrandissement de la fratrie.",
+    "Ne pas juger la manière dont les parents choisissent de partager leur intimité familiale, tout en restant une ressource d'écoute bienveillante."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-70f3cd640d58",
+   "category": "soc",
+   "priority": false,
+   "title": "Abidjan : accouchements clandestins, défaut d’hygiène… 11 établissements fermés",
+   "source": "Linfodrome",
    "date": "22 décembre 2026",
    "sortDate": "2026-12-22",
-   "url": "https://www.ouest-france.fr/faits-divers/meurtres/je-ne-vais-pas-la-lacher-la-mere-tue-son-bebe-le-pere-medecin-reste-a-ses-cotes-et-alerte-sur-la-psychose-du-post-partum-937aa3c4-f4a6-11f1-af69-3079f260c458",
-   "summary": "",
+   "url": "https://www.linfodrome.com/societe/129121-abidjan-accouchements-clandestins-defaut-d-hygiene-11-etablissements-fermes",
+   "summary": "La Police sanitaire de Côte d'Ivoire a procédé à la fermeture de onze établissements non conformes à Abidjan, incluant des maternités et des structures médicales. Cette décision fait suite à des enquêtes mettant en cause le respect des règles d'hygiène et la légitimité des pratiques constatées sur place. L'opération souligne les risques liés aux structures de soins clandestines ou non sécurisées.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Encourage les parents à s'informer sur l'agrément et la sécurité des structures de santé où ils choisissent de se faire suivre.",
+    "Écoute avec bienveillance les inquiétudes des familles concernant la qualité des soins et aide-les à formuler leurs questions aux professionnels de santé.",
+    "Ne donne jamais d'avis sur la qualité sanitaire ou légale d'un établissement médical, mais incite au dialogue avec les autorités compétentes."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-22a8a55cada4",
@@ -3294,6 +3365,34 @@
    "summary": "À Nantes, l’événement « Café allaitement par l’association Ti Nao, au cœur de la naissance Clinique Jules Verne Nantes » est annoncé le samedi 6 février 2027, de…",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-275347cbda52",
+   "category": "soc",
+   "priority": false,
+   "title": "Disneyland Paris : une femme allaitant son bébé priée d'arrêter par les agents de sécurité",
+   "source": "Marie Claire",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.marieclaire.fr/societe/actu-societe/disneyland-paris-femme-allaitant-bebe-priee-arreter-agents-securite-01a26e90-3eb5-73e9-bf89-18fa71f30e35",
+   "summary": "\"lls m’ont dit que si je ne voulais pas, je devais aller ailleurs.\"",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-53b1033063b8",
+   "category": "soc",
+   "priority": false,
+   "title": "Allaitement maternel, la Côte d’Ivoire en recul de 25%",
+   "source": "7INFO.CI",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://7info.ci/index.php/article/allaitement-maternel-la-cote-divoire-en-recul-de-25",
+   "summary": "Selon les données du Conseil national pour l'alimentation et la nutrition (CONANUT), le taux d'allaitement maternel exclusif est passé de 34 % en 2021 à seulement 25,3 % en 2025, soit une baisse de près de neuf points en quatre ans.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
    "pageRead": true
   },
   {
@@ -4356,69 +4455,6 @@
     "Écoute l'anxiété des parents face à l'éloignement des structures de naissance et valide leur besoin de sécurité et de proximité.",
     "Intègre dans ton accompagnement la réalité des modifications territoriales de l'offre de soins pour aider les familles à préparer leur trajet vers la maternité.",
     "Évite de prendre parti sur les décisions politiques de fermeture tout en soutenant l'expression du vécu émotionnel des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-7a139965388e",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement maternel : lever les inquiétudes pour aider les mères à soutenir leurs bébés en toute confiance.",
-   "source": "Vietnam.vn",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://www.vietnam.vn/fr/nuoi-con-bang-sua-me-go-nhung-noi-lo-de-me-vung-vang-dong-hanh-cung-con",
-   "summary": "Un événement récent a mis en lumière les principales difficultés rencontrées par les mères lors de l'allaitement, telles que le manque de lait, les engorgements ou la fatigue psychologique. Les intervenants ont rappelé que l'allaitement dépasse le simple choix nutritionnel et nécessite un accompagnement global incluant le cercle familial.",
-   "auto": true,
-   "addedAt": "2026-11-29T14:01:26+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder ouvertement avec les parents les difficultés fréquentes de l'allaitement pour déculpabiliser les mères dès le post-partum.",
-    "Soutenir la mise en place d'un réseau autour de la famille pour entourer la jeune mère dans son projet d'allaitement.",
-    "Orienter vers des professionnels de santé qualifiés en cas de douleur persistante, d'obstruction ou de baisse importante de lactation."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-f26e3e265f04",
-   "category": "soc",
-   "priority": false,
-   "title": "Salon Éveil Périnatal",
-   "source": "Cult MTL",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://cultmtl.com/event/salon-eveil-perinatal/",
-   "summary": "Un événement grand public dédié à la périnatalité et au bien-être des familles se tient à Montréal, proposant des conférences, des ateliers et des rencontres avec des professionnels. Cette manifestation offre aux futurs parents et aux professionnels l'opportunité de découvrir des ressources locales et une approche humaine de la naissance.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Informez les parents que vous accompagnez sur les événements locaux ou virtuels dédiés au bien-être périnatal pour élargir leur réseau de soutien.",
-    "Utilisez ce type d'événement pour nouer des partenariats avec d'autres acteurs locaux de la périnatalité et enrichir vos orientations non médicales.",
-    "Rappelez que votre rôle de doula est d'offrir un espace d'écoute complémentaire aux ateliers et professionnels rencontrés lors de tels salons."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-78036fb7c5b1",
-   "category": "soc",
-   "priority": false,
-   "title": "TÉMOIGNAGE. « Une bulle, 8 h par jour, avec un bébé plus petit qu’une boîte de mouchoirs » : ils racontent le peau à peau au CHU de Brest",
-   "source": "Ouest-France",
-   "date": "27 novembre 2026",
-   "sortDate": "2026-11-27",
-   "url": "https://www.ouest-france.fr/sante/hopital/temoignage-dans-une-bulle-8-h-par-jour-avec-un-bebe-plus-petit-quune-boite-de-mouchoirs-ils-racontent-le-peau-a-peau-au-chu-de-brest-4519bb8a-e8b1-11f1-86c1-70195b4d2e52",
-   "summary": "Des parents témoignent de leur pratique quotidienne du peau à peau au CHU de Brest pour leur nouveau-né prématuré. Cet accompagnement prolongé en milieu hospitalier met en lumière le vécu émotionnel intense de la néonatalogie.",
-   "auto": true,
-   "addedAt": "2026-11-27T14:50:24+00:00",
-   "pageRead": true,
-   "points": [
-    "Soutenir la pratique du peau à peau dans le discours et valoriser ses bienfaits pour le lien d'attachement.",
-    "Accueillir avec empathie les récits de parcours néonatals difficiles et le bouleversement émotionnel des premiers jours.",
-    "Laisser l'équipe médicale encadrer les aspects techniques et sécuritaires de la prématurité à l'hôpital."
    ],
    "summaryAI": true,
    "enriched": true
