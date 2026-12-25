@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:14:06+00:00",
+ "updatedAt": "2026-12-25T11:59:53+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,11 +12,12 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
+  "Google Actualités « post-partum étude » : <unknown>:2:252: not well-formed (invalid token)"
  ],
  "journal": [
-  "21 page(s) d'articles lue(s)",
-  "IA : 16 article(s) résumé(s) et commenté(s)"
+  "11 page(s) d'articles lue(s)",
+  "IA : 6 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -358,7 +359,8 @@
   "a-f5bbf3c3a53b": "2026-12-22",
   "a-0be40e531c09": "2026-12-15",
   "a-00e6a5234250": "2026-12-13",
-  "a-b5160ebf17ef": "2026-12-22"
+  "a-b5160ebf17ef": "2026-12-22",
+  "a-646fa66ce0b1": "2026-12-18"
  },
  "articles": [
   {
@@ -800,6 +802,27 @@
     "Tu peux rassurer les mères sur le fait qu'une activité physique modérée est tout à fait compatible avec l'allaitement et potentiellement bénéfique.",
     "Partage ces informations sous forme de curiosité scientifique positive pour encourager le bien-être maternel sans imposer de routine sportive.",
     "Rappelle que l'avis d'un professionnel de santé reste indispensable pour valider la reprise du sport après l'accouchement."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-53b1033063b8",
+   "category": "sci",
+   "priority": false,
+   "title": "Allaitement maternel, la Côte d’Ivoire en recul de 25%",
+   "source": "7INFO.CI",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://7info.ci/index.php/article/allaitement-maternel-la-cote-divoire-en-recul-de-25",
+   "summary": "Les statistiques officielles en Côte d'Ivoire indiquent une baisse notable du taux d'allaitement maternel exclusif, qui recule de plusieurs points en l'espace de quatre ans selon les données sanitaires nationales.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Mesurez l'importance d'offrir une écoute attentive et personnalisée pour soutenir la confiance des mères dans leur projet d'allaitement.",
+    "Informez les parents de manière neutre sur les recommandations de santé publique en matière d'allaitement exclusif tout en respectant leur choix.",
+    "Réorientez systématiquement vers les professionnels de santé habilités en cas de difficultés physiologiques ou de doutes sur la lactation."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1972,25 +1995,18 @@
    "enriched": true
   },
   {
-   "id": "a-751af9f59762",
-   "category": "sci",
+   "id": "a-1b2be54cf071",
+   "category": "pol",
    "priority": false,
-   "title": "Aider les enfants prématurés à bien grandir",
-   "source": "| LeHavre.fr",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "http://lehavre.fr/actualites/toutes-les-actualites/aider-les-enfants-prematures-bien-grandir",
-   "summary": "La prématurité touche de nombreux nouveau-nés en France et constitue désormais un enjeu de santé publique mondialement reconnu. Le témoignage d'une mère et bénévole met en lumière la violence du parcours en milieu hypermédicalisé et la profonde solitude ressentie par les familles une fois de retour à la maison.",
+   "title": "Une douzaine de bébés pour Noël : un véritable baby-boom sous le sapin de Noël à Tarbes !",
+   "source": "NRPyrenees.fr",
+   "date": "25 décembre 2026",
+   "sortDate": "2026-12-25",
+   "url": "https://www.nrpyrenees.fr/2026/12/25/une-douzaine-de-bebes-pour-noel-un-veritable-baby-boom-sous-le-sapin-de-noel-a-tarbes-13719699.php",
+   "summary": "Une douzaine de bébés en à peine vingt-quatre heures ! Entre pleine lune et magie de Noël, la maternité de l'hôpital de Tarbes a connu une effervescence inhabituelle. Certains ont même choisi de naître à quelques...",
    "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Prends conscience de la détresse psychologique spécifique vécue par les parents d'enfants prématurés pour adapter ton écoute en post-partum.",
-    "Oriente les familles concernées vers des associations spécialisées comme SOS Préma pour briser leur isolement après la sortie de l'hôpital.",
-    "Ne pose aucun diagnostic sur le développement du bébé prématuré et renvoie systématiquement vers l'équipe médicale de suivi."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-25T11:59:53+00:00",
+   "pageRead": true
   },
   {
    "id": "a-42057150dead",
@@ -2012,6 +2028,34 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-c87153e196bd",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé de naissance trop court, congé parental mal payé : que peuvent obtenir les parents après la présidentielle 2027",
+   "source": "Hassan KOHEN",
+   "date": "24 décembre 2026",
+   "sortDate": "2026-12-24",
+   "url": "https://kohenavocats.com/conge-de-naissance-trop-court-conge-parental-mal-paye-parents-presidentielle-2027/",
+   "summary": "Congé de naissance prolongé, vingt semaines par parent, congé parental mieux payé : ce qu'un président élu en 2027 peut changer par décret ou par la loi, pour quels enfants, et les délais à ne pas manquer avant le vote.",
+   "auto": true,
+   "addedAt": "2026-12-25T11:59:53+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-015d7f612526",
+   "category": "pol",
+   "priority": false,
+   "title": "Mont-Saint-Martin : le Groupe SOS Santé réorganise sa maternité",
+   "source": "La Gazette France",
+   "date": "24 décembre 2026",
+   "sortDate": "2026-12-24",
+   "url": "https://www.lagazettefrance.fr/article/mont-saint-martin-le-groupe-sos-sante-reorganise-sa-maternite",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-25T11:59:53+00:00",
+   "pageRead": true
   },
   {
    "id": "a-af66f8c804d2",
@@ -2156,6 +2200,27 @@
     "Aborde la question de la distance et du plan de naissance avec les parents vivant en zone rurale pour anticiper les trajets vers la maternité.",
     "Soutiens émotionnellement les familles confrontées à l'éloignement des structures de soins et au stress logistique que cela engendre.",
     "Oriente systématiquement les parents vers les consignes sanitaires officielles sans te substituer aux recommandations des autorités de santé."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-275347cbda52",
+   "category": "pol",
+   "priority": false,
+   "title": "Disneyland Paris : une femme allaitant son bébé priée d'arrêter par les agents de sécurité",
+   "source": "Marie Claire",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.marieclaire.fr/societe/actu-societe/disneyland-paris-femme-allaitant-bebe-priee-arreter-agents-securite-01a26e90-3eb5-73e9-bf89-18fa71f30e35",
+   "summary": "Une mère nourrissant son bébé de deux mois sur un banc à Disneyland Paris a été sommée d'arrêter par des agents de sécurité, suscitant l'indignation publique et politique. Cet incident met en lumière le débat législatif en cours sur la création d'un délit d'entrave à l'allègement dans l'espace public.",
+   "auto": true,
+   "addedAt": "2026-12-24T12:14:06+00:00",
+   "pageRead": true,
+   "points": [
+    "Soutenez la confiance des mères dans leur droit d'allaiter où elles le souhaitent, y compris dans l'espace public.",
+    "Discutez avec les parents de leurs appréhensions concernant l'allaitement en extérieur et renforcez leur sentiment de légitimité.",
+    "Restez centrée sur le soutien émotionnel et informatif sans vous substituer au débat juridique ou législatif."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3159,87 +3224,32 @@
    "enriched": true
   },
   {
-   "id": "a-d01bb99677bf",
-   "category": "pol",
+   "id": "a-53759a345bdc",
+   "category": "soc",
    "priority": false,
-   "title": "Patrick Leclerc - QAG - Fermeture de la maternité de Landerneau",
-   "source": "www.independants-senat.fr",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.independants-senat.fr/post/patrick-leclerc-qag-fermeture-de-la-maternit%C3%A9-de-landerneau",
-   "summary": "Une question au gouvernement aborde la fermeture temporaire de la maternité de Landerneau en raison d'une pénurie de pédiatres, s'inscrivant dans une tendance globale de réduction du nombre de structures obstétricales en France depuis plusieurs années. Les élus et les professionnels alertent sur l'impact de ces fermetures en cascade sur l'accès aux soins dans les territoires et sur l'inquiétude grandissante des femmes enceintes. La sécurité des naissances et l'angoisse d'un accouchement imprévu en trajet sont au cœur des préoccupations soulevées.",
+   "title": "Élisa, en plein travail pour son premier accouchement le jour de Noël",
+   "source": "aufeminin.com",
+   "date": "25 décembre 2026",
+   "sortDate": "2026-12-25",
+   "url": "https://www.aufeminin.com/maman/elisa-plein-travail-pour-premier-accouchement-jour-noel-entre-contractions-on-coupait-le-foie-gras-on-ouvrait-les-huitres-2874565.html",
+   "summary": "En plein travail le jour de Noël pour son premier accouchement, Élisa raconte ce réveillon pas comme les autres.",
    "auto": true,
-   "addedAt": "2026-12-12T20:31:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Entendre et valider l'anxiété des parents face à la raréfaction des structures de soins et à l'éloignement des lieux de naissance.",
-    "Discuter avec les couples de leur plan de naissance en intégrant l'éventualité d'un temps de trajet plus long vers la maternité.",
-    "Maintenir une stricte neutralité sur les choix de politique de santé tout en soutenant émotionnellement les parents face aux incertitudes du parcours de soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-25T11:59:53+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-42d92bb7e96b",
-   "category": "pol",
+   "id": "a-5724863f49bf",
+   "category": "soc",
    "priority": false,
-   "title": "Congé supplémentaire de naissance : les garanties de l'article 14 du RIN pour les collaborateurs libéraux",
-   "source": "Conseil national des barreaux - CNB",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://cnb.avocat.fr/actualite/conge-supplementaire-de-naissance-les-garanties-de-l-article-14-du-rin-pour-les-collaborateurs-liberaux",
-   "summary": "Le Conseil national des barreaux a approuvé une décision normative relative au congé supplémentaire de naissance pour les collaborateurs libéraux. Cette mesure complète le règlement intérieur en encadrant la suspension du contrat, le maintien partiel de la rétrocession d'honoraires et la protection contre la rupture.",
+   "title": "Témoignages: elles ont subi des violences gynécologiques pendant leur accouchement",
+   "source": "Femmes d'Aujourd'hui",
+   "date": "24 décembre 2026",
+   "sortDate": "2026-12-24",
+   "url": "https://www.femmesdaujourdhui.be/bien-etre/sante-forme/temoignages-elles-ont-subi-des-violences-gynecologiques-pendant-leur-accouchement/",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les parents exerçant sous statut libéral sur l'évolution de leurs droits liés à l'arrivée d'un enfant pour les aider dans leur organisation pratique.",
-    "Reconnaître la charge mentale et l'incertitude financière que peuvent traverser les travailleurs indépendants lors d'une naissance."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-d9437289b7a1",
-   "category": "pol",
-   "priority": false,
-   "title": "Maternité de Sarlat : le député, le maire et le président de comcom écrivent à la ministre pour éviter toute fermeture",
-   "source": "ici.fr",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/le-depute-sebastien-peytavie-interpelle-le-gouvernement-sur-le-risque-de-ne-plus-jamais-pouvoir-accoucher-a-sarlat-4518352",
-   "summary": "Plusieurs élus locaux ont interpellé la ministre de la Santé pour éviter la fermeture définitive d'une maternité menacée par un manque de recrutement médical d'ici fin 2027. Ils soulignent l'importance de ce service pour le territoire, l'accompagnement périmédical existant et les risques sécuritaires liés à l'éloignement géographique des structures de soins. Le maintien de cette structure dépend de seuils d'activité et de la présence de professionnels en nombre suffisant.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Discutez avec les parents de leur projet de naissance et des options logistiques en tenant compte de l'éloignement géographique des structures médicales.",
-    "Soutenez l'expression des craintes des futurs parents face aux incertitudes concernant les fermetures de services de maternité locaux.",
-    "Restez neutre sur le plan politique tout en informant les familles sur les ressources d'accompagnement non médical disponibles sur leur territoire."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3dca7ba3c849",
-   "category": "pol",
-   "priority": false,
-   "title": "Maternité de Sarlat : plusieurs élus de Dordogne écrivent à la ministre pour éviter toute fermeture",
-   "source": "ici.fr",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/sarlat-la-caneda/le-depute-sebastien-peytavie-interpelle-le-gouvernement-sur-le-risque-de-ne-plus-jamais-pouvoir-accoucher-a-sarlat-4518352",
-   "summary": "Des élus locaux et nationaux se mobilisent pour alerter la ministre de la Santé sur le risque de fermeture de la maternité de Sarlat, faute de recrutement de médecins. Ils soulignent l'éloignement géographique des autres structures et les risques accrus liés aux naissances imprévues sur la route.",
-   "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter avec les parents de la distance séparant leur domicile de la maternité choisie afin d'anticiper le trajet le jour de l'accouchement.",
-    "Accueillir les inquiétudes légitimes des futurs parents face aux fermetures de structures et aux déserts médicaux en valorisant l'écoute émotionnelle.",
-    "Ne pas se prononcer sur les décisions politiques ou la gestion des structures de soins, qui relèvent strictement du domaine institutionnel."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-25T11:59:53+00:00",
+   "pageRead": true
   },
   {
    "id": "a-136affc8c1a3",
@@ -3334,10 +3344,17 @@
    "date": "22 décembre 2026",
    "sortDate": "2026-12-22",
    "url": "https://www.lamontagne.fr/moulins-03000/faits-divers/une-epouse-terrorisee-a-moulins-violences-conjugales-et-consequences-dramatiques-apres-un-accouchement_15114966/",
-   "summary": "Un homme a été condamné à huit mois de prison avec sursis probatoire pendant deux ans par le tribunal de Moulins notamment pour violences envers sa conjointe. Son attitude contrôlante avait conduit à retarder des soins à l’hôpital après l’accouchement. Ça a failli très mal finir.",
+   "summary": "Une jeune femme enceinte a subi des violences conjugales de la part de son conjoint, aggravées par l'isolement et la barrière de la langue. Son attitude contrôlante a retardé sa prise en charge médicale après l'accouchement, alors qu'elle présentait des complications graves et de nombreux hématomes.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Restez particulièrement vigilante aux signes d'emprise, d'isolement ou de contrôle exercé par le conjoint lors des entretiens prénataux.",
+    "Connaître les ressources d'écoute et d'orientation spécialisées pour orienter en toute sécurité une parente victime de violences.",
+    "Ne posez aucun diagnostic médical face à des symptômes physiques post-nataux graves et encouragez toujours un recours immédiat aux urgences ou au corps médical."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-3d6a4a55ba93",
@@ -3348,10 +3365,17 @@
    "date": "22 décembre 2026",
    "sortDate": "2026-12-22",
    "url": "https://unidivers.fr/event/cafe-allaitement-par-lassociation-ti-nao-au-coeur-de-la-naissance-clinique-jules-verne-nantes-2027-02-06t1000000100/",
-   "summary": "À Nantes, l’événement « Café allaitement par l’association Ti Nao, au cœur de la naissance, Clinique Jules Verne, Nantes » est annoncé le samedi 6 février 2027.…",
+   "summary": "Un café allaitement gratuit est organisé par une association au sein d'une clinique nantaise pour permettre aux futurs et jeunes parents de partager leurs questions. Cet événement d'une durée d'une heure trente est coanimé par une sage-femme et une usagère.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Orientez les parents vers ces groupes de parole locaux pour briser l'isolement et favoriser le partage d'expériences entre pairs.",
+    "Valorisez la complémentarité entre le soutien informel des associations et l'expertise médicale des professionnels présents.",
+    "Rappelez aux parents que les questions médicales complexes sur l'allaitement doivent être abordées avec la sage-femme ou le médecin référent."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-ab928ce94e94",
@@ -3362,38 +3386,17 @@
    "date": "22 décembre 2026",
    "sortDate": "2026-12-22",
    "url": "https://unidivers.fr/event/cafe-allaitement-par-lassociation-ti-nao-au-coeur-de-la-naissance-clinique-jules-verne-nantes-2027-02-06/",
-   "summary": "À Nantes, l’événement « Café allaitement par l’association Ti Nao, au cœur de la naissance Clinique Jules Verne Nantes » est annoncé le samedi 6 février 2027, de…",
+   "summary": "Une association locale propose un temps d'échange gratuit autour de l'allaitement maternel dans une clinique nantaise. Cette rencontre s'adresse aux futurs parents et jeunes parents, encadrée par une sage-femme et un membre associatif.",
    "auto": true,
    "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-275347cbda52",
-   "category": "soc",
-   "priority": false,
-   "title": "Disneyland Paris : une femme allaitant son bébé priée d'arrêter par les agents de sécurité",
-   "source": "Marie Claire",
-   "date": "22 décembre 2026",
-   "sortDate": "2026-12-22",
-   "url": "https://www.marieclaire.fr/societe/actu-societe/disneyland-paris-femme-allaitant-bebe-priee-arreter-agents-securite-01a26e90-3eb5-73e9-bf89-18fa71f30e35",
-   "summary": "\"lls m’ont dit que si je ne voulais pas, je devais aller ailleurs.\"",
-   "auto": true,
-   "addedAt": "2026-12-24T12:14:06+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-53b1033063b8",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement maternel, la Côte d’Ivoire en recul de 25%",
-   "source": "7INFO.CI",
-   "date": "22 décembre 2026",
-   "sortDate": "2026-12-22",
-   "url": "https://7info.ci/index.php/article/allaitement-maternel-la-cote-divoire-en-recul-de-25",
-   "summary": "Selon les données du Conseil national pour l'alimentation et la nutrition (CONANUT), le taux d'allaitement maternel exclusif est passé de 34 % en 2021 à seulement 25,3 % en 2025, soit une baisse de près de neuf points en quatre ans.",
-   "auto": true,
-   "addedAt": "2026-12-24T12:14:06+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Informez les familles de l'existence d'espaces de soutien communautaire pour les rassurer dans leurs choix d'allaitement.",
+    "Utilisez ces initiatives locales pour encourager les parents à exprimer leurs doutes en toute bienveillance.",
+    "Laissez la gestion des aspects techniques et cliniques de l'allaitement aux sages-femmes et professionnels de santé."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-110a6d6b3d98",
