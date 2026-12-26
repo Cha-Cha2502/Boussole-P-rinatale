@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:59:53+00:00",
+ "updatedAt": "2026-12-26T11:31:13+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -13,11 +13,12 @@
  ],
  "errors": [
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
-  "Google Actualités « post-partum étude » : <unknown>:2:252: not well-formed (invalid token)"
+  "Google Actualités « \"santé périnatale\" OR périnatalité » : <unknown>:2:252: not well-formed (invalid token)",
+  "Google Actualités « sages-femmes ministère OR loi OR réforme » : <unknown>:2:252: not well-formed (invalid token)"
  ],
  "journal": [
-  "11 page(s) d'articles lue(s)",
-  "IA : 6 article(s) résumé(s) et commenté(s)"
+  "12 page(s) d'articles lue(s)",
+  "IA : 12 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -360,7 +361,12 @@
   "a-0be40e531c09": "2026-12-15",
   "a-00e6a5234250": "2026-12-13",
   "a-b5160ebf17ef": "2026-12-22",
-  "a-646fa66ce0b1": "2026-12-18"
+  "a-646fa66ce0b1": "2026-12-18",
+  "a-1b2be54cf071": "2026-12-25",
+  "a-5f78ebad594c": "2026-12-25",
+  "a-015d7f612526": "2026-12-24",
+  "a-5724863f49bf": "2026-12-24",
+  "a-d5efa614fa17": "2026-12-22"
  },
  "articles": [
   {
@@ -744,6 +750,27 @@
    "enriched": true
   },
   {
+   "id": "a-f8e7fc64f64c",
+   "category": "sci",
+   "priority": false,
+   "title": "Grossesse : le recours aux antidépresseurs en hausse, selon une étude",
+   "source": "Parents.fr",
+   "date": "25 décembre 2026",
+   "sortDate": "2026-12-25",
+   "url": "https://www.parents.fr/actualites/etre-parent/la-prise-dantidepresseurs-augmente-fortement-chez-les-jeunes-femmes-enceintes-revele-une-etude-francaise-1164222",
+   "summary": "Une vaste étude menée sur plusieurs millions de grossesses en France met en évidence une augmentation globale du recours aux médicaments psychotropes depuis 2019. Si les anxiolytiques restent les plus fréquents, la hausse la plus rapide concerne la prescription d'antidépresseurs chez les futures mamans de moins de 25 ans.",
+   "auto": true,
+   "addedAt": "2026-12-26T11:31:13+00:00",
+   "pageRead": true,
+   "points": [
+    "Sensibiliser à la prévalence de la souffrance psychique pendant la grossesse, particulièrement chez les jeunes femmes, pour briser le tabou autour de la santé mentale prénatale.",
+    "Accueillir la parole des femmes enceintes sur leurs difficultés émotionnelles en leur offrant une écoute bienveillante et soutenante.",
+    "Ne jamais émettre d'avis sur les traitements médicamenteux ni influencer les choix thérapeutiques, qui relèvent strictement du parcours de soin médical."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-301174b1996c",
    "category": "sci",
    "priority": false,
@@ -781,6 +808,27 @@
     "Accueillir avec beaucoup de bienveillance les questionnements ou les inquiétudes des parents concernant la sécurité des soins en période périnatale.",
     "Encourager le dialogue entre les futurs parents et l'équipe médicale pour qu'ils se sentent acteurs et informés tout au long du parcours.",
     "Garder à l'esprit les limites de son accompagnement non médical face à des enjeux de santé publique complexes, en privilégiant toujours une orientation médicale adaptée."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-d047dc753029",
+   "category": "sci",
+   "priority": false,
+   "title": "Accouchement et yeux : dans quels cas la rétine doit être évaluée",
+   "source": "Magicmaman",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.magicmaman.com/peut-on-abimer-ses-yeux-lorsqu-on-pousse-trop-fort-lors-de-l-accouchement,3788752.asp",
+   "summary": "L'effort de poussée lors de l'accouchement, notamment via la manœuvre de Valsalva, provoque des variations de pression qui peuvent toucher les yeux. Les expertes rappellent que la forte myopie nécessite une consultation ophtalmologique préalable, bien qu'elle ne constitue pas une contre-indication à l'accouchement par voie basse.",
+   "auto": true,
+   "addedAt": "2026-12-26T11:31:13+00:00",
+   "pageRead": true,
+   "points": [
+    "Inviter les parents à aborder le sujet de la vision et de la myopie avec leur équipe médicale pour anticiper les examens nécessaires.",
+    "Rassurer les futures mères fortement myopes sur le fait que la voie basse reste généralement envisageable sans risque accru de décollement de rétine.",
+    "Se rappeler que les questions liées aux pressions corporelles relèvent strictement du suivi médical et orienter vers les professionnels de santé adéquats."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1953,60 +2001,25 @@
    "enriched": true
   },
   {
-   "id": "a-5a41587e3f9e",
-   "category": "sci",
-   "priority": false,
-   "title": "Face à Ebola, les sages-femmes veillent à ce que les soins maternels ne soient pas interrompus dans les Centres de Traitement d’Ebola",
-   "source": "unfpa drc",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://drc.unfpa.org/fr/news/face-%C3%A0-ebola-les-sages-femmes-veillent-%C3%A0-ce-que-les-soins-maternels-ne-soient-pas-interrompus",
-   "summary": "Face à l'épidémie d'Ebola, des maternités et des sages-femmes ont été intégrées au sein des centres de traitement afin de garantir la continuité des soins obstétricaux pour les femmes enceintes. Cette organisation permet de répondre simultanément aux urgences infectieuses et aux complications liées à la grossesse.",
-   "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Saluer le rôle crucial des sages-femmes dans la prise en charge globale et la sécurité des femmes enceintes en situation de crise sanitaire.",
-    "Observer la manière dont les soins maternels s'organisent en milieu médicalisé pour mieux expliquer aux parents la complémentarité des rôles.",
-    "Laisser l'entière responsabilité des actes cliniques et des protocoles d'urgence au personnel médical présent sur place."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-b74750fb70d3",
-   "category": "sci",
-   "priority": false,
-   "title": "Enceinte et alcool : \"pendant la grossesse, il n'y a pas de petit verre\", voici les risques pour le fœtus",
-   "source": "Journal des Femmes",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.journaldesfemmes.fr/maman/guide-grossesse/1132555-grossesse-alcool-syndrome-alcoolisation-foetale/",
-   "summary": "Santé publique France et le ministère de la Santé rappellent la règle du zéro alcool pendant la grossesse, soulignant qu'aucun seuil de consommation n'est sans danger pour le fœtus. L'alcool traverse le placenta et constitue la première cause évitable de handicap mental d'origine non génétique chez l'enfant. Les troubles causés, incluant le syndrome d'alcoolisation fœtale, entraînent des atteintes irréversibles.",
-   "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Transmets l'information officielle sur l'absence de risque zéro avec l'alcool de manière bienveillante et sans culpabilisation.",
-    "Soutiens les parents dans l'adoption d'un mode de vie protecteur pour le fœtus tout au long de la grossesse.",
-    "oriente vers le corps médical ou des structures spécialisées en cas de difficulté avec l'addiction à l'alcool."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1b2be54cf071",
+   "id": "a-c241275fa995",
    "category": "pol",
    "priority": false,
-   "title": "Une douzaine de bébés pour Noël : un véritable baby-boom sous le sapin de Noël à Tarbes !",
-   "source": "NRPyrenees.fr",
-   "date": "25 décembre 2026",
-   "sortDate": "2026-12-25",
-   "url": "https://www.nrpyrenees.fr/2026/12/25/une-douzaine-de-bebes-pour-noel-un-veritable-baby-boom-sous-le-sapin-de-noel-a-tarbes-13719699.php",
-   "summary": "Une douzaine de bébés en à peine vingt-quatre heures ! Entre pleine lune et magie de Noël, la maternité de l'hôpital de Tarbes a connu une effervescence inhabituelle. Certains ont même choisi de naître à quelques...",
+   "title": "Congé supplémentaire de naissance : ces professions jusqu'ici oubliées vont pouvoir bénéficier de deux mois de congés",
+   "source": "Actu.fr",
+   "date": "26 décembre 2026",
+   "sortDate": "2026-12-26",
+   "url": "https://actu.fr/societe/conge-supplementaire-de-naissance-ces-professions-jusqu-ici-oubliees-vont-pouvoir-beneficier-de-deux-mois-de-conges_65211266.html",
+   "summary": "Une évolution législative récente étend le congé supplémentaire de naissance indemnisé à de nouvelles catégories de professionnels, notamment certains travailleurs en libéral. Ce congé d'une durée d'un à deux mois peut être fractionné et doit être pris dans les neuf mois suivant l'arrivée de l'enfant. La mesure bénéficie d'une rétroactivité pour les enfants nés ou adoptés à compter du 1er janvier 2026.",
    "auto": true,
-   "addedAt": "2026-12-25T11:59:53+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-26T11:31:13+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les parents indépendants ou en libéral qu'ils peuvent potentiellement prétendre à ce congé pour mieux anticiper leur organisation post-natale.",
+    "Encourager le couple à se renseigner auprès de leur organisme de sécurité sociale pour vérifier leur éligibilité et connaître les démarches administratives.",
+    "Rappeler que la doula n'a pas de rôle juridique ou administratif, mais peut orienter les familles vers les bons interlocuteurs pour leurs droits sociaux."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-42057150dead",
@@ -2038,24 +2051,17 @@
    "date": "24 décembre 2026",
    "sortDate": "2026-12-24",
    "url": "https://kohenavocats.com/conge-de-naissance-trop-court-conge-parental-mal-paye-parents-presidentielle-2027/",
-   "summary": "Congé de naissance prolongé, vingt semaines par parent, congé parental mieux payé : ce qu'un président élu en 2027 peut changer par décret ou par la loi, pour quels enfants, et les délais à ne pas manquer avant le vote.",
+   "summary": "Les règles et les montants concernant les congés de naissance et le congé parental font l'objet de débats et de promesses politiques en vue de l'échéance présidentielle de 2027. L'application de ces éventuelles réformes dépend traditionnellement de textes législatifs ou réglementaires et de la date de naissance de l'enfant. Les parents s'interrogent régulièrement sur l'évolution de leurs droits et de leur indemnisation financière.",
    "auto": true,
    "addedAt": "2026-12-25T11:59:53+00:00",
-   "pageRead": true
-  },
-  {
-   "id": "a-015d7f612526",
-   "category": "pol",
-   "priority": false,
-   "title": "Mont-Saint-Martin : le Groupe SOS Santé réorganise sa maternité",
-   "source": "La Gazette France",
-   "date": "24 décembre 2026",
-   "sortDate": "2026-12-24",
-   "url": "https://www.lagazettefrance.fr/article/mont-saint-martin-le-groupe-sos-sante-reorganise-sa-maternite",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-25T11:59:53+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Restez informée des évolutions législatives pour orienter les parents vers les interlocuteurs administratifs ou juridiques compétents.",
+    "Aidez les parents à exprimer leurs inquiétudes pratiques et financières face à la fin prochaine de leur congé, sans vous substituer à un conseiller juridique.",
+    "Rappelez que votre rôle est de soutenir l'organisation pratique du retour à la maison et l'accompagnement émotionnel dans cette transition."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-af66f8c804d2",
@@ -3224,6 +3230,27 @@
    "enriched": true
   },
   {
+   "id": "a-a88f2357b06e",
+   "category": "soc",
+   "priority": false,
+   "title": "Dépression post-partum ou burn-out parental, indemnités refusées, licenciement ou garde menacée : contester et protéger ses droits",
+   "source": "Hassan KOHEN",
+   "date": "26 décembre 2026",
+   "sortDate": "2026-12-26",
+   "url": "https://kohenavocats.com/depression-post-partum-burn-out-parental-indemnites-refusees-licenciement-garde-contester/",
+   "summary": "La dépression du post-partum et le burn-out parental touchent un nombre important de parents, entraînant parfois des difficultés administratives, professionnelles ou familiales. Face aux refus d'indemnisation ou aux conflits de garde, l'obtention de certificats médicaux précis et datés s'avère déterminante pour faire valoir ses droits. En cas de détresse aiguë ou d'idées suicidaires, il est impératif de solliciter immédiatement des professionnels de santé ou les urgences.",
+   "auto": true,
+   "addedAt": "2026-12-26T11:31:13+00:00",
+   "pageRead": true,
+   "points": [
+    "Offrir un espace d'écoute inconditionnel et sans jugement pour repérer les signes d'épuisement ou de détresse psychologique chez les jeunes parents.",
+    "Accompagner la parentalité en valorisant le droit à la vulnérabilité tout en orientant systématiquement vers des professionnels de santé qualifiés dès que la souffrance s'installe.",
+    "Garder strictement à l'esprit que la doula ne pose aucun diagnostic médical et ne se substitue pas aux professionnels du droit ou de la santé en cas de litige familial."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-53759a345bdc",
    "category": "soc",
    "priority": false,
@@ -3232,24 +3259,38 @@
    "date": "25 décembre 2026",
    "sortDate": "2026-12-25",
    "url": "https://www.aufeminin.com/maman/elisa-plein-travail-pour-premier-accouchement-jour-noel-entre-contractions-on-coupait-le-foie-gras-on-ouvrait-les-huitres-2874565.html",
-   "summary": "En plein travail le jour de Noël pour son premier accouchement, Élisa raconte ce réveillon pas comme les autres.",
+   "summary": "Une jeune femme partage son expérience de premier accouchement ayant débuté le jour même du réveillon de Noël. Entre les premières contractions ressenties dès le matin et les préparatifs du repas familial, la future maman a tardé à identifier le début du travail avant de faire appel à la maternité.",
    "auto": true,
    "addedAt": "2026-12-25T11:59:53+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Aider les parents à identifier les premiers signes du travail et à normaliser le fait qu'il est parfois difficile de savoir quand partir à la maternité.",
+    "Discuter avec les futurs parents de la gestion du stress et des imprévus logistiques lors du déclenchement du travail.",
+    "Rappeler que l'évaluation médicale de l'ouverture du col et du suivi du travail relève exclusivement de l'équipe soignante de la maternité."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
-   "id": "a-5724863f49bf",
+   "id": "a-c92ca6eddebf",
    "category": "soc",
    "priority": false,
-   "title": "Témoignages: elles ont subi des violences gynécologiques pendant leur accouchement",
-   "source": "Femmes d'Aujourd'hui",
-   "date": "24 décembre 2026",
-   "sortDate": "2026-12-24",
-   "url": "https://www.femmesdaujourdhui.be/bien-etre/sante-forme/temoignages-elles-ont-subi-des-violences-gynecologiques-pendant-leur-accouchement/",
-   "summary": "",
+   "title": "Allaitement maternelle et nutrition infantile : Le poids des croyances et des pressions familiales",
+   "source": "Seneweb",
+   "date": "25 décembre 2026",
+   "sortDate": "2026-12-25",
+   "url": "https://www.seneweb.com/fr/news/Sante/allaitement-maternelle-et-nutrition-infantile-le-poids-des-croyances-et-des-pressions-familiales_n_999007408.html",
+   "summary": "Une étude menée au Sénégal met en lumière les difficultés et les freins qui pèsent sur l'allaitement maternel exclusif et la nutrition infantile. Entre croyances socioculturelles, pressions familiales et contraintes économiques, les taux d'allaitement exclusif connaissent une baisse marquée malgré les recommandations sanitaires.",
    "auto": true,
-   "addedAt": "2026-12-25T11:59:53+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-26T11:31:13+00:00",
+   "pageRead": true,
+   "points": [
+    "Offrez un espace d'écoute bienveillant pour permettre aux parents d'exprimer les pressions familiales ou culturelles qu'ils subissent autour de l'alimentation de leur bébé.",
+    "Valorisez l'information claire et accessible sur les besoins physiologiques du nourrisson pour les aider à faire leurs propres choix.",
+    "Rappelez que vous soutenez leur démarche sans jamais juger les difficultés rencontrées, tout en orientant vers des professionnels de santé en cas de besoin nutritionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-136affc8c1a3",
@@ -4437,27 +4478,6 @@
     "Validez l'importance de l'entourage et de la présence du co-parent, dont l'exclusion passée a pu traumatiser les familles.",
     "Offrez un espace d'écoute bienveillant pour libérer la parole sur le vécu émotionnel du séjour en maternité, souvent marqué par la solitude autrefois.",
     "Ne portez aucun jugement sur les pratiques médicales d'une autre époque mais accueillez la charge émotionnelle des récits du passé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-8bfda04c8b8e",
-   "category": "soc",
-   "priority": false,
-   "title": "\"On dégrade les services publics partout\" : près de 500 manifestants à Ancenis pour défendre la maternité menacée de fermeture",
-   "source": "France 3 Régions",
-   "date": "28 novembre 2026",
-   "sortDate": "2026-11-28",
-   "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/on-degrade-les-services-publics-partout-pres-de-500-manifestants-a-ancenis-pour-defendre-la-maternite-menacee-de-fermeture-3457625.html",
-   "summary": "Environ 500 personnes se sont mobilisées pour protester contre la menace de fermeture de la maternité du Centre hospitalier d'Erdre-et-Loire à Ancenis. Les usagers et les soignants soulignent l'importance de préserver une structure de proximité pour garantir un suivi de qualité et un post-partum serein.",
-   "auto": true,
-   "addedAt": "2026-11-28T13:59:10+00:00",
-   "pageRead": true,
-   "points": [
-    "Écoute l'anxiété des parents face à l'éloignement des structures de naissance et valide leur besoin de sécurité et de proximité.",
-    "Intègre dans ton accompagnement la réalité des modifications territoriales de l'offre de soins pour aider les familles à préparer leur trajet vers la maternité.",
-    "Évite de prendre parti sur les décisions politiques de fermeture tout en soutenant l'expression du vécu émotionnel des parents."
    ],
    "summaryAI": true,
    "enriched": true
