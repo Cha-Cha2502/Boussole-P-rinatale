@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:31:13+00:00",
+ "updatedAt": "2026-12-27T11:39:31+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,13 +12,11 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error",
-  "Google Actualités « \"santé périnatale\" OR périnatalité » : <unknown>:2:252: not well-formed (invalid token)",
-  "Google Actualités « sages-femmes ministère OR loi OR réforme » : <unknown>:2:252: not well-formed (invalid token)"
+  "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "12 page(s) d'articles lue(s)",
-  "IA : 12 article(s) résumé(s) et commenté(s)"
+  "6 page(s) d'articles lue(s)",
+  "IA : 6 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -366,7 +364,8 @@
   "a-5f78ebad594c": "2026-12-25",
   "a-015d7f612526": "2026-12-24",
   "a-5724863f49bf": "2026-12-24",
-  "a-d5efa614fa17": "2026-12-22"
+  "a-d5efa614fa17": "2026-12-22",
+  "a-3a8488d8a03c": "2026-12-26"
  },
  "articles": [
   {
@@ -871,6 +870,27 @@
     "Mesurez l'importance d'offrir une écoute attentive et personnalisée pour soutenir la confiance des mères dans leur projet d'allaitement.",
     "Informez les parents de manière neutre sur les recommandations de santé publique en matière d'allaitement exclusif tout en respectant leur choix.",
     "Réorientez systématiquement vers les professionnels de santé habilités en cas de difficultés physiologiques ou de doutes sur la lactation."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-22bdd491129e",
+   "category": "sci",
+   "priority": false,
+   "title": "Mort subite du nourrisson : pourquoi les consignes de couchage ne suffisent pas toujours",
+   "source": "Doctissimo",
+   "date": "22 décembre 2026",
+   "sortDate": "2026-12-22",
+   "url": "https://www.doctissimo.fr/sante/news-sante/mort-subite-du-nourrisson-pourquoi-les-consignes-de-couchage-ne-suffisent-pas-toujours-838974.htm",
+   "summary": "Une étude américaine met en lumière le décalage entre les consignes de couchage sécurisé et la réalité des nuits d'épuisement parental. Les recommandations officielles rappellent qu'un nourrisson doit dormir sur le dos, dans son propre lit ferme et sans aucun objet mou, les canapés et lits d'adultes étant proscrits. L'étude souligne l'importance d'observer les conditions réelles de sommeil pour mieux comprendre les risques liés à la mort inattendue du nourrisson.",
+   "auto": true,
+   "addedAt": "2026-12-27T11:39:31+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborde la question de la fatigue nocturne avec empathie pour permettre aux parents de parler de leurs difficultés sans crainte d'être jugés.",
+    "Rappelle les règles de prévention du couchage sécurisé de manière bienveillante tout en entendant la réalité de l'épuisement des premiers mois.",
+    "Ne pose aucun diagnostic ni certitude médicale, et oriente toujours les parents vers les professionnels de santé pour toute question liée à la sécurité du sommeil."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1981,21 +2001,22 @@
    "enriched": true
   },
   {
-   "id": "a-9932d33ddccc",
-   "category": "sci",
+   "id": "a-d6a09e45008a",
+   "category": "pol",
    "priority": false,
-   "title": "Grossesse : ce petit muscle abdominal méconnu pourrait jouer un rôle dans le diastasis",
-   "source": "Doctissimo",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://www.doctissimo.fr/grossesse/news-grossesse/grossesse-ce-petit-muscle-abdominal-meconnu-pourrait-jouer-un-role-dans-le-diastasis-836663.htm",
-   "summary": "Des recherches anatomiques récentes se sont penchées sur le rôle du muscle pyramidal et son impact sur la rigidité de la ligne blanche abdominale chez des volontaires sains. Les auteurs soulignent toutefois qu'aucune étude n'a été menée sur des femmes enceintes et qu'aucun effet préventif sur le diastasis ou la récupération post-partum n'est démontré.",
+   "title": "La prime à la naissance grimpe à 1 093 euros, voici 5 aides à réclamer avant bébé",
+   "source": "MCE TV",
+   "date": "27 décembre 2026",
+   "sortDate": "2026-12-27",
+   "url": "https://mcetv.ouest-france.fr/2026/prime-naissance-1093-euros-5-aides-caf-2027/",
+   "summary": "Plusieurs dispositifs financiers permettent de soutenir le budget des familles avant et après la naissance, comme la prime à la naissance de la Caf revalorisée à 1 093,08 euros ou l'allocation de base de la Paje. D'autres aides complètent ce soutien, telles que la PreParE pour les parents réduisant leur activité ou le complément de mode de garde jusqu'aux six ans de l'enfant. Ces prestations sont soumises à des conditions de ressources et requièrent des démarches spécifiques dès les premières semaines de grossesse.",
    "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
+   "addedAt": "2026-12-27T11:39:31+00:00",
    "pageRead": true,
    "points": [
-    "Rester très prudente face aux nouvelles découvertes anatomiques et éviter de promettre des effets miracles sur le diastasis ou la prévention en post-partum.",
-    "Rappeler aux parents que les changements de la paroi abdominale pendant la grossesse sont complexes et que la physiologie ne se résume pas à un seul muscle."
+    "Informe les parents sur l'existence de ces aides financières et encourage-les à réaliser leurs démarches administratives dès le début de la grossesse.",
+    "Utilise ces informations pour orienter les familles vers les organismes compétents sans jamais te substituer à un travailleur social.",
+    "Garde à l'esprit que les difficultés financières peuvent peser lourdement sur le bien-être psychologique des futurs parents."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2017,6 +2038,48 @@
     "Informer les parents indépendants ou en libéral qu'ils peuvent potentiellement prétendre à ce congé pour mieux anticiper leur organisation post-natale.",
     "Encourager le couple à se renseigner auprès de leur organisme de sécurité sociale pour vérifier leur éligibilité et connaître les démarches administratives.",
     "Rappeler que la doula n'a pas de rôle juridique ou administratif, mais peut orienter les familles vers les bons interlocuteurs pour leurs droits sociaux."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-3faa4523a7af",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance : voici les nouvelles professions concernées",
+   "source": "Parents.fr",
+   "date": "26 décembre 2026",
+   "sortDate": "2026-12-26",
+   "url": "https://www.parents.fr/actualites/etre-parent/conge-supplementaire-de-naissance-ces-parents-jusquici-oublies-vont-enfin-pouvoir-en-beneficier-1164231",
+   "summary": "Le projet de loi de financement de la Sécurité sociale pour 2027 intègre un amendement pour élargir le congé supplémentaire de naissance à des catégories professionnelles initialement oubliées, avec une application rétroactive. Ce dispositif offre la possibilité à chaque parent de prendre un ou deux mois de congé indemnisé en plus des congés légaux, de manière simultanée, successive ou fractionnée. Cette mesure vise à accorder davantage de temps aux familles pour l'accueil de leur nouveau-né.",
+   "auto": true,
+   "addedAt": "2026-12-27T11:39:31+00:00",
+   "pageRead": true,
+   "points": [
+    "Tiens-toi informée des évolutions législatives concernant les congés parentaux pour offrir une information actualisée aux couples.",
+    "Accueille avec bienveillance les questionnements des parents sur l'organisation de leur temps de travail et de repos après l'arrivée de l'enfant.",
+    "Rappelle aux parents que tu ne donnes pas de conseils juridiques et encourage-les à vérifier leurs droits auprès des organismes officiels."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-96265f886c4e",
+   "category": "pol",
+   "priority": false,
+   "title": "Congé supplémentaire de naissance : ces parents jusqu’ici oubliés vont enfin pouvoir en bénéficier",
+   "source": "Yahoo Life France",
+   "date": "26 décembre 2026",
+   "sortDate": "2026-12-26",
+   "url": "https://fr.style.yahoo.com/cong%C3%A9-suppl%C3%A9mentaire-naissance-parents-jusqu-150000576.html",
+   "summary": "Un projet de loi de financement de la Sécurité sociale vise à réparer l'exclusion de certaines catégories de travailleurs du dispositif de congé supplémentaire de naissance. Sont notamment concernés les praticiens et auxiliaires médicaux conventionnés ainsi que les conjoints collaborateurs. Cette modification législative permet d'étendre le bénéfice de ce congé indemnisé aux familles concernées de manière rétroactive.",
+   "auto": true,
+   "addedAt": "2026-12-27T11:39:31+00:00",
+   "pageRead": true,
+   "points": [
+    "Prends en compte la situation spécifique des travailleurs indépendants ou libéraux lors de tes discussions sur l'organisation du post-partum.",
+    "Soutiens l'expression des parents quant à leurs contraintes professionnelles et au manque de temps pour s'installer dans leur nouveau rôle.",
+    "Oriente les professionnels de santé ou indépendants qui t'entourent vers les textes officiels pour faire valoir leurs droits."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2329,6 +2392,27 @@
     "Aborder avec les parents l'impact de l'éloignement des maternités pour anticiper leurs trajets et rassurer sur les recours d'urgence.",
     "Informer les familles sur l'existence de dispositifs d'hébergement temporaire et de parcours coordonnés en cas de grossesse fragile.",
     "R rappeler clairement sa position de non-médicale en orientant systématiquement vers le 15 ou les numéros dédiés en cas de doute sur l'acheminement."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-f5d450297d67",
+   "category": "pol",
+   "priority": false,
+   "title": "Simulateur d’indemnité maternité et paternité : calculez vos IJ 2027",
+   "source": "Aide-Sociale.fr",
+   "date": "21 décembre 2026",
+   "sortDate": "2026-12-21",
+   "url": "https://www.aide-sociale.fr/indemnite-maternite-paternite-simulation/",
+   "summary": "L'Assurance Maladie met à disposition un simulateur en ligne pour estimer les indemnités journalières des congés maternité et paternité. L'outil prend en compte le statut professionnel et les revenus récents des parents pour calculer un montant indicatif. Ce dispositif nécessite toutefois d'avoir effectué la déclaration de grossesse en amont et de respecter les conditions d'affiliation.",
+   "auto": true,
+   "addedAt": "2026-12-27T11:39:31+00:00",
+   "pageRead": true,
+   "points": [
+    "Orienter les futurs parents vers cet outil numérique pour les aider à anticiper sereinement la baisse de revenus liée à l'arrivée de l'enfant.",
+    "Leur rappeler l'importance d'effectuer les démarches administratives indispensables comme la déclaration de grossesse.",
+    "Garder à l'esprit que ces calculs financiers relèvent de l'information administrative et sociale, sans jamais se substituer aux organismes officiels."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3162,69 +3246,6 @@
    "points": [
     "Prends en compte l'anxiété que les temps de trajet allongés peuvent générer chez les parents enceintes lors de la préparation à la naissance.",
     "Reste neutre face aux contestations politiques tout en soutenant l'expression émotionnelle des parents inquiets pour leur accès aux soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a8c989595947",
-   "category": "pol",
-   "priority": false,
-   "title": "Un texte reconnaissant la discrimination liée à l'allaitement adopté : \"Ça change beaucoup de choses pour beaucoup de femmes\"",
-   "source": "Magicmaman",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.magicmaman.com/un-texte-reconnaissant-la-discrimination-liee-a-l-allaitement-adopte-ca-change-beaucoup-de-choses-pour-beaucoup-de-femmes,3786969.asp",
-   "summary": "Un amendement adopté par l'Assemblée nationale vise à modifier le Code pénal pour punir explicitement les discriminations subies par les femmes qui allaitent en public. Cette disposition législative cherche à protéger les mères contre les remarques déplacées et les expulsions de lieux ouverts au public.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Tu peux rassurer les mères sur leurs droits légaux en cas de remarques ou d'intrusions lorsqu'elles allaitent en extérieur.",
-    "Aborde ce sujet pour libérer la parole sur la pression sociale que subissent les femmes qui font le choix de l'allaitement en public.",
-    "Rappelle que tu ne te substitues pas à la loi ni aux instances juridiques, mais que tu offres un espace de soutien et d'écoute bienveillant face à ces difficultés."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ffd22dbb7981",
-   "category": "pol",
-   "priority": false,
-   "title": "Frontalier au Luxembourg et futur parent : congé parental, congé de naissance et CAF, qui paie quoi",
-   "source": "Hassan KOHEN",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://kohenavocats.com/conge-parental-luxembourg-frontalier-caf-conge-naissance/",
-   "summary": "Les futurs parents transfrontaliers entre la France et le Luxembourg doivent composer avec deux législations du travail et des régimes de congés distincts selon le pays d'exercice de chacun. La coordination des prestations familiales entre les deux États détermine quel organisme verse les allocations en premier.",
-   "auto": true,
-   "addedAt": "2026-12-10T20:42:09+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe les parents sur la complexité administrative des statuts transfrontaliers afin qu'ils anticipent leurs démarches de congés en amont.",
-    "Tiens compte de cette charge mentale administrative spécifique dans ton écoute et ton soutien pratique auprès des couples concernés.",
-    "Oriente les familles vers les administrations compétentes ou des professionnels juridiques spécialisés pour toute question complexe sur leurs droits aux prestations."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-637a808be9da",
-   "category": "pol",
-   "priority": false,
-   "title": "Bébé prévu en 2027 : ce chiffre qui change au 1er janvier fixe le maximum de vos indemnités de congé",
-   "source": "Magicmaman",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.magicmaman.com/conge-maternite-ou-paternite-en-2027-le-plafond-qui-sert-au-calcul-de-vos-indemnites-passe-a-4-075-euro-par-mois,3788320.asp",
-   "summary": "Le plafond de la Sécurité sociale est revalorisé pour l'année 2027, ce qui modifie le calcul des indemnités journalières pour le congé maternité ou paternité des salariés concernés. Cette augmentation des plafonds de salaires pris en compte permet à certains parents de percevoir des indemnités plus élevées. Tous les foyers ne bénéficient toutefois pas de cette revalorisation, qui dépend des revenus perçus avant le congé.",
-   "auto": true,
-   "addedAt": "2026-12-12T20:31:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Sensibiliser les futurs parents à anticiper les questions financières et administratives liées à l'arrêt de travail pour l'arrivée de l'enfant.",
-    "Offrir une écoute attentive sur le stress que peuvent générer les démarches et le calcul des indemnités de congé.",
-    "Rappeler que les aspects juridiques et financiers relèvent des organismes officiels et inviter les parents à se renseigner auprès de leur caisse d'assurance maladie."
    ],
    "summaryAI": true,
    "enriched": true
