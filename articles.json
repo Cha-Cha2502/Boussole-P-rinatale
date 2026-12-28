@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:39:31+00:00",
+ "updatedAt": "2026-12-28T13:59:34+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -16,7 +16,7 @@
  ],
  "journal": [
   "6 page(s) d'articles lue(s)",
-  "IA : 6 article(s) résumé(s) et commenté(s)"
+  "IA : 1 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -746,6 +746,41 @@
     "Encourager systématiquement les parents à profiter des ressources médicales publiques existantes, comme l'entretien prénatal précoce.",
     "Respecter strictement la limite de la profession en rappelant qu'aucun acte ou avis médical ne relève de l'accompagnement de la doula."
    ],
+   "enriched": true
+  },
+  {
+   "id": "a-18f3fdf0dfe2",
+   "category": "sci",
+   "priority": true,
+   "title": "Troubles du spectre autistique : une piste immunitaire pour améliorer les formes liées à une inflammation maternelle pendant la grossesse",
+   "source": "Inserm – salle de presse",
+   "date": "28 décembre 2026",
+   "sortDate": "2026-12-28",
+   "url": "https://presse.inserm.fr/autisme-inflammation-maternelle-piste-immunitaire/74029/",
+   "summary": "Des chercheurs de l’Inserm, de Sorbonne Université et de l’AP-HP ont identifié chez la souris un mécanisme immunitaire qui pourrait contribuer à certaines formes d’autisme liées à une inflammation maternelle pendant la grossesse. Les premières observations chez deux enfants traités par immunothérapie restent à…",
+   "auto": true,
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-2f12be4d3dca",
+   "category": "sci",
+   "priority": false,
+   "title": "« C’est mal diagnostiqué » : à Docelles, une psychologue alerte sur le tabou de la dépression post-partum",
+   "source": "Vosges Matin",
+   "date": "27 décembre 2026",
+   "sortDate": "2026-12-27",
+   "url": "https://www.vosgesmatin.fr/sante/2026/12/27/c-est-mal-diagnostique-a-docelles-une-psychologue-alerte-sur-le-tabou-de-la-depression-post-partum",
+   "summary": "Une psychologue clinicienne met en lumière le manque de diagnostic et le tabou persistant autour de la dépression post-partum. Elle rappelle les manifestations courantes de ce trouble psychique selon le ministère de la Santé, telles que la fatigue intense, les troubles du sommeil et la tristesse profonde.",
+   "auto": true,
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true,
+   "points": [
+    "Intégrer une vigilance accrue face aux signes de fatigue intense et de tristesse pour libérer la parole des jeunes parents sans émettre de diagnostic.",
+    "Connaître les ressources locales et les professionnels spécialisés pour orienter rapidement les mères en souffrance vers une prise en charge adaptée.",
+    "Rappeler aux parents que la doula offre un soutien émotionnel non médical et qu'elle ne se substitue pas aux psychologues ou médecins."
+   ],
+   "summaryAI": true,
    "enriched": true
   },
   {
@@ -1959,46 +1994,18 @@
    "enriched": true
   },
   {
-   "id": "a-c2628fbcc6ab",
-   "category": "sci",
+   "id": "a-d153f0769342",
+   "category": "pol",
    "priority": false,
-   "title": "Test du cytomégalovirus pendant la grossesse : les 3 seules situations où la Sécu le rembourse",
-   "source": "Selectra",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://selectra.info/assurance/actualites/marche/grossesse-test-cmv-14-semaines-non-rembourse",
-   "summary": "En France, la sérologie du cytomégalovirus (CMV) chez la femme enceinte sans symptôme n'est pas remboursée par l'Assurance maladie, malgré les recommandations de la Haute Autorité de santé avant 14 semaines d'aménorrhée. Le remboursement reste conditionné à la suspicion d'une infection récente, à des signes cliniques ou à des anomalies échographiques. Cette infection étant le plus souvent asymptomatique chez la mère, de nombreuses expositions ne sont pas détectées malgré les risques pour le fœtus.",
+   "title": "Prime à la naissance, congés, garde : ces 5 aides de la Caf à solliciter en 2026 pour préserver votre budget familial",
+   "source": "Bourse Inside",
+   "date": "28 décembre 2026",
+   "sortDate": "2026-12-28",
+   "url": "https://bourseinside.fr/impots/prime-a-la-naissance-conges-garde-ces-5-aides-de-la-caf-a-solliciter-en-2026-pour-preserver-votre-budget-familial/",
+   "summary": "Bébé arrive en 2026 : prime, PAJE, congé de naissance... faites le point sur 5 aides clés, leurs montants et les pièges de cumul à éviter.",
    "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les parents sur l'existence et la prévention du CMV sans générer d'angoisse inutile, tout en expliquant les règles actuelles de remboursement des tests.",
-    "Rappeler aux futures mères les mesures d'hygiène préventives de base, surtout si elles ont déjà de jeunes enfants ou travaillent auprès d'eux.",
-    "Ne pas se substituer au corps médical pour l'interprétation des sérologies et orienter les parents vers leur sage-femme ou leur médecin pour toute question biologique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-e1e4966c6a26",
-   "category": "sci",
-   "priority": false,
-   "title": "Grossesse : le vapotage passif dangereux pour le bébé ?",
-   "source": "Pourquoi Docteur",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56472-Grossesse-vapotage-passif-dangereux-le-bebe",
-   "summary": "Une étude menée sur des rongeurs montre que l'exposition passive aux résidus de cigarettes électroniques, même sans nicotine, avant, pendant la grossesse et durant l'allaitement modifie la structure et la fonction pulmonaires des petits. Les chercheurs soulignent que l'impact varie également selon la puissance des appareils utilisés. Cette recherche met en garde contre les dangers potentiels du vapotage passif pour le fœtus et le nouveau-né.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder la question de la qualité de l'air intérieur et du vapotage de manière bienveillante et sans jugement lors des discussions sur l'environnement de bébé.",
-    "Sensibiliser les parents et leur entourage sur l'impact de toutes les formes de fumée ou de vapeur résiduelle dans les espaces de vie du nourrisson.",
-    "Orienter les parents vers des professionnels de santé qualifiés en tabacologie ou en périnatalité s'ils souhaitent de l'aide pour réduire ou arrêter le vapotage."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true
   },
   {
    "id": "a-d6a09e45008a",
@@ -3231,24 +3238,46 @@
    "enriched": true
   },
   {
-   "id": "a-7df38b78045c",
-   "category": "pol",
+   "id": "a-b62d5b9d26cf",
+   "category": "soc",
    "priority": false,
-   "title": "« On ne peut pas demander aux mamans de faire 50 minutes de route pour accoucher »",
-   "source": "Le Republicain Lorrain",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.republicain-lorrain.fr/sante/2026/12/09/on-ne-peut-pas-demander-aux-mamans-de-faire-50-minutes-de-route-pour-accoucher",
-   "summary": "Un projet de regroupement des sites d'accouchement suscite de vives protestations au Pays de Bitche, où les élus redoutent des temps de trajet excessifs pour les femmes enceintes. Cette situation ravive le souvenir douloureux de la fermeture de la maternité locale intervenue plusieurs décennies auparavant. Les habitants et les représentants locaux dénoncent l'éloignement des services de santé périnatale.",
+   "title": "Comment une banque de lait maternel utilise l’IA pour améliorer la nutrition des bébés",
+   "source": "Radio-Canada",
+   "date": "28 décembre 2026",
+   "sortDate": "2026-12-28",
+   "url": "https://ici.radio-canada.ca/article/info/2309756/lait-maternel-allaitement-toronto-ia",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Prends en compte l'anxiété que les temps de trajet allongés peuvent générer chez les parents enceintes lors de la préparation à la naissance.",
-    "Reste neutre face aux contestations politiques tout en soutenant l'expression émotionnelle des parents inquiets pour leur accès aux soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-938945df0682",
+   "category": "soc",
+   "priority": false,
+   "title": "Vosges. Après son accouchement, une mère raconte sa dépression post-partum : « Je n’ai plus plaisir à grand-chose »",
+   "source": "Vosges Matin",
+   "date": "27 décembre 2026",
+   "sortDate": "2026-12-27",
+   "url": "https://www.vosgesmatin.fr/sante/2026/12/27/apres-son-accouchement-une-mere-de-rambervillers-raconte-sa-depression-post-partum-je-n-ai-plus-plaisir-a-grand-chose",
+   "summary": "Selon Santé publique France, la dépression post-partum serait « largement sous-diagnostiquée » alors même qu’elle toucherait 10 à 20 % des femmes. ...",
+   "auto": true,
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-7174f157b210",
+   "category": "soc",
+   "priority": false,
+   "title": "Dépression post-partum et couple : « Beaucoup de femmes taisent leur mal-être par peur d’être jugées",
+   "source": "www.dukagjini.com",
+   "date": "27 décembre 2026",
+   "sortDate": "2026-12-27",
+   "url": "https://www.dukagjini.com/fr/2026/12/depression-post-partum-couple-femmes-taisent-mal-peur-detre-jugees/",
+   "summary": "La psychologue María Huertas Vieco explique comment la dépression post-partum peut affecter la vie familiale et conjugale, quels signes incitent à demander de…",
+   "auto": true,
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true
   },
   {
    "id": "a-a88f2357b06e",
@@ -4436,69 +4465,6 @@
     "Discuter avec les parents de la reprise du travail et des aménagements possibles pour faciliter la transition vers la vie de salariés-parents.",
     "Soutenir la réflexion des mères sur leurs besoins organisationnels et émotionnels à l'approche de la fin de leur congé, sans émettre d'avis sur le droit du travail.",
     "Orienter les parents vers des professionnels des ressources humaines ou des associations spécialisées pour toute question relative à leurs droits professionnels."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-3e53a6ca7265",
-   "category": "soc",
-   "priority": false,
-   "title": "Les nuits sont assez courtes en ce moment mais c’est pour la plus belle des aventures donc c’est ok 🤱💙 #postpartum #momlife #maternity #allaitement #baby",
-   "source": "NewsBreak: Local News & Alerts",
-   "date": "1 décembre 2026",
-   "sortDate": "2026-12-01",
-   "url": "https://www.newsbreak.com/mumofesmee-417327577/5039814632586-les-nuits-sont-assez-courtes-en-ce-moment-mais-c-est-pour-la-plus-belle-des-aventures-donc-c-est-ok-postpartum-momlife-maternity-allaitement-baby",
-   "summary": "Une jeune mère partage sur les réseaux sociaux son expérience des nuits courtes liées aux débuts de la parentalité et de l'allaitement. Elle exprime un ressenti positif malgré la fatigue inhérente à cette période de découverte.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Valider auprès des parents la réalité de la fatigue et des nuits hachées pendant les premières semaines avec un nouveau-né.",
-    "Offrir un espace d'écoute inconditionnel pour exprimer à la fois la joie et l'épuisement propres au post-partum.",
-    "Ne pas banaliser la fatigue excessive et savoir orienter vers un professionnel de santé si l'épuisement devient trop lourd."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-c1e297997423",
-   "category": "soc",
-   "priority": false,
-   "title": "Endométriose : pourquoi la grossesse n'est pas une solution miracle selon une étude",
-   "source": "Parents.fr",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://www.parents.fr/grossesse/sante/maladies/tomber-enceinte-pour-guerir-son-endometriose-elles-racontent-pourquoi-la-maternite-narrange-pas-toujours-la-maladie-1162270",
-   "summary": "Plusieurs témoignages et études scientifiques rappellent que conseiller une grossesse pour guérir l'endométriose est une idée reçue erronée et douloureuse. La maternité n'apporte au mieux qu'un répit temporaire et ne constitue pas un traitement médical efficace contre cette maladie.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace d'écoute bienveillant aux femmes souffrant d'endométriose qui subissent des pressions médicales ou familiales autour de la maternité.",
-    "Aider les parents à exprimer leurs vécus et leurs déceptions si la grossesse n'a pas amélioré leurs symptômes physiques.",
-    "Ne jamais conforter l'idée qu'un projet parental puisse être une solution thérapeutique et réorienter vers des professionnels de santé spécialisés."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-5543cb090538",
-   "category": "soc",
-   "priority": false,
-   "title": "\"Je m'étais promis de ne plus y retourner\" : le souvenir de Colette, 92 ans, de la maternité de Château-du-Loir",
-   "source": "Actu.fr",
-   "date": "30 novembre 2026",
-   "sortDate": "2026-11-30",
-   "url": "https://actu.fr/pays-de-la-loire/montval-sur-loir_72071/je-metais-promis-de-ne-plus-y-retourner-le-souvenir-de-colette-92-ans-de-la-maternite-de-chateau-du-loir_65118156.html",
-   "summary": "Une femme de 92 ans témoigne de son accouchement et de son séjour en maternité en 1952, qu'elle qualifie de très éprouvants en raison de l'isolement, de la sévérité du personnel et de l'absence de visites de son conjoint. Ce récit illustre l'évolution des conditions d'accueil et de l'accompagnement des jeunes mères au fil des décennies.",
-   "auto": true,
-   "addedAt": "2026-11-30T16:42:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Validez l'importance de l'entourage et de la présence du co-parent, dont l'exclusion passée a pu traumatiser les familles.",
-    "Offrez un espace d'écoute bienveillant pour libérer la parole sur le vécu émotionnel du séjour en maternité, souvent marqué par la solitude autrefois.",
-    "Ne portez aucun jugement sur les pratiques médicales d'une autre époque mais accueillez la charge émotionnelle des récits du passé."
    ],
    "summaryAI": true,
    "enriched": true
