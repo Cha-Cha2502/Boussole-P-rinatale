@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:59:34+00:00",
+ "updatedAt": "2026-12-29T13:24:00+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "6 page(s) d'articles lue(s)",
-  "IA : 1 article(s) résumé(s) et commenté(s)"
+  "10 page(s) d'articles lue(s)",
+  "IA : 10 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -749,6 +749,27 @@
    "enriched": true
   },
   {
+   "id": "a-aa506148440b",
+   "category": "sci",
+   "priority": false,
+   "title": "Comment un millionnaire oublié de l’« Âge doré » a-t-il fait reculer la mortalité infantile aux États-Unis ?",
+   "source": "The Conversation France",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://theconversation.com/comment-un-millionnaire-oublie-de-l-age-dore-a-t-il-fait-reculer-la-mortalite-infantile-aux-etats-unis-298033",
+   "summary": "Au XIXe siècle, l'introduction de la pasteurisation du lait par Nathan Straus aux États-Unis a permis de réduire drastiquement la mortalité infantile causée par la consommation de lait cru. Cette initiative de santé publique démontre l'impact majeur des mesures d'hygiène et de prévention alimentaire sur la santé des jeunes enfants. L'historique illustre également l'efficacité d'actions locales ciblées pour répondre à des enjeux sanitaires majeurs.",
+   "auto": true,
+   "addedAt": "2026-12-29T13:24:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Vous pouvez aborder l'importance de l'hygiène et de la sécurité alimentaire avec les parents lors des discussions sur l'alimentation des tout-petits.",
+    "Rappelez que les recommandations de santé publique en matière d'alimentation reposent sur des avancées scientifiques historiques qu'il est utile de connaître.",
+    "Restez dans votre rôle informatif et d'écoute, sans vous substituer aux recommandations médicales officielles concernant les produits laitiers et l'alimentation infantile."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-18f3fdf0dfe2",
    "category": "sci",
    "priority": true,
@@ -757,10 +778,38 @@
    "date": "28 décembre 2026",
    "sortDate": "2026-12-28",
    "url": "https://presse.inserm.fr/autisme-inflammation-maternelle-piste-immunitaire/74029/",
-   "summary": "Des chercheurs de l’Inserm, de Sorbonne Université et de l’AP-HP ont identifié chez la souris un mécanisme immunitaire qui pourrait contribuer à certaines formes d’autisme liées à une inflammation maternelle pendant la grossesse. Les premières observations chez deux enfants traités par immunothérapie restent à…",
+   "summary": "Des chercheurs ont mis en évidence chez la souris qu'un déficit immunitaire consécutif à une inflammation maternelle durant la grossesse pouvait induire des troubles du comportement analogues à l'autisme. L'étude montre qu'une immunothérapie ciblée permet d'atténuer ces manifestations inflammatoires persistantes après la naissance, ouvrant de nouvelles pistes de recherche. Ces résultats suggèrent l'existence de mécanismes post-natals accessibles à des traitements, complétant les observations faites sur la période prénatale.",
    "auto": true,
    "addedAt": "2026-12-28T13:59:34+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Restez vigilante face aux informations scientifiques complexes sur l'autisme et l'immunité, en évitant d'alarmer les futurs parents sur des risques théoriques.",
+    "Valorisez une écoute bienveillante et rassurante, en rappelant que la recherche progresse mais qu'un accompagnement personnalisé reste le meilleur soutien au quotidien.",
+    "Ne posez aucun diagnostic et ne faites pas de lien direct entre une infection de grossesse et le développement futur de l'enfant, la recherche étant encore au stade expérimental."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-b62d5b9d26cf",
+   "category": "sci",
+   "priority": false,
+   "title": "Comment une banque de lait maternel utilise l’IA pour améliorer la nutrition des bébés",
+   "source": "Radio-Canada",
+   "date": "28 décembre 2026",
+   "sortDate": "2026-12-28",
+   "url": "https://ici.radio-canada.ca/article/info/2309756/lait-maternel-allaitement-toronto-ia",
+   "summary": "Une banque de lait maternel à Toronto développe un algorithme d'intelligence artificielle pour personnaliser les mélanges de lait de donneuses destinés aux bébés prématurés. Cet outil analyse des paramètres comme la durée de congélation afin d'ajuster précisément les apports en protéines, lipides et calories selon les besoins de chaque nouveau-né en unité de soins intensifs. Actuellement, les bébés reçoivent un mélange standardisé issu de plusieurs donneuses, mais l'IA permettra d'affiner cette nutrition spécifique.",
+   "auto": true,
+   "addedAt": "2026-12-28T13:59:34+00:00",
+   "pageRead": true,
+   "points": [
+    "Intégrer dans vos informations sur l'alimentation des prématurés l'existence de banques de lait et leur rôle crucial en USIN lorsque le lait maternel fait défaut.",
+    "Comprendre les enjeux de la nutrition néonatale pour mieux écouter les inquiétudes des parents dont les bébés sont hospitalisés.",
+    "Ne pas intervenir sur les aspects qualitatifs ou quantitatifs des prescriptions de lait en banque, qui relèvent strictement du personnel médical."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-2f12be4d3dca",
@@ -1952,43 +2001,22 @@
    "enriched": true
   },
   {
-   "id": "a-b1ee850d539a",
-   "category": "sci",
+   "id": "a-7d1715504311",
+   "category": "pol",
    "priority": false,
-   "title": "Bronchiolite : début de la campagne de prévention pour les nourrissons et les femmes enceintes",
-   "source": "Hospices Civils de Lyon (HCL",
-   "date": "7 décembre 2026",
-   "sortDate": "2026-12-07",
-   "url": "https://www.chu-lyon.fr/bronchiolite-proteger-bebes",
-   "summary": "La campagne de prévention de la bronchiolite propose des solutions médicales aux femmes enceintes et aux nourrissons pour réduire les formes graves dues au virus respiratoire syncytial. Elle associe la vaccination des futures mères et l'administration d'anticorps monoclonaux aux nouveau-nés avant la période hivernale.",
+   "title": "Hôpital d’Ussel et maternité de Tulle en danger : nouvelle attaque contre l’accès aux soins en milieu rural",
+   "source": "Le Club de Mediapart",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://blogs.mediapart.fr/comite-des-usagers-du-reseau-mille-soins/blog/291226/hopital-d-ussel-et-maternite-de-tulle-en-danger-nouvelle-attaque-contr",
+   "summary": "La menace de fermeture et de restructuration de services de santé, tels que la maternité de Tulle et l'hôpital d'Ussel, suscite une forte mobilisation des soignants et des habitants en milieu rural. Ces projets de réorganisation font craindre une dégradation de l'accès aux soins périnataux et aux plateaux techniques d'urgence pour les familles éloignées des grands centres. La contestation locale met en lumière la difficulté de concrétiser l'égalité d'accès aux services publics de santé dans les territoires ruraux.",
    "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
+   "addedAt": "2026-12-29T13:24:00+00:00",
    "pageRead": true,
    "points": [
-    "Tiens-toi informée des recommandations de santé publique concernant la prévention de la bronchiolite pour pouvoir écouter les interrogations des parents à ce sujet.",
-    "Encourage les parents à échanger avec leur médecin, leur sage-femme ou leur pédiatre concernant la vaccination pendant la grossesse et les traitements préventifs pour leur nouveau-né.",
-    "Rappelle-toi que tu ne poses aucun diagnostic et ne donnes aucun avis médical sur ces traitements, ton rôle se limitant à une écoute bienveillante et à une orientation vers le corps médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-e0bb676026ca",
-   "category": "sci",
-   "priority": false,
-   "title": "Une femme tue ses trois enfants d’un geste d'« une cruauté extrême » après la naissance de son dernier",
-   "source": "Paris Match",
-   "date": "6 décembre 2026",
-   "sortDate": "2026-12-06",
-   "url": "https://www.parismatch.com/une-femme-tue-ses-trois-enfants-dun-geste-d-une-cruaute-extreme-apres-la-naissance-de-son-dernier-article-510bb126-32cb-4e07-9b9c-0858b77a877e",
-   "summary": "Une mère de famille est accusée du meurtre de ses trois enfants, un acte que ses avocats attribuent à une dépression post-partum sévère accompagnée de psychose. Ce drame met en lumière la détresse psychologique extrême qui peut parfois survenir après la naissance.",
-   "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
-   "pageRead": true,
-   "points": [
-    "Être particulièrement vigilante aux signes de détresse psychologique profonde et de souffrance morale chez les jeunes parents.",
-    "Aborder ouvertement la santé mentale en post-partum pour détabourisser les idées noires et encourager l'expression des difficultés.",
-    "Connaître précisément ses limites professionnelles pour orienter immédiatement vers le corps médical ou psychiatrique en cas de signal d'alerte."
+    "Prenez en compte l'anxiété liée à l'éloignement géographique des structures de naissance chez les parents vivant en zone rurale.",
+    "Informez les familles sur l'organisation des soins de leur territoire et sur les ressources de proximité disponibles pour leur suivi prénatal.",
+    "Évitez de prendre position sur les choix politiques ou budgétaires des agences de santé, mais soutenez les parents dans la préparation logistique de leur accouchement."
    ],
    "summaryAI": true,
    "enriched": true
@@ -2002,10 +2030,17 @@
    "date": "28 décembre 2026",
    "sortDate": "2026-12-28",
    "url": "https://bourseinside.fr/impots/prime-a-la-naissance-conges-garde-ces-5-aides-de-la-caf-a-solliciter-en-2026-pour-preserver-votre-budget-familial/",
-   "summary": "Bébé arrive en 2026 : prime, PAJE, congé de naissance... faites le point sur 5 aides clés, leurs montants et les pièges de cumul à éviter.",
+   "summary": "L'arrivée d'un enfant engendre des dépenses importantes qui pèsent sur le budget des familles, nécessitant le recours à plusieurs dispositifs d'aide financière publique. Plusieurs prestations versées par la Caisse d'allocations familiales, telles que la prime à la naissance revalorisée, l'allocation de base de la PAJE ou encore le congé de naissance, permettent d'amortir ce coût financier. Une attention particulière doit être portée aux conditions de ressources et aux démarches administratives obligatoires à effectuer dès le début de la grossesse.",
    "auto": true,
    "addedAt": "2026-12-28T13:59:34+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Aidez les parents à s'y retrouver dans les démarches administratives et les délais stricts à respecter, comme la déclaration de grossesse aux organismes sociaux.",
+    "Intégrez la dimension matérielle et financière dans vos discussions pour aider les parents à anticiper sereinement les coûts liés à l'arrivée de l'enfant.",
+    "Ne vous engagez pas dans le calcul précis des droits ou des prestations des familles, orientez-les vers les interlocuteurs administratifs compétents."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-d6a09e45008a",
@@ -2129,6 +2164,27 @@
     "Restez informée des évolutions législatives pour orienter les parents vers les interlocuteurs administratifs ou juridiques compétents.",
     "Aidez les parents à exprimer leurs inquiétudes pratiques et financières face à la fin prochaine de leur congé, sans vous substituer à un conseiller juridique.",
     "Rappelez que votre rôle est de soutenir l'organisation pratique du retour à la maison et l'accompagnement émotionnel dans cette transition."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-05b5526b550c",
+   "category": "pol",
+   "priority": false,
+   "title": "Exclue deux ans pour son manque de coopération avec les médecins de la maternité, une sage-femme voit son pourvoi rejeté par le Conseil d'État",
+   "source": "Egora",
+   "date": "24 décembre 2026",
+   "sortDate": "2026-12-24",
+   "url": "https://www.egora.fr/actus-pro/judiciaire/exclue-deux-ans-pour-son-manque-de-cooperation-avec-les-medecins-de-la",
+   "summary": "Le Conseil d'État a rejeté le pourvoi d'une sage-femme suspendue puis exclue deux ans pour non-coopération avec l'équipe médicale d'une maternité. L'établissement reprochait à la praticienne des retards de prise en charge et une gestion isolée de complications post-partum graves, estimant que cela fragilisait la chaîne de soins et la sécurité des patientes.",
+   "auto": true,
+   "addedAt": "2026-12-29T13:24:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Prendre conscience de l'importance cruciale de la coordination et du respect des rôles au sein de la chaîne de soins périnataux.",
+    "Rappeler aux parents que la sécurité médicale repose sur une collaboration étroite entre tous les professionnels de santé de la maternité.",
+    "Veiller rigoureusement à ne jamais interférer dans les décisions ou les protocoles médicaux et à maintenir des frontières claires avec le milieu hospitalier."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3198,58 +3254,25 @@
    "enriched": true
   },
   {
-   "id": "a-dd7fa7cd5693",
-   "category": "pol",
-   "priority": false,
-   "title": "La maternité de Sarlat menacée de fermeture définitive en décembre 2027 : le député Sébastien Peytavie demande à la ministre de la Santé de prendre des mesures",
-   "source": "Sud Ouest",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.sudouest.fr/sante/le-depute-sebastien-peytavie-demande-a-la-ministre-de-la-sante-si-elle-compte-prendre-des-mesures-pour-assurer-la-perennite-de-la-maternite-de-sarlat-31833789.php",
-   "summary": "La maternité de Sarlat risque une fermeture définitive fin 2027 faute de pouvoir recruter une équipe médicale complète, une situation de suspension temporaire perdurant depuis un an et demi. Les structures obstétricales les plus proches se situent à environ une heure de route, ce qui inquiète les élus locaux quant aux risques pour les mères et les nouveau-nés. Cette menace illustre les difficultés persistantes d'organisation et de démographie médicale dans certaines régions.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborde avec les parents la question de l'éloignement géographique des structures de soins pour les aider à anticiper leur trajet vers la maternité.",
-    "Rappelle aux familles que tu ne te prononces pas sur les décisions politiques ou administratives relatives aux fermetures d'hôpitaux."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-f1e2aaff88c6",
-   "category": "pol",
-   "priority": false,
-   "title": "« Ni moi, ni l’ARS n’avons demandé la fermeture de la maternité d’Ussel », assure le directeur des hôpitaux de Corrèze Nicolas Portolan",
-   "source": "La Montagne",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.lamontagne.fr/ussel-19200/actualites/ni-moi-ni-lars-navons-demande-la-fermeture-de-la-maternite-dussel-assure-le-directeur-des-hopitaux-de-correze-nicolas-portolan_15104723/",
-   "summary": "La maternité d'Ussel fait face à des interrogations sur son avenir en raison d'une baisse continue du nombre de naissances au fil des ans. Si certains professionnels de santé évoquent un rapport bénéfice-risque interrogeant le maintien du service, le directeur des hôpitaux de Corrèze précise qu'aucune fermeture n'a été exigée par l'Agence régionale de santé. De nombreux couples choisissent par ailleurs de se tourner vers des centres plus importants pour des raisons de sécurité.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Écoute les craintes des parents concernant la baisse de natalité locale et l'accès aux soins sans relayer de rumeurs alarmistes.",
-    "Aide les couples à exprimer leurs besoins de sécurité et de confiance envers les structures de naissance, sans influencer leur choix d'établissement."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-b62d5b9d26cf",
+   "id": "a-61eab309ec8b",
    "category": "soc",
    "priority": false,
-   "title": "Comment une banque de lait maternel utilise l’IA pour améliorer la nutrition des bébés",
-   "source": "Radio-Canada",
-   "date": "28 décembre 2026",
-   "sortDate": "2026-12-28",
-   "url": "https://ici.radio-canada.ca/article/info/2309756/lait-maternel-allaitement-toronto-ia",
-   "summary": "",
+   "title": "\"C'était notre seule chance\" : ce bébé a été opéré dans le ventre de sa maman à 6 mois de grossesse",
+   "source": "Magicmaman",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://www.magicmaman.com/c-etait-notre-seule-chance-ce-bebe-a-ete-opere-dans-le-ventre-de-sa-maman-a-6-mois-de-grossesse,3788875.asp",
+   "summary": "Un couple suisse ayant eu recours à l'assistance médicale à la procréation a découvert, à plus de six mois de grossesse, qu'une malformation grave menaçait le pronostic vital de leur bébé. Suite à l'apparition de contractions et de liquide dans le thorax fœtaux, les parents ont accepté une intervention chirurgicale in utero. Ce témoignage illustre l'angoisse soudaine liée à une complication médicale tardive et le recours à des techniques de pointe pour sauver l'enfant.",
    "auto": true,
-   "addedAt": "2026-12-28T13:59:34+00:00",
-   "pageRead": true
+   "addedAt": "2026-12-29T13:24:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Soyez particulièrement à l'écoute des peurs et du stress liés aux imprévus médicaux pendant la grossesse, qui peuvent survenir même après un début serein.",
+    "Aidez les parents à exprimer leurs émotions face à l'annonce de pathologies lourdes, tout en les encourageant à se tourner vers l'équipe médicale pour toute question technique.",
+    "Ne donnez jamais d'avis sur la pertinence ou les risques d'une chirurgie fœtale, cela relève strictement de l'expertise médicale."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-938945df0682",
@@ -3260,10 +3283,17 @@
    "date": "27 décembre 2026",
    "sortDate": "2026-12-27",
    "url": "https://www.vosgesmatin.fr/sante/2026/12/27/apres-son-accouchement-une-mere-de-rambervillers-raconte-sa-depression-post-partum-je-n-ai-plus-plaisir-a-grand-chose",
-   "summary": "Selon Santé publique France, la dépression post-partum serait « largement sous-diagnostiquée » alors même qu’elle toucherait 10 à 20 % des femmes. ...",
+   "summary": "La dépression post-partum touche entre 10 et 20 % des femmes après l'accouchement selon Santé publique France, mais reste un sujet largement tabou et sous-diagnostiqué. Une mère témoigne anonymement de la difficulté de porter ce rôle maternel en secret tout en masquant sa détresse et sa perte de plaisir au quotidien.",
    "auto": true,
    "addedAt": "2026-12-28T13:59:34+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Offrir un espace de parole sécurisant et sans jugement pour libérer la parole des jeunes mères sur leur vécu émotionnel réel.",
+    "Être attentive aux signes de détresse psychologique dans les semaines suivant la naissance et savoir orienter vers des professionnels de santé mentale qualifiés.",
+    "Garder à l'esprit que vous ne posez aucun diagnostic et que votre rôle d'écoute ne remplace pas une prise en charge médicale ou psychologique."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-7174f157b210",
@@ -3274,10 +3304,17 @@
    "date": "27 décembre 2026",
    "sortDate": "2026-12-27",
    "url": "https://www.dukagjini.com/fr/2026/12/depression-post-partum-couple-femmes-taisent-mal-peur-detre-jugees/",
-   "summary": "La psychologue María Huertas Vieco explique comment la dépression post-partum peut affecter la vie familiale et conjugale, quels signes incitent à demander de…",
+   "summary": "La dépression post-partum touche 10 % à 20 % des femmes et partage des traits avec la dépression classique, tout en survenant dans un contexte de profonds bouleversements physiques, psychologiques et familiaux. Ce trouble peut fortement impacter le couple et s'accompagne souvent de culpabilité ou d'un sentiment d'incompétence alimenté par les attentes sociales. Des thérapies de couple et des traitements adaptés permettent d'accompagner les parents vers la guérison.",
    "auto": true,
    "addedAt": "2026-12-28T13:59:34+00:00",
-   "pageRead": true
+   "pageRead": true,
+   "points": [
+    "Sensibiliser les couples aux bouleversements relationnels fréquents après l'arrivée d'un enfant pour normaliser leur vécu.",
+    "Accueillir la culpabilité maternelle avec empathie en valorisant le cheminement de chaque parent sans pression de perfection.",
+    "Reconnaître les limites de votre soutien non médical et encourager l'accompagnement par des professionnels spécialisés en santé mentale périnatale."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-a88f2357b06e",
@@ -3338,6 +3375,27 @@
     "Offrez un espace d'écoute bienveillant pour permettre aux parents d'exprimer les pressions familiales ou culturelles qu'ils subissent autour de l'alimentation de leur bébé.",
     "Valorisez l'information claire et accessible sur les besoins physiologiques du nourrisson pour les aider à faire leurs propres choix.",
     "Rappelez que vous soutenez leur démarche sans jamais juger les difficultés rencontrées, tout en orientant vers des professionnels de santé en cas de besoin nutritionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-a244e5890f52",
+   "category": "soc",
+   "priority": false,
+   "title": "L’allaitement en public vous choque-t-il ?",
+   "source": "Marie Claire",
+   "date": "25 décembre 2026",
+   "sortDate": "2026-12-25",
+   "url": "https://www.marieclaire.fr/societe/actu-societe/allaitement-public-20123-01a256e9-0f20-706d-b650-7c7c911697bf",
+   "summary": "L'allaitement en public reste un sujet de société polarisant, oscillant entre normalité biologique et jugements liés à la pudeur. Près de la moitié des femmes qui choisissent le biberon évoquent des raisons de pudeur, tandis que des associations se mobilisent pour banaliser l'allaitement en tout lieu.",
+   "auto": true,
+   "addedAt": "2026-12-29T13:24:00+00:00",
+   "pageRead": true,
+   "points": [
+    "Discuter ouvertement avec les parents de leurs appréhensions concernant l'allaitement en dehors de chez eux pour les aider à gagner en confiance.",
+    "Soutenir les choix d'alimentation des parents, qu'ils optent pour l'allaitement ou le biberon, en valorisant leur confort personnel.",
+    "Ne pas donner d'injonctions ou de conseils médicaux sur la lactation, mais orienter vers des consultantes en lactation certifiées en cas de difficulté."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4444,27 +4502,6 @@
     "Utilise ce type d'initiative pour libérer la parole des mères sur leur vécu de l'allaitement et leur rapport au regard des autres dans l'espace public.",
     "Soutiens les parents dans leur confiance en eux pour nourrir leur bébé, quel que soit leur choix, en créant un espace d'échange bienveillant et sans jugement.",
     "Oriente les familles vers des professionnels formés ou des consultantes en lactation en cas de difficultés techniques ou médicales liées à l'allaitement."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-b79581025af3",
-   "category": "soc",
-   "priority": false,
-   "title": "Post-partum: quel soutien de l’employeur?",
-   "source": "Avantages",
-   "date": "1 décembre 2026",
-   "sortDate": "2026-12-01",
-   "url": "https://www.avantages.ca/sante/post-partum-quel-soutien-de-lemployeur/",
-   "summary": "Les employeurs ont la possibilité d'offrir un soutien concret aux salariées traversant des difficultés durant la période du post-partum. Une experte en ressources humaines souligne la nécessité pour les entreprises d'élargir leur prise en compte des besoins et des contraintes des jeunes parents.",
-   "auto": true,
-   "addedAt": "2026-12-01T23:37:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter avec les parents de la reprise du travail et des aménagements possibles pour faciliter la transition vers la vie de salariés-parents.",
-    "Soutenir la réflexion des mères sur leurs besoins organisationnels et émotionnels à l'approche de la fin de leur congé, sans émettre d'avis sur le droit du travail.",
-    "Orienter les parents vers des professionnels des ressources humaines ou des associations spécialisées pour toute question relative à leurs droits professionnels."
    ],
    "summaryAI": true,
    "enriched": true
