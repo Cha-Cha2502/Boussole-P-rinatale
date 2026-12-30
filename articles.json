@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:24:00+00:00",
+ "updatedAt": "2026-12-30T12:38:56+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,11 +12,12 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
+  "CNGOF : <unknown>:11:2: mismatched tag",
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "10 page(s) d'articles lue(s)",
-  "IA : 10 article(s) résumé(s) et commenté(s)"
+  "Lecture des pages interrompue (temps écoulé), reprise à la prochaine collecte",
+  "IA : 0 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -749,6 +750,19 @@
    "enriched": true
   },
   {
+   "id": "a-04b6e864ecbb",
+   "category": "sci",
+   "priority": false,
+   "title": "Vous attendez un bébé en 2027 ? Ces 5 aides financières à ne pas oublier avant et après sa naissance",
+   "source": "Magicmaman",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2RkZlpKaTlicmJsbGxkQmtRam5wZm00bWFMMmNhVkdCOU9fSTdpVkZSdFVFREhmNzhkYTdNbVZjdUpOZmhkOWRHbmZtQmNSWnN1bEpFaTBJZ21OZXBSV3lhWmhneXNXeVJNTlhWdHFwUlJMSF93MEswbENaX295SDdRcENDN2Y0dVdMbmpVVmRpTVpPSVFocFRvblFXanJqWE5EcmNWMWVfX1VrWE5KQUdianBWYWFuZ0pYcnFUM1NhelJabURVeVVQRWJYakFtcGVr?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
    "id": "a-aa506148440b",
    "category": "sci",
    "priority": false,
@@ -810,6 +824,19 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-67a56a039c86",
+   "category": "sci",
+   "priority": true,
+   "title": "Troubles du spectre autistique, une piste immunitaire pour améliorer les formes liées à une inflammation maternelle pendant la grossesse",
+   "source": "Inserm – salle de presse",
+   "date": "28 décembre 2026",
+   "sortDate": "2026-12-28",
+   "url": "https://presse.inserm.fr/autisme-inflammation-maternelle-piste-immunitaire/74029/",
+   "summary": "Des chercheurs de l’Inserm, de Sorbonne Université et de l’AP-HP ont identifié chez la souris un mécanisme immunitaire qui pourrait contribuer à certaines formes d’autisme liées à une inflammation maternelle pendant la grossesse. Les premières observations chez deux enfants traités par immunothérapie restent à…",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-2f12be4d3dca",
@@ -1959,46 +1986,56 @@
    "enriched": true
   },
   {
-   "id": "a-ff09189e25c9",
-   "category": "sci",
+   "id": "a-daacc8e9cbc9",
+   "category": "pol",
    "priority": false,
-   "title": "Grossesse : ce trouble cardiaque double le risque d’infarctus et d’AVC",
-   "source": "Pourquoi Docteur",
-   "date": "7 décembre 2026",
-   "sortDate": "2026-12-07",
-   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56460-Grossesse-trouble-cardiaque-double-risque-d-infarctus-d-AVC",
-   "summary": "Une étude publiée dans PLOS Medicine indique que les femmes ayant présenté une hypertension gestationnelle ou une prééclampsie durant leur grossesse présentent un risque cardiovasculaire accru plus tard dans leur vie. Ces complications, qui touchent une part significative des grossesses, soulignent la nécessité d'un suivi médical renforcé. Les femmes issues de certaines minorités ethniques s'avèrent particulièrement exposées à ces risques à long terme.",
+   "title": "Yvelines : l’HPOP renforce le suivi des femmes enceintes",
+   "source": "mesinfos",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYURybk5NdTdfWk9NME9wT3VacTdxd0xySTVaTTRiZXFhM2UycnFjakMwRC1hX1pQQXU4RllIc00tSV9MaVd6emY4ZEExXzFGRTRzZTk2bFJPUmM1QlpCNk40ckRWUUpySloySENBT00tWTNhcUxBdVFucDg4aEhpbVgzUm44Z3NiRldzWk1pd29WY0tJTXg4R016NWhLTUhaOVE?oc=5",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-07T16:46:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Soyez attentive aux antécédents d'hypertension ou de prééclampsie des parents que vous accompagnez afin de comprendre leur parcours médical sensible.",
-    "Encouragez toujours les mères ayant vécu des complications hypertensives à maintenir un suivi médical régulier et préventif après l'accouchement.",
-    "Restez strictement dans votre rôle d'écoute et de soutien, sans jamais interpréter ces données statistiques ni poser de diagnostic sur la santé future des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
-   "id": "a-775c70b1c3d8",
-   "category": "sci",
+   "id": "a-938098d3dedf",
+   "category": "pol",
    "priority": false,
-   "title": "Bébé : cette capacité dès 15 mois pourrait lui donner une longueur d’avance",
-   "source": "Parents.fr",
-   "date": "7 décembre 2026",
-   "sortDate": "2026-12-07",
-   "url": "https://www.parents.fr/actualites/enfant/votre-bebe-apprend-rapidement-de-nouveaux-mots-voici-ce-que-cela-revele-sur-son-developpement-selon-une-etude-1163136",
-   "summary": "Des chercheurs britanniques ont analysé l'acquisition du langage chez de jeunes enfants et identifié des différences de rapidité de reconnaissance des mots dès l'âge de 15 mois. L'étude montre que la vitesse de traitement linguistique et l'étendue du vocabulaire précoce sont liées au développement cognitif ultérieur. Ces travaux permettent de mieux comprendre la variabilité du développement des tout-petits.",
+   "title": "Congés maternité et paternité obligatoires : ce que propose Jean-Luc Mélenchon",
+   "source": "Zinfos974",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tSRTM2WDFVTDdsb3o4Ul9CdDlKRlR6b0N0SzlMZS1SR1hlZTlnT0FHWTgwcUpmR0RmSkwwazVobEdkN2NFdGRQdkE5R2V1bmFoLVpGTGh6YXpUZTJ4dHFzMUhFS1dBZlQ4U1JpTEktc3RXVnEyelBqQmxSLWd5djJ0RTBmNEdHTC1NbmEtcWxJMjB4Y0pnWFJnVVdZaDR2TGlRWS1B?oc=5",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-07T16:46:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Rassurez les parents sur le fait que chaque enfant évolue à son propre rythme face à l'apprentissage du langage et des premiers mots.",
-    "Proposez des moments d'échange et de lecture partagée pour stimuler l'enfant en douceur, sans pression sur ses performances.",
-    "Rappelez que votre rôle n'est pas d'évaluer le développement cognitif ou langagier, mais de soutenir la relation parent-enfant au quotidien."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-4150100c5e84",
+   "category": "pol",
+   "priority": false,
+   "title": "Ziguinchor : deux ans de prison ferme requis contre quatre sages-femmes poursuivies pour avortements clandestins",
+   "source": "Pressafrik",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQkxaV1FhWWpnX18yVVJ6QUlDS0NLN01Od1paTGxSMVZXa1BUTlM2V2tyTVRPVHhrQVhWZzR3VlpZNkNJXzdoZW9zUzlES3J6LVo5QTlBdE5maHR4bno0TkloU0dwR2ktUDJkRHlMS2ROZVJqRUFFZFIzV19sRFZPWWhrNDJLR0hxbW1YUjRtdzhLOE13T2taS1U0V1pjWVFza0MtcFpVOVVwaTQ3eWhqdlVrVFVZNTNfeGp2a3E2RVctQVE5RU0yazVaN2ZzRkNvQVVzbXoyVXpsV3kyX0FCTGlFSEU?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-04c9f3d4da7f",
+   "category": "pol",
+   "priority": false,
+   "title": "🇸🇳 Ziguinchor : deux ans de prison ferme requis contre quatre sages-femmes poursuivies pour avortements clandestins",
+   "source": "Netcomsn",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblFEdDktSUlUeU1vNV9wSHljVjROTzZQWUtnUUstVDY4bk12YUNGQVRKTGxxa1NnUW1COHZEQUJqQW1LWlJVWGxuQU1qZlF3b0dJZHlmdFNxbVFjaUMyYldQWXozbVlKYWYwcTM4cWVPQkY0SFNsUXN5TUNZbmpXaVdFN2NjWlJGOWY0?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-7d1715504311",
@@ -2020,6 +2057,32 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-c0e88ecbbb16",
+   "category": "pol",
+   "priority": false,
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire",
+   "source": "ladepeche.fr",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSUp0OVRINFZIdlU5RnB6SFJTUkFYN1JzVklRZnVHclJBT0RFZzNGTGh0REtyTUJwT1laZ3BWc2xVOGdqTTNfY0QxTTVzQU1zdVV2ODFQYWNzRTQzVmlMSkdQZThUcTllaV81blBxampiX2E1dUszNUwwMXpLRmZtVkdXMkNMQWZkSGdxTDFXRE12Qm5KU1p0TG9wd3lUU2cybUt1dGNrQkY2VjFkT3QtLVNhV3lwdW5sUTBRdXZCZTlBcExiQUpUMkhBaktReUpKT0QyN1NiS2EtcnZBLWdxZGtta0NIM0s1a0NubXd0UkxNTElBc29NakJ4S2ZLR0FnaUVQM284b3dPcE82NFA2SWN1UDlHUlFtNldhTklxU2l2R1Mx?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-52211e38c737",
+   "category": "pol",
+   "priority": false,
+   "title": "Prime de naissance CAF : plafonds, montants et conditions 2027",
+   "source": "Aide-Sociale.fr",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ecl8wNzNRY1RyUFk2RWpESmdNMWRZLVhhU3ZRMm5sdnAzWjk2UVBtZk9JM3hEREV2dDQ0QlZCaHdabmh3VTFlalVoWVVzZjg2dzJFb2lYazFuc2ZqTXc1bkl4VzZtQWd6ekRra1RlTmxINkNTQm80?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-d153f0769342",
@@ -2293,6 +2356,32 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-c6bacd2d4022",
+   "category": "pol",
+   "priority": false,
+   "title": "À peine lancée, la pétition pour le maintien des postes de sages-femmes à la maternité d’Alès dépasse les mille signatures",
+   "source": "Midi Libre",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWVhzRjVQdjJFckMtR0dJLWJINVg2b2RMcnhHLU5TMnNXQlNVV2VZaUlXUmNZdDU5LWFmbi1US24yUl9QbEo2RHZHQldBN2gxclRYajBoMk9NMFdLekE4U0YtVVYtY2x5MzRySWk5TE9EZHRvcmYwZDlpVkk3eXEwNDVGbVVKa0FnNzN3NEJ0X2NVZnFFcDhZQXFVR0RDb01rT3JCMGhtNVFyX0FUZlhvUkxuV2wyYlBjTHdDTV9vU2JSN1hZN0I0UmoxSlNXdkg2R1dPQmhmbjB2VVNSY2h1VUdiNGwwNmR5TVBLb3llaDFlRXNCWVZPZlBia1pFZw?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-6173a16504d0",
+   "category": "pol",
+   "priority": false,
+   "title": "Alès : réduction des sages-femmes, l'inquiétude naissante au centre hospitalier",
+   "source": "InfOccitanie",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGRjZGxUNXZQdHl6Q2dMa04xeEotdGp6VEM3SmlrQ3hHWWFZNWpLV2RRaDdEN2k5VXhRaU1hbGhKbm92VXFuczdtODlzNDRNVldyTjlhcllBTWJ0aFFZNTRhS0NvQUVSN0VKM29jRTNqb3lldjB5YXJCY05UeWJlWUZLUDhIelRwRUE?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-d9261e5243e2",
@@ -3086,172 +3175,17 @@
    "enriched": true
   },
   {
-   "id": "a-cb482f21365b",
-   "category": "pol",
+   "id": "a-9421ae05eb51",
+   "category": "soc",
    "priority": false,
-   "title": "Contraception et Interruption volontaire de grossesse (IVG)",
-   "source": "Les services de l'Etat dans le Gers",
-   "date": "11 décembre 2026",
-   "sortDate": "2026-12-11",
-   "url": "https://www.gers.gouv.fr/actions-de-letat/droits-des-femmes-et-legalite-entre-les-femmes-et-les-hommes/sante-des-femmes/contraception-et-interruption-volontaire-de-grossesse-ivg",
-   "summary": "La contraception est devenue gratuite pour les jeunes femmes de moins de 26 ans et la contraception d'urgence est accessible sans ordonnance en pharmacie pour toutes. Le texte rappelle également les dispositifs d'information, les structures d'écoute et les droits légaux encadrant l'interruption volontaire de grossesse en France.",
+   "title": "Célébration de la Semaine Mondiale de l’Allaitement Maternel à Diffa : Le gouverneur appelle à une forte mobilisation dans la sensibilisation sur les bienfaits de l’allaitement maternel",
+   "source": "Le Sahel.org",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOcnNEQ2ZQZ1pUN2w3cGNrOGdZWGdaa0FxNFh0d0NuTjg2emctcE85ZHJUQWJPcW9IWDVYR3psZlFEbkpraVdrOHV4eDBoR2FUS3Nzd3Q4bTNfdjAzRVlOVGtRLTc1LWhPaldnQ0ZvS3NKZmxUdHdqbWZSQzhTbU5oZUJ6Xy1mWkFrYVJ2QTlGUFRXS28xTTZPVE5HUXZhSDV2RXRpb3J3bTN0MHJJa3pYNmtRYnR0UnJycDNXRjRRME9XeGktcE5Zd3AxSkhOczFwd3JMZFc4cTVaVmU0UGthUUpFbmJOcEp3QS1iSmQ5MjBOUEctc1VoSWVITVNJUEg3REtSeThFN2FzQVFqek5mMVItYUV6MzEwUlJXcGhiZFczZGdHdUNv?oc=5",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-23T12:04:40+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilisez ces informations factuelles pour orienter de manière neutre les personnes qui s'interrogent sur la contraception ou l'interruption de grossesse vers les structures compétentes.",
-    "Soutenez l'expression des parents dans leurs choix de planification familiale en écoutant leurs besoins sans émettre de jugement personnel.",
-    "Rappelez clairement que la prescription médicale et la réalisation des actes relèvent exclusivement des professionnels de santé et des centres habilités."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-eb0422116a86",
-   "category": "pol",
-   "priority": false,
-   "title": "Fermeture de la maternité de Mont-Saint-Martin : l’appétit financier du groupe SOS Santé mis en cause par les élus et salariés",
-   "source": "L'Humanité",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.humanite.fr/social-et-economie/deserts-medicaux/fermeture-de-la-maternite-de-mont-saint-martin-lappetit-financier-du-groupe-sos-sante-mis-en-cause-par-les-elus-et-salaries",
-   "summary": "La maternité de Mont-Saint-Martin s'apprête à fermer définitivement son service d'obstétrique à la suite de difficultés de recrutement médical et de décisions administratives. Cette fermeture entraîne de nombreuses suppressions de postes et suste l'inquiétude des élus, du personnel soignant et des collectifs locaux. C'est un nouvel exemple de la fragilisation de l'offre de soins périnataux sur certains territoires.",
-   "auto": true,
-   "addedAt": "2026-12-10T20:42:09+00:00",
-   "pageRead": true,
-   "points": [
-    "Intégrer dans les discussions avec les parents l'importance d'anticiper le choix et l'éloignement géographique de la structure de naissance selon les fermetures locales.",
-    "Aider les familles à exprimer leurs inquiétudes face à l'instabilité de l'offre de soins et à co-créer un plan de naissance réaliste incluant les temps de trajet.",
-    "Respecter strictement votre rôle non médical en évitant de commenter les décisions politiques ou de porter un jugement sur la gestion des établissements de santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ee86420f82a3",
-   "category": "pol",
-   "priority": false,
-   "title": "Contre le réarmement démographique : le désarmement des maternités",
-   "source": "Boulevard Voltaire",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.bvoltaire.fr/contre-le-rearmement-demographique-le-desarmement-des-maternites/",
-   "summary": "Plusieurs maternités en France font face à des menaces de fermeture ou à des suspensions d'activité en raison d'un manque de personnel médical et d'une baisse de la natalité. Cette situation engendre une forte anxiété chez les futures mères quant à l'accès rapide à une structure adaptée pour accoucher. Le débat public oppose ainsi les objectifs politiques de relance de la natalité à la réalité de la désertification des services périnataux.",
-   "auto": true,
-   "addedAt": "2026-12-10T20:42:09+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrer une écoute attentive aux craintes légitimes des parents concernant l'accès aux soins et l'éloignement des maternités de recours.",
-    "Inviter les couples à se renseigner le plus tôt possible sur les alternatives de proximité et à préparer sereinement leur trajet vers la salle de naissance.",
-    "Ne pas se substituer aux instances médicales ou politiques, mais aider les parents à se tourner vers des interlocuteurs institutionnels ou associatifs pour faire valoir leurs droits."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a30c9d4adb02",
-   "category": "pol",
-   "priority": false,
-   "title": "Née de la lutte pour la maternité, l’association Carte Blanche achève un chantier colossal pour son avenir au Blanc",
-   "source": "lanouvellerepublique.fr",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.lanouvellerepublique.fr/le-blanc/nee-de-la-lutte-pour-la-maternite-l-association-carte-blanche-acheve-un-chantier-colossal-pour-son-avenir-au-blanc-1797005686",
-   "summary": "Au Blanc, une association locale née d'une mobilisation citoyenne suite à la fermeture d'une maternité a transformé une ancienne maison médicale en un tiers-lieu dynamique. Ce projet mutualise des espaces de travail et des ressources pour renforcer le lien social sur le territoire.",
-   "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "S'informer sur les initiatives locales et associatives pour orienter les parents vers des réseaux de soutien et des espaces ressources près de chez eux.",
-    "Comprendre l'impact des fermetures de maternités sur le sentiment d'isolement des familles pour adapter son écoute face à l'anxiété liée aux déserts médicaux.",
-    "Maintenir une stricte neutralité face aux luttes politiques ou syndicales locales tout en soutenant l'accès à l'information des parents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1c576ecc583f",
-   "category": "pol",
-   "priority": false,
-   "title": "Prime de naissance CAF 2026 : montant, plafonds et date de versement",
-   "source": "Aide-Sociale.fr",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.aide-sociale.fr/la-prime-a-la-naissance-et-adoption-caf/",
-   "summary": "La prime de naissance de la CAF aide les familles à faire face aux premières dépenses liées à l'arrivée d'un enfant et son versement intervient sans démarche spécifique si la grossesse a été déclarée à temps. L'attribution dépend de plafonds de ressources calculés sur les revenus de l'année N-2 par rapport à l'année de versement. D'autres primes non soumises à conditions de ressources peuvent s'y ajouter et se cumuler.",
-   "auto": true,
-   "addedAt": "2026-12-12T20:31:25+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer de manière générale les parents sur l'existence de cette aide financière et sur l'importance de déclarer précocement leur grossesse auprès de la CAF.",
-    "Aider les familles à repérer les interlocuteurs administratifs adaptés en cas de baisse de revenus ou de question sur leurs droits.",
-    "Ne pas se substituer aux organismes sociaux pour le calcul des prestations et orienter les parents vers les professionnels compétents."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-9a17e296272c",
-   "category": "pol",
-   "priority": false,
-   "title": "Congé parental 2026 : conditions, durée et indemnisation CAF",
-   "source": "Aide-Sociale.fr",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.aide-sociale.fr/conge-parental-caf/",
-   "summary": "Ce guide détaille les conditions, la durée et l'indemnisation par la CAF du congé parental d'éducation accessible jusqu'aux trois ans de l'enfant. Les parents peuvent opter pour un arrêt total ou un temps partiel, avec des allocations comme la PreParE pour compenser la perte de revenus. Le dispositif peut débuter après les congés légaux ou à tout moment avant les trois ans de l'enfant, de manière non fractionnable.",
-   "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe les parents sur leurs droits administratifs et financiers lors de la préparation de l'arrivée de l'enfant ou de la reprise du travail.",
-    "Aide à déculpabiliser les familles dans leurs choix d'organisation en valorisant les options de temps partiel ou d'arrêt total.",
-    "Rappelle qu'en tant que doula, tu ne donnes pas de conseil juridique ou financier, mais tu peux orienter vers les organismes officiels."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-08f8e146d61a",
-   "category": "pol",
-   "priority": false,
-   "title": "Nghe An : Les collaborateurs en matière de population ; les agents de santé au niveau de la commune, du hameau et du village ; et les sages-femmes du village recevront des paiements de soutien mensuels à partir de 2027.",
-   "source": "Vietnam.vn",
-   "date": "10 décembre 2026",
-   "sortDate": "2026-12-10",
-   "url": "https://www.vietnam.vn/fr/nghe-an-cong-tac-vien-dan-so-nhan-vien-y-te-khoi-xom-thon-ban-va-co-do-thon-ban-duoc-ho-tro-hang-thang-tu-nam-2027",
-   "summary": "Une résolution adoptée dans la province de Nghe An prévoit des soutiens financiers et matériels pour les agents de santé locaux et les sages-femmes de village. Elle garantit également la gratuité de la contraception et la prise en charge des soins liés à la planification familiale pour les populations vulnérables.",
-   "auto": true,
-   "addedAt": "2026-12-16T00:58:08+00:00",
-   "pageRead": true,
-   "points": [
-    "Informer les parents sur l'importance de s'entourer de professionnels de santé formés et reconnus pour tous les actes médicaux liés à la contraception.",
-    "Reconnaître la valeur du réseau de proximité et des agents de santé locaux dans l'accès aux soins périnataux.",
-    "Rappeler que la doula n'intervient jamais dans la prescription ou la gestion médicale de la contraception."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1f49efdd6cea",
-   "category": "pol",
-   "priority": false,
-   "title": "La France est \"en retard\" dans la lutte contre l'infertilité, estime le Cese",
-   "source": "Franceinfo Santé",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.franceinfo.fr/sante/la-france-est-en-retard-dans-la-lutte-conte-l-infertilite-estime-le-cese_8321115.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "Le Conseil économique, social et environnemental met en avant la baisse de la natalité et qualifie l'infertilité de problème de société global. L'institution souligne que les difficultés d'accès à l'emploi, au logement ou aux modes de garde constituent de réels freins à la parentalité en France.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Ouvrir un espace de dialogue bienveillant avec les parents sur la charge sociale et environnementale qui pèse sur leur projet d'enfant.",
-    "Accompagner sans jugement les couples qui traversent des parcours de fertilité complexes, en valorisant l'écoute émotionnelle.",
-    "Rappeler que la doula n'a pas de rôle médical dans la prise en charge de l'infertilité mais offre un soutien précieux face au stress induit."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-61eab309ec8b",
@@ -3273,6 +3207,58 @@
    ],
    "summaryAI": true,
    "enriched": true
+  },
+  {
+   "id": "a-548561ee1927",
+   "category": "soc",
+   "priority": false,
+   "title": "\"Je ne peux plus me voir en peinture\" : Alice (Mariés au premier regard) bouleversée par sa prise de poids après son accouchement",
+   "source": "Femme Actuelle",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRG1SRDJ2M0ZNMjFqOFBFbGVZcmlMZURmVHVSRFk2THJpTVVYeVh2anVORlhIRmk5c0ZRU2I4V2x6amxnTTZhVUdxQUk2MVJZc3VUQmNaN0lOdkQ5Z1JqWUpNN2diMnlpYVVoX2VXVHBycXFJZzlqY1NUcEYtTm50UUtjZEV0Rjc5c0M3d0tUek5PeGtDUVVWcjB3OXhkM0h1U0g2R1hoSl9LcnhhQ0FmSjltWXVPREd3dkNCVmNzZWZVSFhlV2JNUzBuR1I3SUNJMUpYbFl4Q01ZWnhjbEptYl9Hcy1ZZVUzTXJoMmhnWWlLRE1TaFJDQV9YdjRNWDB1U3l1NTZB?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-a0ae77add3a8",
+   "category": "soc",
+   "priority": false,
+   "title": "CHR de Dapaong : après le décès d’un nouveau-né, des accusations de négligence secouent la maternité",
+   "source": "Togo Scoop",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXRUX3paemQ2UVAwOEpJRXlsTG1pekVNejNwcTRETHdNemxIVmJITVNoVkdrTU5CTG1XZ2djSm9MbWxFaXpLTmd1TDI2ZzFCcHVkdjl5RWRWX1h5YUVhOHZxZ3hIWUZMM3BRSW5qTGJSa2p4WF9VN2RmZncxQ2FCcGt6dlpXLWFSUGtUXzBRYUZMRzBaTy1fc2plTl9ZRFpKYjExYjNmZEZiWmlSZDRZblJfOW5PVU9IVFE?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-ab5822c69b3a",
+   "category": "soc",
+   "priority": false,
+   "title": "Pieds froids, mains froides : faut-il s’inquiéter chez bébé ?",
+   "source": "Parents.fr",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTVMbE1pd2JlOFVuZDRsNmo3d2hraUU2WkRwWE9lLVhqbkZaQmhxbDAxVHdaQVZJc0Y1RlJycEhwWkRtcTY3LU1DcDd1QXJSSHY0YnBoUk5QamNkX0gxS2s3UXdOVnZQNTJuTGFPM3c3czhKTE9uRWc0Tkk3QkU2TzRWVzVSVmhaUllvdTQ2MXk0N1d3cm8xMzRLRlVaQQ?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
+  },
+  {
+   "id": "a-f04676d938bc",
+   "category": "soc",
+   "priority": false,
+   "title": "2027 : les cadeaux pratiques et indispensables à offrir à de jeunes parents pour faciliter leur quotidien avec bébé",
+   "source": "Biba Magazine",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNamh2UGtHNGljR3BVelNnajlOc0JGeGwwdnBBenBjYUUyelFtTTBrb3cwc3NrTXJ5SUtVd0RkUlVIMGk2SFk0WmdWcW1IY3loeUNFajcyV2pGV1IzRk1zY3dnTmdPaDU2ZmxBOHpid1BUclJWMm1RNEgxMzNYbHUxUWpYQlF4T2UwRXg1aU9ybWhnN2Y5OHlBNWhCYVRKRUNENHNKRkFyd3VaNS1DYWRNTlN5OEdCWGlKNWtYRFg2bXJUcFZ4a0lFUzhjVTBZa1NJejF6bXp5WnRxcVpJbk5Ib0JVQzNtbUlDOXloRFVzUUxpdlg0cmFzSHo0REFLWHQza2hqdTln?oc=5",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-938945df0682",
@@ -4397,111 +4383,6 @@
    "points": [
     "Discuter avec les parents de leurs représentations de la physiologie et de leur lieu de naissance idéal, en tenant compte des réalités actuelles du réseau de soin.",
     "Valoriser l'importance de la présence, de l'écoute et du soutien émotionnel, qui restent au cœur de l'accompagnement périnatal malgré les contraintes institutionnelles."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-a00887d34ff3",
-   "category": "soc",
-   "priority": false,
-   "title": "Accoucher à 30 ans et le parcours poignant de la mère | Showdown 2",
-   "source": "Vietnam.vn",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://www.vietnam.vn/fr/bien-co-sinh-no-o-tuoi-30-va-hanh-trinh-manh-me-cua-nguoi-me-tranh-tai-do-suc-2",
-   "summary": "Une mère a partagé son témoignage émouvant concernant l'hémorragie du post-partum grave qu'elle a subie lors de son premier accouchement à l'âge de 30 ans. Elle souligne l'angoisse vécue par toute la famille face à cette urgence vitale ainsi que le rôle essentiel du soutien de ses proches pour surmonter cette épreuve.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilise ce type de témoignage pour comprendre la violence psychologique que peut représenter une complication médicale imprévue en post-partum.",
-    "Sois attentive aux signes de stress post-traumatique ou d'anxiété chez les parents ayant vécu une urgence médicale et propose-leur un espace d'écoute bienveillant.",
-    "Rappelle toujours que la gestion des urgences et des complications post-partum relève strictement du corps médical et que ton rôle se limite au soutien émotionnel."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-d51fc2c414fa",
-   "category": "soc",
-   "priority": false,
-   "title": "Allaitement au travail : heure quotidienne, local dédié et protection contre le licenciement",
-   "source": "Hassan KOHEN",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://kohenavocats.com/allaitement-travail-heure-quotidienne-local-protection-licenciement/",
-   "summary": "Un article juridique rappelle les droits des salariées qui allaitent pendant leur première année de travail, incluant une heure quotidienne dédiée, la mise à disposition de locaux adaptés et une protection contre le licenciement. Ces dispositions visent à concilier la poursuite de l'allaitement et l'activité professionnelle.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Informe les parents sur l'existence de ces droits légaux afin de les aider à anticiper la reprise du travail en lien avec l'allaitement.",
-    "Orionte les mères vers des professionnels du droit ou des structures spécialisées lorsqu'elles rencontrent des difficultés avec leur employeur au sujet de l'allaitement.",
-    "Ne donne aucun conseil juridique précis et rappelle que tu partages seulement des informations générales d'ordre pratique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-970ed7593975",
-   "category": "soc",
-   "priority": false,
-   "title": "Un accouchement surprise à domicile : cette petite fille est le premier bébé né dans ce village de Vendée depuis dix ans",
-   "source": "lanouvellerepublique.fr",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.lanouvellerepublique.fr/vendee/un-accouchement-surprise-a-domicile-cette-petite-fille-est-le-premier-bebe-ne-dans-ce-village-de-vendee-depuis-dix-ans-1796311147",
-   "summary": "Un couple a vécu un accouchement inopiné à domicile en Vendée, assisté par téléphone par les secours et les pompiers avant un transfert à l'hôpital. La municipalité a ensuite organisé une rencontre pour saluer le sang-froid des parents et des intervenants.",
-   "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Aborder sereinement avec les parents l'éventualité d'un accouchement rapide ou inattendu à domicile et leur donner des repères sur les numéros d'urgence.",
-    "Valoriser le rôle des secours et l'importance de garder son calme lors d'une naissance imprévue hors de la structure médicale.",
-    "Rappeler que face à une urgence médicale ou un accouchement imminent, le réflexe indispensable est de contacter immédiatement les services de secours professionnels."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-17ccd29026bb",
-   "category": "soc",
-   "priority": false,
-   "title": "Maternité, accouchement : le CHU de Saint-Etienne et du Puy-en-Velay s'associent, voici les changements",
-   "source": "Actu.fr",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://actu.fr/auvergne-rhone-alpes/saint-etienne_42218/maternite-accouchement-le-chu-de-saint-etienne-et-du-puy-en-velay-s-associent-voici-les-changements_65131556.html",
-   "summary": "Face à un départ médical fragilisant l'équipe de pédiatrie du CHU du Puy-en-Velay, une fédération médicale inter-hospitalière a été créée avec le CHU de Saint-Étienne. Cet accord de coopération vise à garantir la continuité et la qualité des soins en périnatalité dans les territoires concernés. Il permet de maintenir une offre de proximité tout en assurant un accompagnement sécurisé pour les familles.",
-   "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Sois attentive aux inquiétudes des parents concernant l'organisation des maternités locales et les évolutions des équipes médicales.",
-    "Aide les familles à exprimer leurs besoins de réassurance face aux changements de structures ou de parcours de soins.",
-    "Rappelle aux parents que les décisions d'organisation hospitalière relèvent exclusivement des équipes soignantes."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-21d42e60a34c",
-   "category": "soc",
-   "priority": false,
-   "title": "Saint-Pierre-en-Faucigny. Une exposition pour lever le tabou autour de l’allaitement",
-   "source": "Le Dauphiné Libéré",
-   "date": "3 décembre 2026",
-   "sortDate": "2026-12-03",
-   "url": "https://www.ledauphine.com/culture-loisirs/2026/12/03/une-exposition-pour-lever-le-tabou-autour-de-l-allaitement",
-   "summary": "Une exposition photographique itinérante vise à déstigmatiser l'allaitement en public à travers des portraits de mères et leurs témoignages. Ce projet, porté par un organisme de formation et une accompagnante en allaitement, circule dans différents lieux de vie pour encourager les femmes à nourrir leur enfant hors de chez elles. L'initiative cherche à libérer la parole et le regard de la société sur cette pratique dans l'espace public.",
-   "auto": true,
-   "addedAt": "2026-12-04T05:49:12+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilise ce type d'initiative pour libérer la parole des mères sur leur vécu de l'allaitement et leur rapport au regard des autres dans l'espace public.",
-    "Soutiens les parents dans leur confiance en eux pour nourrir leur bébé, quel que soit leur choix, en créant un espace d'échange bienveillant et sans jugement.",
-    "Oriente les familles vers des professionnels formés ou des consultantes en lactation en cas de difficultés techniques ou médicales liées à l'allaitement."
    ],
    "summaryAI": true,
    "enriched": true
