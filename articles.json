@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:38:56+00:00",
+ "updatedAt": "2026-12-31T12:56:04+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -12,12 +12,11 @@
   "Google Actualités (recherches par mots-clés)"
  ],
  "errors": [
-  "CNGOF : <unknown>:11:2: mismatched tag",
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "Lecture des pages interrompue (temps écoulé), reprise à la prochaine collecte",
-  "IA : 0 article(s) résumé(s) et commenté(s)"
+  "24 page(s) d'articles lue(s)",
+  "IA : 24 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -366,7 +365,15 @@
   "a-015d7f612526": "2026-12-24",
   "a-5724863f49bf": "2026-12-24",
   "a-d5efa614fa17": "2026-12-22",
-  "a-3a8488d8a03c": "2026-12-26"
+  "a-3a8488d8a03c": "2026-12-26",
+  "a-246f6144d6bd": "2026-12-31",
+  "a-009cac58c9d9": "2026-12-31",
+  "a-daacc8e9cbc9": "2026-12-30",
+  "a-938098d3dedf": "2026-12-30",
+  "a-4150100c5e84": "2026-12-30",
+  "a-04c9f3d4da7f": "2026-12-30",
+  "a-656a6f635ef0": "2026-12-30",
+  "a-942b984d0a02": "2026-12-18"
  },
  "articles": [
   {
@@ -750,17 +757,46 @@
    "enriched": true
   },
   {
-   "id": "a-04b6e864ecbb",
+   "id": "a-abc540c4ccfc",
    "category": "sci",
    "priority": false,
-   "title": "Vous attendez un bébé en 2027 ? Ces 5 aides financières à ne pas oublier avant et après sa naissance",
+   "title": "Rappel produit : ces lingettes bébé peuvent provoquer des infections, ne les utilisez pas",
    "source": "Magicmaman",
+   "date": "31 décembre 2026",
+   "sortDate": "2026-12-31",
+   "url": "https://www.magicmaman.com/rappel-produit-ces-lingettes-bebe-peuvent-provoquer-des-infections-ne-les-utilisez-pas,3788921.asp",
+   "summary": "Un rappel produit concerne des lingettes pour bébé de la marque U Tout petits bio en raison d'une contamination bactérienne et d'un risque d'infection. Les références précises incluent un code-barres, un numéro de lot et une date limite d'utilisation bien spécifiques.",
+   "auto": true,
+   "addedAt": "2026-12-31T12:56:04+00:00",
+   "pageRead": true,
+   "points": [
+    "Informez rapidement les parents que vous accompagnez de l'existence de ce rappel de lingettes pour éviter tout risque infectieux.",
+    "Encouragez les familles à vérifier régulièrement les plateformes officielles de signalement des produits de puériculture.",
+    "Rappelez en cas de doute ou de symptôme cutané de consulter un professionnel de santé et non de poser un diagnostic."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-9421ae05eb51",
+   "category": "sci",
+   "priority": false,
+   "title": "Célébration de la Semaine Mondiale de l’Allaitement Maternel à Diffa : Le gouverneur appelle à une forte mobilisation dans la sensibilisation sur les bienfaits de l’allaitement maternel",
+   "source": "Le Sahel.org",
    "date": "30 décembre 2026",
    "sortDate": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2RkZlpKaTlicmJsbGxkQmtRam5wZm00bWFMMmNhVkdCOU9fSTdpVkZSdFVFREhmNzhkYTdNbVZjdUpOZmhkOWRHbmZtQmNSWnN1bEpFaTBJZ21OZXBSV3lhWmhneXNXeVJNTlhWdHFwUlJMSF93MEswbENaX295SDdRcENDN2Y0dVdMbmpVVmRpTVpPSVFocFRvblFXanJqWE5EcmNWMWVfX1VrWE5KQUdianBWYWFuZ0pYcnFUM1NhelJabURVeVVQRWJYakFtcGVr?oc=5",
-   "summary": "",
+   "url": "https://www.lesahel.org/celebration-de-la-semaine-mondiale-de-lallaitement-maternel-a-diffa-le-gouverneur-appelle-a-une-forte-mobilisation-dans-la-sensibilisation-sur-les-bienfaits-de-lallaitement-ma/",
+   "summary": "La Semaine mondiale de l'allaitement maternel a été célébrée pour sensibiliser aux bienfaits de cette pratique pour le nourrisson et la mère. Les autorités locales et sanitaires ont souligné une augmentation de l'allaitement maternel exclusif chez les moins de six mois entre 2022 et 2025.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Servez-vous de ces données pour encourager les parents en valorisant les bienfaits de l'allaitement tout en restant à l'écoute de leurs choix personnels.",
+    "Adaptez votre accompagnement en proposant un espace d'échange bienveillant sur les difficultés possibles des premiers jours, sans jamais imposer de méthode.",
+    "Rappelez que le suivi médical et les conseils techniques sur l'allaitement relèvent des professionnels de santé qualifiés, tels que les sages-femmes ou les consultantes en lactation."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-aa506148440b",
@@ -779,6 +815,27 @@
     "Vous pouvez aborder l'importance de l'hygiène et de la sécurité alimentaire avec les parents lors des discussions sur l'alimentation des tout-petits.",
     "Rappelez que les recommandations de santé publique en matière d'alimentation reposent sur des avancées scientifiques historiques qu'il est utile de connaître.",
     "Restez dans votre rôle informatif et d'écoute, sans vous substituer aux recommandations médicales officielles concernant les produits laitiers et l'alimentation infantile."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-ab5822c69b3a",
+   "category": "sci",
+   "priority": false,
+   "title": "Pieds froids, mains froides : faut-il s’inquiéter chez bébé ?",
+   "source": "Parents.fr",
+   "date": "29 décembre 2026",
+   "sortDate": "2026-12-29",
+   "url": "https://www.parents.fr/bebe/sante/pieds-froids-mains-froides-faut-il-sinquieter-chez-bebe-1164269",
+   "summary": "Le système de thermorégulation des nouveau-nés n'est pas totalement mature à la naissance, ce qui peut expliquer la présence d'extrémités froides chez certains jeunes enfants. Selon un pédiatre, toucher la nuque du bébé constitue un indicateur beaucoup plus fiable de sa température corporelle réelle que ses mains ou ses pieds. Des extrémités froides associées à de la fièvre ou à d'autres symptômes inhabituels nécessitent toutefois une vigilance particulière.",
+   "auto": true,
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Rassurez les parents en leur expliquant que des mains ou des pieds froids ne signifient pas forcément que le nouveau-né a froid.",
+    "Conseillez-leur de vérifier plutôt la température de la nuque de leur bébé pour s'assurer de son confort thermique au quotidien.",
+    "Rappelez les limites de votre rôle en incitant les parents à consulter un pédiatre dès que les extrémités froides s'accompagnent de fièvre ou de signes inquiétants."
    ],
    "summaryAI": true,
    "enriched": true
@@ -834,9 +891,17 @@
    "date": "28 décembre 2026",
    "sortDate": "2026-12-28",
    "url": "https://presse.inserm.fr/autisme-inflammation-maternelle-piste-immunitaire/74029/",
-   "summary": "Des chercheurs de l’Inserm, de Sorbonne Université et de l’AP-HP ont identifié chez la souris un mécanisme immunitaire qui pourrait contribuer à certaines formes d’autisme liées à une inflammation maternelle pendant la grossesse. Les premières observations chez deux enfants traités par immunothérapie restent à…",
+   "summary": "Des chercheurs ont identifié chez l'animal un mécanisme immunitaire persistant après la naissance en lien avec une inflammation maternelle durant la grossesse, ouvrant de nouvelles pistes thérapeutiques pour certaines formes d'autisme. Ce travail suggère qu'un déficit en lymphocytes T régulateurs chez la mère peut entraîner une inflammation cérébrale chronique chez la descendance. Des observations préliminaires chez l'enfant traité par immunothérapie devront toutefois être confirmées.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Restez extrêmement prudente face à ces pistes de recherche fondamentale et évitez de tirer des conclusions hâtives pour les parents que vous accompagnez.",
+    "Offrez une écoute bienveillante aux mères qui s'inquiètent d'éventuelles complications liées à une infection ou un stress immunitaire pendant leur grossesse.",
+    "Rappelez aux familles que toute question relative aux troubles du développement ou aux traitements médicaux relève exclusivement du corps médical."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-2f12be4d3dca",
@@ -855,6 +920,27 @@
     "Intégrer une vigilance accrue face aux signes de fatigue intense et de tristesse pour libérer la parole des jeunes parents sans émettre de diagnostic.",
     "Connaître les ressources locales et les professionnels spécialisés pour orienter rapidement les mères en souffrance vers une prise en charge adaptée.",
     "Rappeler aux parents que la doula offre un soutien émotionnel non médical et qu'elle ne se substitue pas aux psychologues ou médecins."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-0e3a8222ff6f",
+   "category": "sci",
+   "priority": false,
+   "title": "Les fillettes nées par césarienne ont plus de chance d'être en surpoids que les autres enfants",
+   "source": "Magicmaman",
+   "date": "27 décembre 2026",
+   "sortDate": "2026-12-27",
+   "url": "https://www.magicmaman.com/les-fillettes-nees-par-cesarienne-ont-plus-de-chance-d-etre-en-surpoids-que-les-autres-enfants,3788828.asp",
+   "summary": "Une étude portant sur plus de 64 000 enfants au Japon indique que les petites filles nées par césarienne présenteraient une probabilité légèrement accrue de développer un surpoids entre 3 et 6 ans par rapport à celles nées par voie basse. Ce constat statistique persiste même après ajustement selon divers facteurs maternels tels que le tabagisme ou le diabète. Les auteurs précisent qu'à l'âge de 6 ans, un surpoids a été constaté chez un pourcentage un peu plus élevé d'enfants nés par césarienne.",
+   "auto": true,
+   "addedAt": "2026-12-31T12:56:04+00:00",
+   "pageRead": true,
+   "points": [
+    "Tu peux aborder cette information sans culpabiliser les parents, en gardant à l'esprit qu'il s'agit de tendances statistiques globales et non d'une fatalité individuelle.",
+    "Rappelle aux parents que le mode de naissance ne fait pas tout et que les habitudes de vie et l'alimentation globale de l'enfant restent les facteurs clés de sa santé.",
+    "Veille à ne jamais poser de diagnostic de surpoids ou commenter la corpulence des enfants, ce domaine relevant strictement des professionnels de santé."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1924,118 +2010,87 @@
    "enriched": true
   },
   {
-   "id": "a-2d3adca94a46",
-   "category": "sci",
+   "id": "a-271aa0cf4ace",
+   "category": "pol",
    "priority": false,
-   "title": "Grossesse végane vs alimentation tradi : une étude sur 10 338 naissances remet en cause les risques supposés pour le futur bébé",
+   "title": "Congé supplémentaire de naissance : organiser l’absence dans l’équipe",
+   "source": "business-times.fr",
+   "date": "31 décembre 2026",
+   "sortDate": "2026-12-31",
+   "url": "https://business-times.fr/conge-naissance-organiser-absence-equipe/",
+   "summary": "Le congé supplémentaire de naissance est accessible depuis juillet 2026 pour une durée d'un à deux mois par parent, pouvant être fractionné. Il nécessite un délai de prévenance d'un mois envers l'employeur et doit généralement débuter dans les neuf mois suivant l'arrivée de l'enfant. Cette organisation implique d'anticiper l'absence au sein de l'équipe professionnelle pour préserver les droits du salarié.",
+   "auto": true,
+   "addedAt": "2026-12-31T12:56:04+00:00",
+   "pageRead": true,
+   "points": [
+    "Abordez avec les co-parents la question de l'organisation professionnelle et des congés pour anticiper le retour à la maison.",
+    "Soutenez les parents dans leur réflexion sur le partage des temps d'engagement auprès du nouveau-né.",
+    "Rappelez que vous informez sur le plan pratique mais que les démarches administratives relèvent des employeurs et des organismes officiels."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-04b6e864ecbb",
+   "category": "pol",
+   "priority": false,
+   "title": "Vous attendez un bébé en 2027 ? Ces 5 aides financières à ne pas oublier avant et après sa naissance",
    "source": "Magicmaman",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://www.magicmaman.com/grossesse-vegane-vs-alimentation-tradi-une-etude-sur-10-338-naissances-remet-en-cause-les-risques-supposes-pour-le-futur-bebe,3784929.asp",
-   "summary": "Une étude irlandaise portant sur plus de 10 000 accouchements compare les issues de grossesse entre des mères végétaliennes et celles ayant une alimentation omnivore. Les résultats montrent qu'il n'y a pas de différence statistiquement significative concernant le poids de naissance ou le taux de prématurité entre les deux groupes.",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://www.magicmaman.com/vous-attendez-un-bebe-en-2027-ces-5-aides-financieres-a-ne-pas-oublier-avant-et-apres-sa-naissance,3788878.asp",
+   "summary": "L'arrivée d'un enfant génère des dépenses importantes pour les familles, compensées en partie par des dispositifs de soutien financier. La prime à la naissance et l'allocation de base de la Paje sont soumises à des conditions de ressources et de calendrier déclaratif strictes.",
    "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
+   "addedAt": "2026-12-30T12:38:56+00:00",
    "pageRead": true,
    "points": [
-    "Aborder les choix alimentaires pendant la grossesse avec bienveillance, sans culpabiliser les parents qui font le choix du véganisme.",
-    "Offrir un espace d'écoute pour les questionnements nutritionnels tout en rappelant que le suivi médical et diététique relève des professionnels de santé qualifiés."
+    "Aidez les futurs parents à anticiper les démarches administratives précoces indispensables pour le versement des aides de la CAF.",
+    "Offrez un espace d'écoute bienveillant sur la charge mentale et financière liée à l'arrivée d'un nouveau-né.",
+    "Orientez les familles vers les organismes compétents pour le calcul de leurs droits sans vous substituer aux assistants sociaux."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-afc95e0b8909",
-   "category": "sci",
+   "id": "a-42fab81d9421",
+   "category": "pol",
    "priority": false,
-   "title": "SALMA Software favorise la numérisation de l’allaitement maternel grâce à une technologie clinique spécialisée",
-   "source": "Girona Notícies",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://gironanoticies.com/fr/salma-software-favorise-la-numerisation-de-lallaitement-maternel-grace-a-une-technologie-clinique-specialisee/",
-   "summary": "Une nouvelle plateforme numérique spécialisée intègre des outils cliniques et de l'intelligence artificielle pour centraliser le suivi des consultations en allaitement maternel. Cet outil relie les données de la mère et du nourrisson pour évaluer conjointement la douleur, la prise du sein et la courbe de poids. Elle permet de documenter précisément l'évolution des consultations entre différents professionnels de santé.",
+   "title": "Jean-Luc Mélenchon veut un congé parental unique obligatoire pour les parents: \"Les hommes sont visés\", tacle Joëlle Dago-Serry",
+   "source": "RMC",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://rmc.bfmtv.com/actualites/societe/jean-luc-melenchon-veut-un-conge-parental-unique-obligatoire-pour-les-parents-les-hommes-sont-vises-tacle-joelle-dago-serry_AN-202612300330.html",
+   "summary": "Un responsable politique propose de remplacer les congés maternité et paternité actuels par un congé d'accueil unique et obligatoire de vingt semaines pour chaque parent dès la naissance. Cette proposition suscite des réactions contrastées sur la durée et le caractère obligatoire de ce dispositif pour les familles.",
    "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
+   "addedAt": "2026-12-31T12:56:04+00:00",
    "pageRead": true,
    "points": [
-    "Vous pouvez encourager les parents à noter l'évolution des tétées et du poids de leur bébé pour faciliter le dialogue avec les professionnels de santé.",
-    "Restez attentive aux indicateurs de réussite de l'allaitement tout en orientant vers des professionnels qualifiés en cas de difficultés cliniques.",
-    "Rappelez que l'évaluation médicale de l'allaitement concerne à la fois le bien-être de la mère et la santé du nouveau-né."
+    "Vous pouvez échanger avec les parents sur leurs besoins en matière de temps partagé après l'arrivée de l'enfant et sur l'évolution des droits sociaux.",
+    "Rappelez que ces propositions relèvent du débat politique et que vous n'avez pas vocation à prendre position sur les réformes législatives.",
+    "Invitez les parents à se tourner vers les organismes officiels pour connaître leurs droits actuels en matière de congés."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-7cb5a31ac4dd",
-   "category": "sci",
+   "id": "a-fef3b415fe37",
+   "category": "pol",
    "priority": false,
-   "title": "Malocide, Daraprim : les points à connaître en cas de grossesse",
-   "source": "Le Moniteur des pharmacies",
-   "date": "8 décembre 2026",
-   "sortDate": "2026-12-08",
-   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse",
-   "summary": "En raison d'une rupture de stock prolongée d'un médicament indiqué dans le traitement de la toxoplasmose grave, une spécialité alternative importée est dispensée en ville. Le laboratoire et les autorités sanitaires rappellent aux professionnels de santé les consignes de sécurité, de vigilance et les informations spécifiques liées à la grossesse pour ce traitement. Ces actualisations réglementaires encadrent la prise en charge médicamenteuse des femmes enceintes concernées.",
+   "title": "Présidentielle 2027 : LFI souhaite remplacer les congés maternité et paternité par un congé d’accueil de l’enfant d’une durée de 20 semaines",
+   "source": "Le Parisien",
+   "date": "30 décembre 2026",
+   "sortDate": "2026-12-30",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-souhaite-remplacer-les-conges-maternite-et-paternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-30-12-2026-P2EALXFBF5HNLNWUZFXCHT77JU.php",
+   "summary": "Un parti politique souhaite instaurer un congé d'accueil de l'enfant d'une durée de vingt semaines en lieu et place des congés de maternité et de paternité existants. Le texte ne fournit pas d'autres détails sur cette proposition de réforme.",
    "auto": true,
-   "addedAt": "2026-12-08T16:26:58+00:00",
+   "addedAt": "2026-12-31T12:56:04+00:00",
    "pageRead": true,
    "points": [
-    "Informez-vous sur les questions de santé publique et les ruptures de médicaments pour mieux comprendre les contextes de stress que peuvent vivre les femmes enceintes.",
-    "Ne donnez jamais d'avis sur la substitution ou la prise de traitements, et orientez systématiquement les parents vers leur médecin ou leur pharmacien.",
-    "Soutenez l'écoute émotionnelle des futures mères confrontées à des parcours de soins rendus complexes par des tensions d'approvisionnement."
+    "Restez à l'écoute des questionnements des futurs parents concernant l'organisation de leur reprise professionnelle et de leur temps de partage.",
+    "Précisez aux familles que les modalités pratiques et le cadre légal actuels des congés parentaux demeurent inchangés malgré les annonces politiques."
    ],
    "summaryAI": true,
    "enriched": true
-  },
-  {
-   "id": "a-daacc8e9cbc9",
-   "category": "pol",
-   "priority": false,
-   "title": "Yvelines : l’HPOP renforce le suivi des femmes enceintes",
-   "source": "mesinfos",
-   "date": "30 décembre 2026",
-   "sortDate": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYURybk5NdTdfWk9NME9wT3VacTdxd0xySTVaTTRiZXFhM2UycnFjakMwRC1hX1pQQXU4RllIc00tSV9MaVd6emY4ZEExXzFGRTRzZTk2bFJPUmM1QlpCNk40ckRWUUpySloySENBT00tWTNhcUxBdVFucDg4aEhpbVgzUm44Z3NiRldzWk1pd29WY0tJTXg4R016NWhLTUhaOVE?oc=5",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
-  },
-  {
-   "id": "a-938098d3dedf",
-   "category": "pol",
-   "priority": false,
-   "title": "Congés maternité et paternité obligatoires : ce que propose Jean-Luc Mélenchon",
-   "source": "Zinfos974",
-   "date": "30 décembre 2026",
-   "sortDate": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tSRTM2WDFVTDdsb3o4Ul9CdDlKRlR6b0N0SzlMZS1SR1hlZTlnT0FHWTgwcUpmR0RmSkwwazVobEdkN2NFdGRQdkE5R2V1bmFoLVpGTGh6YXpUZTJ4dHFzMUhFS1dBZlQ4U1JpTEktc3RXVnEyelBqQmxSLWd5djJ0RTBmNEdHTC1NbmEtcWxJMjB4Y0pnWFJnVVdZaDR2TGlRWS1B?oc=5",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
-  },
-  {
-   "id": "a-4150100c5e84",
-   "category": "pol",
-   "priority": false,
-   "title": "Ziguinchor : deux ans de prison ferme requis contre quatre sages-femmes poursuivies pour avortements clandestins",
-   "source": "Pressafrik",
-   "date": "30 décembre 2026",
-   "sortDate": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQkxaV1FhWWpnX18yVVJ6QUlDS0NLN01Od1paTGxSMVZXa1BUTlM2V2tyTVRPVHhrQVhWZzR3VlpZNkNJXzdoZW9zUzlES3J6LVo5QTlBdE5maHR4bno0TkloU0dwR2ktUDJkRHlMS2ROZVJqRUFFZFIzV19sRFZPWWhrNDJLR0hxbW1YUjRtdzhLOE13T2taS1U0V1pjWVFza0MtcFpVOVVwaTQ3eWhqdlVrVFVZNTNfeGp2a3E2RVctQVE5RU0yazVaN2ZzRkNvQVVzbXoyVXpsV3kyX0FCTGlFSEU?oc=5",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
-  },
-  {
-   "id": "a-04c9f3d4da7f",
-   "category": "pol",
-   "priority": false,
-   "title": "🇸🇳 Ziguinchor : deux ans de prison ferme requis contre quatre sages-femmes poursuivies pour avortements clandestins",
-   "source": "Netcomsn",
-   "date": "30 décembre 2026",
-   "sortDate": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblFEdDktSUlUeU1vNV9wSHljVjROTzZQWUtnUUstVDY4bk12YUNGQVRKTGxxa1NnUW1COHZEQUJqQW1LWlJVWGxuQU1qZlF3b0dJZHlmdFNxbVFjaUMyYldQWXozbVlKYWYwcTM4cWVPQkY0SFNsUXN5TUNZbmpXaVdFN2NjWlJGOWY0?oc=5",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
   },
   {
    "id": "a-7d1715504311",
@@ -2066,10 +2121,18 @@
    "source": "ladepeche.fr",
    "date": "29 décembre 2026",
    "sortDate": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSUp0OVRINFZIdlU5RnB6SFJTUkFYN1JzVklRZnVHclJBT0RFZzNGTGh0REtyTUJwT1laZ3BWc2xVOGdqTTNfY0QxTTVzQU1zdVV2ODFQYWNzRTQzVmlMSkdQZThUcTllaV81blBxampiX2E1dUszNUwwMXpLRmZtVkdXMkNMQWZkSGdxTDFXRE12Qm5KU1p0TG9wd3lUU2cybUt1dGNrQkY2VjFkT3QtLVNhV3lwdW5sUTBRdXZCZTlBcExiQUpUMkhBaktReUpKT0QyN1NiS2EtcnZBLWdxZGtta0NIM0s1a0NubXd0UkxNTElBc29NakJ4S2ZLR0FnaUVQM284b3dPcE82NFA2SWN1UDlHUlFtNldhTklxU2l2R1Mx?oc=5",
-   "summary": "",
+   "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
+   "summary": "Un candidat à l'élection présidentielle propose de fusionner les congés de maternité et de paternité en un congé d'accueil obligatoire de vingt semaines pour les deux parents. Les modalités de financement et d'indemnisation de ce dispositif doivent être précisées ultérieurement.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilisez ce type d'actualité pour valider l'importance du co-parent et du temps partagé auprès du nouveau-né dans les discussions avec les couples.",
+    "Maintenez une posture neutre en évitant tout commentaire partisan sur les programmes politiques évoqués par les parents.",
+    "Orientez les familles vers les professionnels administratifs compétents pour toute question relative au calcul de leurs indemnités actuelles."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-52211e38c737",
@@ -2077,12 +2140,20 @@
    "priority": false,
    "title": "Prime de naissance CAF : plafonds, montants et conditions 2027",
    "source": "Aide-Sociale.fr",
-   "date": "29 décembre 2026",
-   "sortDate": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ecl8wNzNRY1RyUFk2RWpESmdNMWRZLVhhU3ZRMm5sdnAzWjk2UVBtZk9JM3hEREV2dDQ0QlZCaHdabmh3VTFlalVoWVVzZjg2dzJFb2lYazFuc2ZqTXc1bkl4VzZtQWd6ekRra1RlTmxINkNTQm80?oc=5",
-   "summary": "",
+   "date": "28 décembre 2026",
+   "sortDate": "2026-12-28",
+   "url": "https://www.aide-sociale.fr/la-prime-a-la-naissance-et-adoption-caf/",
+   "summary": "La prime de naissance de la CAF aide les familles à faire face aux dépenses liées à l'arrivée d'un enfant sous réserve de respecter des conditions de ressources. Le calcul de cette aide s'appuie sur les revenus perçus deux ans avant la date de versement, en prenant en compte le nombre de parts du foyer dès le début du sixième mois de grossesse. D'autres primes de naissance versées par des mutuelles ou des organismes professionnels peuvent par ailleurs s'y cumuler sans condition de ressources.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Informez les parents sur l'existence de cette aide financière administrative pour les aider à anticiper sereinement les démarches du septième mois de grossesse.",
+    "Aidez les familles à s'orienter dans leurs recherches d'informations administratives sans vous substituer aux organismes officiels comme la CAF.",
+    "Rappelez aux parents que les aspects budgétaires et réglementaires dépendent uniquement des institutions et nécessitent de vérifier les critères propres à chaque situation."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-d153f0769342",
@@ -2365,10 +2436,18 @@
    "source": "Midi Libre",
    "date": "23 décembre 2026",
    "sortDate": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWVhzRjVQdjJFckMtR0dJLWJINVg2b2RMcnhHLU5TMnNXQlNVV2VZaUlXUmNZdDU5LWFmbi1US24yUl9QbEo2RHZHQldBN2gxclRYajBoMk9NMFdLekE4U0YtVVYtY2x5MzRySWk5TE9EZHRvcmYwZDlpVkk3eXEwNDVGbVVKa0FnNzN3NEJ0X2NVZnFFcDhZQXFVR0RDb01rT3JCMGhtNVFyX0FUZlhvUkxuV2wyYlBjTHdDTV9vU2JSN1hZN0I0UmoxSlNXdkg2R1dPQmhmbjB2VVNSY2h1VUdiNGwwNmR5TVBLb3llaDFlRXNCWVZPZlBia1pFZw?oc=5",
-   "summary": "",
+   "url": "https://www.midilibre.fr/2026/12/23/a-peine-lancee-la-petition-pour-le-maintien-des-postes-de-sages-femmes-a-la-maternite-dales-depasse-les-mille-signatures-13717011.php",
+   "summary": "Le centre hospitalier Alès-Cévennes prévoit une réduction de ses effectifs de sages-femmes à compter du 1er janvier 2027, passant de 28 à 24,8 équivalents temps plein. Face à cette diminution, les professionnels de santé se mobilisent à travers une pétition pour dénoncer la fragilisation potentielle des urgences obstétricales, du suivi en suites de couches et des ateliers de préparation à la parentalité. La direction justifie cette décision par la nécessité de s'adapter aux équilibres financiers et à l'organisation interne de l'établissement.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Sois attentive aux difficultés d'accès aux maternités locales et aux tensions croissantes dans les équipes médicales qui peuvent impacter le ressenti des parents.",
+    "Aide les parents à anticiper leur parcours de soins en les encourageant à se renseigner tôt sur les ressources disponibles près de chez eux.",
+    "oriente les familles vers des structures de soutien ou des associations locales pour pallier le manque de temps potentiel du personnel hospitalier, sans jamais critiquer l'organisation médicale."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-6173a16504d0",
@@ -2378,10 +2457,18 @@
    "source": "InfOccitanie",
    "date": "23 décembre 2026",
    "sortDate": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGRjZGxUNXZQdHl6Q2dMa04xeEotdGp6VEM3SmlrQ3hHWWFZNWpLV2RRaDdEN2k5VXhRaU1hbGhKbm92VXFuczdtODlzNDRNVldyTjlhcllBTWJ0aFFZNTRhS0NvQUVSN0VKM29jRTNqb3lldjB5YXJCY05UeWJlWUZLUDhIelRwRUE?oc=5",
-   "summary": "",
+   "url": "https://infoccitanie.fr/ales-que-change-la-baisse-des-sages-femmes-a-la-maternite/",
+   "summary": "La maternité du centre hospitalier Alès-Cévennes fait face à une réduction de son équipe de sages-femmes programmée pour le début d'année, sur fond de baisse des naissances constatée dans le département au cours de la dernière décennie. Les soignantes alertent sur les risques d'allongement des délais d'attente et de diminution du temps consacré à la prévention et à l'accompagnement des familles. Elles soulignent que cette réorganisation fragilise un service polyvalent comprenant la gynécologie, l'obstétrique et la pédiatrie.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilise ces contextes tendus pour rassurer les parents sur l'importance d'exprimer leurs besoins et de poser leurs questions lors des consultations prénatales.",
+    "Propose un espace d'écoute et d'information complémentaire pour rassurer les futurs parents qui s'inquiéteraient du climat dans les maternités.",
+    "R rappelle clairement aux familles que la doula ne remplace en aucun cas le suivi médical ou la présence des sages-femmes au sein de l'hôpital."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-d9261e5243e2",
@@ -3175,19 +3262,6 @@
    "enriched": true
   },
   {
-   "id": "a-9421ae05eb51",
-   "category": "soc",
-   "priority": false,
-   "title": "Célébration de la Semaine Mondiale de l’Allaitement Maternel à Diffa : Le gouverneur appelle à une forte mobilisation dans la sensibilisation sur les bienfaits de l’allaitement maternel",
-   "source": "Le Sahel.org",
-   "date": "30 décembre 2026",
-   "sortDate": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOcnNEQ2ZQZ1pUN2w3cGNrOGdZWGdaa0FxNFh0d0NuTjg2emctcE85ZHJUQWJPcW9IWDVYR3psZlFEbkpraVdrOHV4eDBoR2FUS3Nzd3Q4bTNfdjAzRVlOVGtRLTc1LWhPaldnQ0ZvS3NKZmxUdHdqbWZSQzhTbU5oZUJ6Xy1mWkFrYVJ2QTlGUFRXS28xTTZPVE5HUXZhSDV2RXRpb3J3bTN0MHJJa3pYNmtRYnR0UnJycDNXRjRRME9XeGktcE5Zd3AxSkhOczFwd3JMZFc4cTVaVmU0UGthUUpFbmJOcEp3QS1iSmQ5MjBOUEctc1VoSWVITVNJUEg3REtSeThFN2FzQVFqek5mMVItYUV6MzEwUlJXcGhiZFczZGdHdUNv?oc=5",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
-  },
-  {
    "id": "a-61eab309ec8b",
    "category": "soc",
    "priority": false,
@@ -3216,10 +3290,18 @@
    "source": "Femme Actuelle",
    "date": "29 décembre 2026",
    "sortDate": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRG1SRDJ2M0ZNMjFqOFBFbGVZcmlMZURmVHVSRFk2THJpTVVYeVh2anVORlhIRmk5c0ZRU2I4V2x6amxnTTZhVUdxQUk2MVJZc3VUQmNaN0lOdkQ5Z1JqWUpNN2diMnlpYVVoX2VXVHBycXFJZzlqY1NUcEYtTm50UUtjZEV0Rjc5c0M3d0tUek5PeGtDUVVWcjB3OXhkM0h1U0g2R1hoSl9LcnhhQ0FmSjltWXVPREd3dkNCVmNzZWZVSFhlV2JNUzBuR1I3SUNJMUpYbFl4Q01ZWnhjbEptYl9Hcy1ZZVUzTXJoMmhnWWlLRE1TaFJDQV9YdjRNWDB1U3l1NTZB?oc=5",
-   "summary": "",
+   "url": "https://www.femmeactuelle.fr/actu/news-actu/je-ne-peux-plus-me-voir-en-peinture-alice-maries-au-premier-regard-bouleversee-par-sa-prise-de-poids-apres-son-accouchement-2214499",
+   "summary": "Une jeune mère partage publiquement ses difficultés émotionnelles et sa détresse corporelle liées à la prise de poids survenue pendant et après sa grossesse. Elle entreprend une démarche personnelle de reprise d'activité physique pour surmonter cette période délicate du post-partum.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Ouvrez un espace de dialogue bienveillant avec les mères sur l'image corporelle et les bouleversements physiques du post-partum.",
+    "Accueillez la charge émotionnelle et les pleurs sans chercher à minimiser leur vécu corporel ou à donner des injonctions de perte de poids.",
+    "Rappelez que l'accompagnement d'une doula est non médical et encouragez les mères à consulter des professionnels de santé qualifiés en cas de mal-être persistant."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-a0ae77add3a8",
@@ -3229,23 +3311,18 @@
    "source": "Togo Scoop",
    "date": "29 décembre 2026",
    "sortDate": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXRUX3paemQ2UVAwOEpJRXlsTG1pekVNejNwcTRETHdNemxIVmJITVNoVkdrTU5CTG1XZ2djSm9MbWxFaXpLTmd1TDI2ZzFCcHVkdjl5RWRWX1h5YUVhOHZxZ3hIWUZMM3BRSW5qTGJSa2p4WF9VN2RmZncxQ2FCcGt6dlpXLWFSUGtUXzBRYUZMRzBaTy1fc2plTl9ZRFpKYjExYjNmZEZiWmlSZDRZblJfOW5PVU9IVFE?oc=5",
-   "summary": "",
+   "url": "https://togoscoop.tg/chr-de-dapaong-apres-le-deces-dun-nouveau-ne-des-accusations-de-negligence-secouent-la-maternite/",
+   "summary": "Un nouveau-né est décédé au CHR de Dapaong après une prise en charge jugée tardive et difficile par les parents, provoquant une vive polémique sur les réseaux sociaux. La famille dénonce des délais d'attente prolongés et des manquements de la part du personnel soignant de la maternité. Cet événement met en lumière la détresse des parents face au parcours de soins hospitalier.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
-  },
-  {
-   "id": "a-ab5822c69b3a",
-   "category": "soc",
-   "priority": false,
-   "title": "Pieds froids, mains froides : faut-il s’inquiéter chez bébé ?",
-   "source": "Parents.fr",
-   "date": "29 décembre 2026",
-   "sortDate": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTVMbE1pd2JlOFVuZDRsNmo3d2hraUU2WkRwWE9lLVhqbkZaQmhxbDAxVHdaQVZJc0Y1RlJycEhwWkRtcTY3LU1DcDd1QXJSSHY0YnBoUk5QamNkX0gxS2s3UXdOVnZQNTJuTGFPM3c3czhKTE9uRWc0Tkk3QkU2TzRWVzVSVmhaUllvdTQ2MXk0N1d3cm8xMzRLRlVaQQ?oc=5",
-   "summary": "",
-   "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Offrez un espace d'écoute sécurisant pour permettre aux parents d'exprimer leurs craintes ou leurs mauvais souvenirs liés à la prise en charge en maternité.",
+    "Rappelez aux parents que vous n'êtes pas habilitée à juger les pratiques médicales ou à enquêter sur un établissement de santé en cas de litige.",
+    "Orientez systématiquement les familles vers des professionnels de santé qualifiés ou des structures de médiation en cas de doute sur la qualité des soins reçus."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-f04676d938bc",
@@ -3255,10 +3332,18 @@
    "source": "Biba Magazine",
    "date": "29 décembre 2026",
    "sortDate": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNamh2UGtHNGljR3BVelNnajlOc0JGeGwwdnBBenBjYUUyelFtTTBrb3cwc3NrTXJ5SUtVd0RkUlVIMGk2SFk0WmdWcW1IY3loeUNFajcyV2pGV1IzRk1zY3dnTmdPaDU2ZmxBOHpid1BUclJWMm1RNEgxMzNYbHUxUWpYQlF4T2UwRXg1aU9ybWhnN2Y5OHlBNWhCYVRKRUNENHNKRkFyd3VaNS1DYWRNTlN5OEdCWGlKNWtYRFg2bXJUcFZ4a0lFUzhjVTBZa1NJejF6bXp5WnRxcVpJbk5Ib0JVQzNtbUlDOXloRFVzUUxpdlg0cmFzSHo0REFLWHQza2hqdTln?oc=5",
-   "summary": "",
+   "url": "https://www.bibamagazine.fr/lifestyle/mes-proches/2027-les-cadeaux-pratiques-et-indispensables-a-offrir-a-de-jeunes-parents-pour-faciliter-leur-quotidien-avec-bebe-543550.html",
+   "summary": "L'arrivée d'un premier enfant bouleverse le quotidien des jeunes parents en raison de la nouvelle organisation et du manque de sommeil. Pour les soutenir, les cadeaux pratiques axés sur l'optimisation du temps et le confort quotidien sont privilégiés par rapport aux objets traditionnels. Les équipements facilitant l'alimentation, comme les tire-laits adaptés, ainsi que le matériel de surveillance s'imposent comme des indispensables.",
    "auto": true,
-   "addedAt": "2026-12-30T12:38:56+00:00"
+   "addedAt": "2026-12-30T12:38:56+00:00",
+   "pageRead": true,
+   "points": [
+    "Discutez avec les futurs parents de la réalité logistique des premières semaines pour les aider à anticiper leurs véritables besoins matériels.",
+    "Valorisez les aspects pratiques et le confort au quotidien dans vos conseils, sans pour autant recommander de marques commerciales spécifiques.",
+    "Gardez à l'esprit que le choix du matériel relève des préférences des parents et qu'aucun équipement ne remplace le soutien relationnel et émotionnel."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-938945df0682",
