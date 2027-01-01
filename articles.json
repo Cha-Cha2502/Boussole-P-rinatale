@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T12:56:04+00:00",
+ "updatedAt": "2027-01-01T13:28:43+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "24 page(s) d'articles lue(s)",
-  "IA : 24 article(s) résumé(s) et commenté(s)"
+  "7 page(s) d'articles lue(s)",
+  "IA : 2 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -1030,6 +1030,27 @@
    "enriched": true
   },
   {
+   "id": "a-ef5436104f06",
+   "category": "sci",
+   "priority": false,
+   "title": "COVID-19 et grossesse et allaitement : une infection antérieure ne diminue pas les chances de succès de la FIV",
+   "source": "Parents.fr",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://www.parents.fr/grossesse/sante/maladies/covid-19-grossesse-et-allaitement-le-lait-maternel-des-meres-qui-ont-recu-le-vaccin-covid-19-contient-des-anticorps-qui-combattent-la-maladie-879963",
+   "summary": "Une étude menée par les CDC américains indique que le risque de mortinatalité est presque doublé chez les femmes enceintes infectées par la Covid-19. Les hypothèses avancées pour expliquer ce phénomène incluent l'impact du virus sur l'oxygénation, la baisse de la tension artérielle diminuant le flux placentaire, ainsi que l'inflammation liée aux formes graves.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder l'importance des mesures de prévention et d'écoute des inquiétudes des futures mères face aux risques infectieux.",
+    "Rappeler aux parents que les questions médicales liées à la Covid-19 relèvent strictement de l'équipe de soins.",
+    "Offrir un espace de parole sécurisant pour exprimer l'anxiété liée aux complications de la grossesse sans céder à la panique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-65fe84349daa",
    "category": "sci",
    "priority": false,
@@ -1989,27 +2010,6 @@
    "enriched": true
   },
   {
-   "id": "a-b33752a7f855",
-   "category": "sci",
-   "priority": false,
-   "title": "Il y a 2500 ans, les bébés de cette colonie grecque tétaient jusqu'à 4 ans et mangeaient solide à 3 mois",
-   "source": "Science et vie",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.science-et-vie.com/science-et-culture/il-y-a-2500-ans-les-bebes-de-cette-colonie-grecque-tetaient-jusqua-4-ans-et-mangeaient-solide-a-3-mois-268053.html",
-   "summary": "Une étude archéologique menée sur une ancienne colonie grecque en Sicile montre que les nourrissons recevaient des aliments solides dès l'âge de 3 à 4 mois tout en continuant à être allaités. L'analyse isotopique des os révèle également que le sevrage total intervenait en moyenne autour de 3 ans et 10 mois.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Utilise ces données historiques pour déculpabiliser les parents sur la grande diversité des pratiques d'alimentation infantile à travers le temps.",
-    "Soutiens les parents dans leurs choix d'allaitement long ou de diversification sans porter de jugement, en écoutant leurs besoins propres.",
-    "Redirige systématiquement vers les professionnels de santé (pédiatres, médecins) pour toute question médicale liée au calendrier exact de la diversification alimentaire."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
    "id": "a-271aa0cf4ace",
    "category": "pol",
    "priority": false,
@@ -2466,6 +2466,27 @@
     "Utilise ces contextes tendus pour rassurer les parents sur l'importance d'exprimer leurs besoins et de poser leurs questions lors des consultations prénatales.",
     "Propose un espace d'écoute et d'information complémentaire pour rassurer les futurs parents qui s'inquiéteraient du climat dans les maternités.",
     "R rappelle clairement aux familles que la doula ne remplace en aucun cas le suivi médical ou la présence des sages-femmes au sein de l'hôpital."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-6e6f96da7e97",
+   "category": "pol",
+   "priority": false,
+   "title": "Les pères et les coparents bénéficieront de cinq jours de congé de naissance supplémentaires, mais ne pourront les prendre qu'à partir d'avril 2027",
+   "source": "Business AM",
+   "date": "23 décembre 2026",
+   "sortDate": "2026-12-23",
+   "url": "https://fr.businessam.be/les-peres-et-les-coparents-beneficieront-de-cinq-jours-supplementaires-de-conge-de-naissance-mais-ne-pourront-les-prendre-qua-partir-davril-2027/",
+   "summary": "Le gouvernement fédéral a approuvé un projet de loi prolongeant le congé de naissance de cinq jours pour les pères et coparents, applicable aux enfants nés dès janvier 2026 mais effectif en avril 2027. Cette mesure concerne les salariés, indépendants et fonctionnaires, avec une indemnisation plafonnée, et vise à favoriser l'équilibre entre vie familiale et professionnelle.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true,
+   "points": [
+    "Informer les couples sur l'évolution des droits au congé de naissance pour les aider à anticiper l'organisation du post-partum.",
+    "Soutenir la place du coparent et encourager son implication dès les premiers jours suivant le retour à la maison.",
+    "Orioter les familles vers les organismes compétents ou les services RH pour toute question relative aux indemnités et aux démarches administratives."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3241,25 +3262,74 @@
    "enriched": true
   },
   {
-   "id": "a-a5cbf631b516",
-   "category": "pol",
+   "id": "a-c56e771f96e3",
+   "category": "soc",
    "priority": false,
-   "title": "D’ici 2029, chaque femme enceinte en Angleterre se verra attribuer une sage-femme attitrée : voici le plan de 70 millions de livres de la ministre de la Santé pour réformer les services de maternité",
-   "source": "Secret London",
-   "date": "11 décembre 2026",
-   "sortDate": "2026-12-11",
-   "url": "https://secretldn.com/fr/toutes-les-femmes-enceintes-auront-une-sage-femme-attitree-refonte-des-services-de-maternite-en-angleterre-dici-2029/",
-   "summary": "Le gouvernement britannique prévoit d'investir massivement pour garantir à chaque femme enceinte une sage-femme attitrée d'ici 2029 afin d'améliorer la continuité des soins et la sécurité des naissances. Cette réforme vise notamment à réduire les inégalités d'accès à la santé et à baisser les taux de complications et de mortalité maternelle.",
+   "title": "Le lait maternel change lorsque les mères tombent malades ou sont vaccinées. Qu’est-ce que cela signifie pour les bébés ?",
+   "source": "ma-clinique.fr",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://ma-clinique.fr/le-lait-maternel-change-lorsque-les-meres-tombent-malades-ou-sont-vaccinees-quest-ce-que-cela-signifie-pour-les-bebes",
+   "summary": "Qu’arrive-t-il au lait maternel après une infection ou une vaccination ? Des décennies de recherche offrent des indices sur la manière dont les anticorps protègent les bébés pendant leurs mois les plus vulnérables. Revue : Caractérisation des anticorps du lait maternel après une infection maternelle et une vaccination. Crédit d’image : Onjira Leibe / Shutterstock Dans une […]",
    "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Valorise l'importance d'un suivi personnalisé et stable auprès des parents pour renforcer leur sentiment de sécurité pendant la grossesse.",
-    "Utilise ces informations pour discuter avec les couples de la valeur d'une relation de confiance durable avec les professionnels de santé qui les suivent.",
-    "Rappelle toujours que la sage-femme attitrée assure le suivi médical et que ton rôle de doula est purement complémentaire et non médical."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-ac95f85b4f10",
+   "category": "soc",
+   "priority": false,
+   "title": "Les suppléments d'oméga-3 peuvent aider davantage à lutter contre la dépression après l'accouchement que pendant la grossesse",
+   "source": "Ma Clinique",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://ma-clinique.fr/les-supplements-domega-3-peuvent-aider-davantage-a-lutter-contre-la-depression-apres-laccouchement-que-pendant-la-grossesse",
+   "summary": "Le même supplément d’oméga-3 pourrait-il affecter l’humeur différemment selon le stade de reproduction de la femme ? Les chercheurs examinent les aspects scientifiques des changements hormonaux et de la dépression, de l’adolescence à la ménopause. Mécanismes biologiques par lesquels les œstrogènes et les acides gras oméga-3 (EPA et DHA) convergent pour moduler le risque de dépression […]",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-45d5c25ed483",
+   "category": "soc",
+   "priority": false,
+   "title": "Votre bébé se souviendra-t-il de ses premières fêtes de Noël ? Ce que les chercheurs ont découvert sur sa mémoire",
+   "source": "Magicmaman",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.magicmaman.com/votre-bebe-se-souviendra-t-il-de-ses-premieres-fetes-de-noel-ce-que-les-chercheurs-ont-decouvert-sur-sa-memoire,3788906.asp",
+   "summary": "Les lumières du sapin, les cadeaux, les instants en famille… Votre bébé gardera-t-il un souvenir de ces moments en grandissant ? Les découvertes de chercheurs de l’université de Yale pourraient bien bouleverser nos connaissances sur la mémoire des tout-petits.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-9479b1a71a52",
+   "category": "soc",
+   "priority": false,
+   "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+   "source": "Franceinfo Santé",
+   "date": "31 décembre 2026",
+   "sortDate": "2026-12-31",
+   "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "Le déficit en biotinidase et la galactosémie feront désormais partie des 18 maladies recherchées pour les enfants nés à compter du 1er septembre 2027.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-5c0ec92f0d3b",
+   "category": "soc",
+   "priority": false,
+   "title": "\"Ça a sauvé mon allaitement\" : Floriane, jeune maman, se fait rembourser 60 euros par mois",
+   "source": "Journal des Femmes",
+   "date": "31 décembre 2026",
+   "sortDate": "2026-12-31",
+   "url": "https://www.journaldesfemmes.fr/maman/id/3286503-aide-allaitement/",
+   "summary": "C'est un dispositif de l'Assurance maladie qui gagne à être connu. Il concerne toutes les jeunes mamans et, dans le cas de Floriane, il a été décisif dans la concrétisation de son projet d'allaitement.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true
   },
   {
    "id": "a-61eab309ec8b",
@@ -4406,68 +4476,6 @@
     "Être à l'écoute de l'anxiété des parents face à la fermeture de leur maternité de proximité et aux changements de parcours de soins que cela implique.",
     "Aider les parents à se tourner vers les professionnels médicaux ou les structures de remplacement disponibles pour sécuriser leur fin de grossesse et leur projet de naissance.",
     "Maintenir une posture de soutien émotionnel neutre sans prendre parti dans les débats syndicaux ou politiques locaux liés à la restructuration des soins."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-dc4985ca8814",
-   "category": "soc",
-   "priority": false,
-   "title": "\"Les accouchements s'arrêteront le 12 décembre\" : une maternité ferme, 27 postes supprimés",
-   "source": "France 3 Régions",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/les-accouchements-s-arreteront-le-12-decembre-une-maternite-ferme-27-postes-supprimes-3461306.html",
-   "summary": "La maternité de Mont-Saint-Martin, en Meurthe-et-Moselle, arrêtera les accouchements en décembre 2026 en raison d'un manque d'obstétriciens et d'un nombre de naissances inférieur au seuil réglementaire de trois cents par an. Malgré la mobilisation des équipes et des élus locaux, cette décision de fermeture s'accompagne d'un plan social menaçant vingt-sept postes. Les patientes devront désormais se diriger vers d'autres maternités de la région pour accoucher.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace d'écoute sécurisant aux femmes enceintes impactées par la réorganisation des urgences et des naissances dans leur secteur.",
-    "Inviter les parents à anticiper leur trajet vers la nouvelle maternité de recours pour se sentir plus confiants le jour J.",
-    "R rappeler clairement aux familles que le choix de la structure d'accouchement relève strictement d'une décision médicale et logistique de sécurité."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-aabaede6db81",
-   "category": "soc",
-   "priority": false,
-   "title": "Chloé Valentini : \"Je n'étais pas préparée à ça\", encore à l'entraînement la veille de son accouchement, la championne olympique a repris le sport seulement un mois après la naissance de sa fille",
-   "source": "Closer",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://www.closermag.fr/people/chloe-valentini-je-netais-pas-preparee-a-ca-encore-a-lentrainement-la-veille-de-son-accouchement-la-championne-olympique-a-repris-le-sport-seulement-un-mois-apres-la-naissance-de-sa-fille-3673203",
-   "summary": "Une sportive de haut niveau partage son expérience de la grossesse et son retour rapide à l'entraînement après la naissance de son premier enfant. Elle évoque les difficultés physiques rencontrées durant la gestation, la fatigue, ainsi que la complexité inattendue de sa reprise sportive un mois après l'accouchement.",
-   "auto": true,
-   "addedAt": "2026-12-06T14:16:00+00:00",
-   "pageRead": true,
-   "points": [
-    "Abordez avec les parents le décalage fréquent entre les attentes idéalisées et la réalité physique du post-partum.",
-    "Soutenez l'écoute autour de la fatigue, de la gestion de l'énergie et de la reprise d'activité physique en respectant les limites du corps.",
-    "Rappelez que l'accompagnement de la reprise sportive relève des professionnels de santé qualifiés, tels que les sages-femmes ou les kinésithérapeutes."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1fb5ad277b37",
-   "category": "soc",
-   "priority": false,
-   "title": "Documentaire — Élégie pour Les Lilas",
-   "source": "Public Sénat",
-   "date": "4 décembre 2026",
-   "sortDate": "2026-12-04",
-   "url": "https://www.publicsenat.fr/emission/documentaire/elegie-pour-les-lilas-e0",
-   "summary": "Ce documentaire retrace l'histoire et la fermeture définitive de la Maternité des Lilas, reconnue pour son rôle pionnier dans la démédicalisation de l'accouchement en France. Il met en lumière l'opposition entre les difficultés financières et administratives d'une part, et l'humain, la douceur et l'accompagnement de terrain d'autre part.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Discuter avec les parents de leurs représentations de la physiologie et de leur lieu de naissance idéal, en tenant compte des réalités actuelles du réseau de soin.",
-    "Valoriser l'importance de la présence, de l'écoute et du soutien émotionnel, qui restent au cœur de l'accompagnement périnatal malgré les contraintes institutionnelles."
    ],
    "summaryAI": true,
    "enriched": true
