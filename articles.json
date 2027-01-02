@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T13:28:43+00:00",
+ "updatedAt": "2027-01-02T12:00:05+00:00",
  "sources": [
   "Inserm",
   "Inserm – salle de presse",
@@ -15,8 +15,8 @@
   "UNSSF (sages-femmes) : <unknown>:2:0: syntax error"
  ],
  "journal": [
-  "7 page(s) d'articles lue(s)",
-  "IA : 2 article(s) résumé(s) et commenté(s)"
+  "21 page(s) d'articles lue(s)",
+  "IA : 11 article(s) résumé(s) et commenté(s)"
  ],
  "ignores": {
   "a-8c5e653851e4": "2026-09-23",
@@ -373,7 +373,10 @@
   "a-4150100c5e84": "2026-12-30",
   "a-04c9f3d4da7f": "2026-12-30",
   "a-656a6f635ef0": "2026-12-30",
-  "a-942b984d0a02": "2026-12-18"
+  "a-942b984d0a02": "2026-12-18",
+  "a-21f1a7a8f911": "2027-01-01",
+  "a-6bb35f2299fc": "2027-01-01",
+  "a-331caec0b415": "2027-01-01"
  },
  "articles": [
   {
@@ -757,6 +760,41 @@
    "enriched": true
   },
   {
+   "id": "a-1174a2451fd7",
+   "category": "sci",
+   "priority": false,
+   "title": "\"1 + 1 = 3\" : Camille Lou et Romain Laulhé célèbrent leur anniversaire de mariage en annonçant la grossesse de l'actrice",
+   "source": "Magicmaman",
+   "date": "2 janvier 2027",
+   "sortDate": "2027-01-02",
+   "url": "https://www.magicmaman.com/1-1-3-camille-lou-et-romain-laulhe-celerent-leur-anniversaire-de-mariage-en-annoncant-la-grossesse-de-l-actrice,3788954.asp",
+   "summary": "Six ans après leur rencontre sur un plateau de tournage, Camille Lou et Romain Laulhé se préparent à agrandir leur famille. Ils ont annoncé la grande nouvelle sur Instagram, à l'occasion d'une date très particulière.",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-795bf91d13a2",
+   "category": "sci",
+   "priority": false,
+   "title": "Ndioum : La cérémonie de naissance du premier bébé de l’année, une occasion pour les sages-femmes de formuler leurs doléances",
+   "source": "Seneweb",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.seneweb.com/fr/news/Societe/ndioum-la-ceremonie-de-naissance-du-premier-bebe-de-lannee-une-occasion-pour-les-sages-femmes-de-formuler-leurs-doleances_n_999007976.html",
+   "summary": "À l'occasion de la naissance du premier bébé de l'année, le personnel d'une maternité a exprimé ses difficultés de fonctionnement, notamment le manque de sang, l'absence de kinésithérapie et le besoin de renforts en personnel. Les soignants réclament également des formations continues et de meilleurs moyens matériels pour sécuriser la prise en charge périnatale.",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true,
+   "points": [
+    "Entends la fatigue ou les inquiétudes que les parents peuvent exprimer concernant le manque de moyens à l'hôpital, sans critiquer l'établissement.",
+    "Adapte ton écoute pour rassurer les parents sur la compétence des soignants malgré les difficultés matérielles qu'ils traversent.",
+    "Concentre ton action sur le soutien émotionnel et pratique au foyer, en laissant aux équipes médicales la gestion de la sécurité clinique."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
    "id": "a-abc540c4ccfc",
    "category": "sci",
    "priority": false,
@@ -773,6 +811,46 @@
     "Informez rapidement les parents que vous accompagnez de l'existence de ce rappel de lingettes pour éviter tout risque infectieux.",
     "Encouragez les familles à vérifier régulièrement les plateformes officielles de signalement des produits de puériculture.",
     "Rappelez en cas de doute ou de symptôme cutané de consulter un professionnel de santé et non de poser un diagnostic."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-9479b1a71a52",
+   "category": "sci",
+   "priority": false,
+   "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+   "source": "Franceinfo Santé",
+   "date": "31 décembre 2026",
+   "sortDate": "2026-12-31",
+   "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "Le dépistage néonatal obligatoire en France s'enrichira de deux nouvelles maladies rares, le déficit en biotinidase et la galactosémie, pour les enfants nés à partir de septembre 2027. Cette mesure, recommandée par la Haute Autorité de santé, portera à dix-huit le nombre de pathologies recherchées via un prélèvement sanguin précoce.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true,
+   "points": [
+    "Informez-vous sur le calendrier et le contenu des dépistages obligatoires pour pouvoir répondre aux questions d'information générale des parents sans jamais interpréter les résultats.",
+    "Encouragez les parents à échanger directement avec la sage-femme, le pédiatre ou le médecin référent concernant les examens médicaux du nouveau-né."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-5c0ec92f0d3b",
+   "category": "sci",
+   "priority": false,
+   "title": "\"Ça a sauvé mon allaitement\" : Floriane, jeune maman, se fait rembourser 60 euros par mois",
+   "source": "Journal des Femmes",
+   "date": "31 décembre 2026",
+   "sortDate": "2026-12-31",
+   "url": "https://www.journaldesfemmes.fr/maman/id/3286503-aide-allaitement/",
+   "summary": "Une jeune maman partage ses difficultés initiales d'allaitement marquées par des douleurs et des crevasses, résolues grâce à l'intervention d'une spécialiste en lactation à l'hôpital. Elle évoque l'importance d'un dispositif de l'Assurance maladie permettant de se faire rembourser la location d'un tire-lait de qualité hospitalière.",
+   "auto": true,
+   "addedAt": "2027-01-01T13:28:43+00:00",
+   "pageRead": true,
+   "points": [
+    "Intégrez dans vos informations pratiques l'existence d'une prise en charge par l'Assurance maladie pour la location de tire-laits de qualité hospitalière.",
+    "En cas de douleurs ou de crevasses importantes, encouragez toujours la mère à consulter une professionnelle qualifiée en lactation tout en offrant un soutien émotionnel bienveillant."
    ],
    "summaryAI": true,
    "enriched": true
@@ -1927,84 +2005,85 @@
    "enriched": true
   },
   {
-   "id": "a-0b346349346a",
-   "category": "sci",
+   "id": "a-838ad42fef02",
+   "category": "pol",
    "priority": false,
-   "title": "\"Un enjeu de santé publique\" : des chercheuses de Poitiers étudient les bénéfices de la pratique sportive chez les femmes enceintes",
-   "source": "lanouvellerepublique.fr",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.lanouvellerepublique.fr/poitiers/un-enjeu-de-sante-publique-des-chercheuses-de-poitiers-etudient-les-benefices-de-la-pratique-sportive-chez-les-femmes-enceintes-1796832898",
-   "summary": "Des chercheuses de l'université de Poitiers étudient les bienfaits de l'activité physique durant la grossesse et le post-partum dans le cadre du programme Women in motion. Les professionnels de santé rappellent que la sédentarité augmente les risques de complications comme le diabète gestationnel ou l'hypertension, tout en soulignant que peu de femmes atteignent les recommandations d'activité.",
+   "title": "« Il faut être patient » : la fermeture de la maternité de Landerneau est prolongée jusqu’au 19 février",
+   "source": "maville.com",
+   "date": "2 janvier 2027",
+   "sortDate": "2027-01-02",
+   "url": "https://quimper.maville.com/actu/actudet_-il-faut-etre-patient-la-fermeture-de-la-maternite-de-landerneau-est-prolongee-jusqu-au-19-fevrier_dep-7632026_actu.Htm",
+   "summary": "",
    "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-f2529bad62cb",
+   "category": "pol",
+   "priority": false,
+   "title": "\"On a la crainte de vivre la même chose que Guingamp\" : la fermeture de la maternité de Landerneau est prolongée",
+   "source": "ici.fr",
+   "date": "2 janvier 2027",
+   "sortDate": "2027-01-02",
+   "url": "https://www.ici.fr/bretagne/finistere-29/landerneau/on-a-la-crainte-de-vivre-la-meme-chose-que-guingamp-la-fermeture-de-la-maternite-de-landerneau-est-prolongee-7655160",
+   "summary": "La fermeture de la maternité de Landerneau va être prolongée jusqu",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-f56ce56930cf",
+   "category": "pol",
+   "priority": false,
+   "title": "En 2026, 2 789 bébés sont nés dans l’agglomération de Saint-Brieuc",
+   "source": "Le Télégramme",
+   "date": "2 janvier 2027",
+   "sortDate": "2027-01-02",
+   "url": "https://www.letelegramme.fr/cotes-d-armor/saint-brieuc-22000/en-2026-2-789-bebes-sont-nes-dans-lagglomeration-de-saint-brieuc-7187995.php",
+   "summary": "",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true
+  },
+  {
+   "id": "a-0a87e1f28ec9",
+   "category": "pol",
+   "priority": false,
+   "title": "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse",
+   "source": "Le Monde.fr",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html",
+   "summary": "L'hôpital de la Croix-Rousse à Lyon met en place un parcours de soins dédié aux interruptions spontanées de grossesse. Cette organisation vise à améliorer la prise en charge globale des patientes concernées.",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
    "pageRead": true,
    "points": [
-    "Encourager les femmes enceintes à maintenir une activité physique adaptée selon leurs envies et les feux verts de leur équipe médicale.",
-    "Aider les parents à déculpabiliser en valorisant les mouvements du quotidien et le bien-être corporel pendant la grossesse.",
-    "Ne jamais se substituer à un avis médical pour valider la pratique sportive en cas de pathologie ou de grossesse à risque."
+    "Informe-toi sur ce type de parcours local pour pouvoir orienter les parents endeuillés vers des structures adaptées.",
+    "Offre un espace d'écoute bienveillant pour accueillir la charge émotionnelle liée à une fausse couche sans interférer sur le versant médical.",
+    "Rappelle toujours que le suivi clinique et l'accompagnement thérapeutique relèvent exclusivement des professionnels de santé."
    ],
    "summaryAI": true,
    "enriched": true
   },
   {
-   "id": "a-32f8e522cdea",
-   "category": "sci",
+   "id": "a-79c00acb1f58",
+   "category": "pol",
    "priority": false,
-   "title": "Grossesse : cette complication double le risque d’accident cardiovasculaire, selon une étude",
-   "source": "Parents.fr",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.parents.fr/actualites/grossesse/grossesse-cette-complication-double-le-risque-daccident-cardiovasculaire-selon-une-etude-1163303",
-   "summary": "Une vaste étude britannique menée sur des millions de femmes montre que l'hypertension artérielle et la prééclampsie pendant la grossesse augmentent significativement les risques cardiovasculaires à long terme. Les participantes ayant connu ces complications présentent un risque accru d'hypertension chronique, d'infarctus ou d'accident vasculaire cérébral des années plus tard.",
+   "title": "Nouvelles mesures de santé pour 2027 : augmentation des prestations d’assurance maladie, aide de 2 millions de VND pour la naissance de deux enfants.",
+   "source": "Vietnam.vn",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.vietnam.vn/fr/loat-chinh-sach-y-te-moi-2027-tang-quyen-loi-bhyt-ho-tro-2-trieu-dong-khi-sinh-du-hai-con",
+   "summary": "De nouvelles politiques de santé publique prévoient l'évaluation des compétences des praticiens et l'élargissement futur de ces examens à d'autres professions médicales et paramédicales. Ces mesures s'inscrivent dans une démarche de régulation et d'encadrement des parcours de soins.",
    "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
+   "addedAt": "2027-01-02T12:00:05+00:00",
    "pageRead": true,
    "points": [
-    "Sensibiliser les jeunes mères ayant vécu une prééclampsie à l'importance d'un suivi médical régulier bien après l'accouchement.",
-    "Offrir un espace d'écoute empathique pour les femmes dont le post-partum a été assombri par des complications hypertensives.",
-    "Garder à l'esprit que la doula ne pose aucun diagnostic et doit orienter vers les professionnels de santé en cas de symptômes cardiovasculaires."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-ab2b7183f6ae",
-   "category": "sci",
-   "priority": false,
-   "title": "Grossesse et alcool : Santé publique France rappelle le principe du zéro alcool",
-   "source": "Fédération Addiction",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.federationaddiction.fr/actualites/thematiques/alcool-thematiques/grossesse-et-alcool-sante-publique-france-rappelle-le-principe-du-zero-alcool/",
-   "summary": "Santé publique France et le ministère de la Santé rappellent la règle du zéro alcool pendant toute la durée de la grossesse et dès le projet d'enfant. La campagne souligne que la consommation d'alcool expose le fœtus à des risques majeurs de prématurité, de malformations et de troubles du neurodéveloppement.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Transmettre l'information officielle de manière neutre et bienveillante pour soutenir le principe du zéro alcool sans culpabiliser à outrance.",
-    "Proposer une écoute attentive aux femmes qui éprouvent des difficultés avec l'addiction en facilitant l'orientation vers des structures spécialisées.",
-    "Rappeler que la doula informe sur les recommandations de santé publique mais ne réalise pas de suivi addictologique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-589ecf6831f1",
-   "category": "sci",
-   "priority": false,
-   "title": "Pointage biométrique : les sages-femmes crient à l’injustice !",
-   "source": "Tuniscope",
-   "date": "9 décembre 2026",
-   "sortDate": "2026-12-09",
-   "url": "https://www.tuniscope.com/article/446485/actualites/tunisie/confederation-tunisienne-des-sages-femmes-13273515",
-   "summary": "La Confédération tunisienne des sages-femmes conteste l'obligation d'un pointage biométrique et réclame la reconnaissance des spécificités de sa profession. Elle dénonce des conditions de travail difficiles dans certaines régions, incluant des gardes prolongées et des locaux inadaptés pour assurer les permanences. Le syndicat insiste sur la nécessité d'un traitement équitable et d'une prise en compte des urgences inhérentes à l'accompagnement de la grossesse et du post-partum.",
-   "auto": true,
-   "addedAt": "2026-12-09T18:45:35+00:00",
-   "pageRead": true,
-   "points": [
-    "Valorise le rôle essentiel des sages-femmes dans le parcours de santé périnatale auprès des parents que tu accompagnes.",
-    "Garde à l'esprit les conditions d'exercice difficiles de ces professionnelles pour encourager une bonne coordination entre le suivi médical et ton accompagnement pratique."
+    "Reste informée des évolutions réglementaires qui encadrent les professions de santé pour mieux comprendre le système de soins.",
+    "Garde à l'esprit que ton rôle de doula est non médical et complémentaire, et qu'il ne se substitue en aucun cas aux compétences des professionnels évalués.",
+    "Encourage les parents à se tourner vers des professionnels de santé diplômés et autorisés pour toutes leurs questions cliniques."
    ],
    "summaryAI": true,
    "enriched": true
@@ -3157,109 +3236,32 @@
    "enriched": true
   },
   {
-   "id": "a-8b523554334a",
-   "category": "pol",
+   "id": "a-18a221524779",
+   "category": "soc",
    "priority": false,
-   "title": "Grand format \"C'est injuste et dangereux\" : des urgences aux maternités, les fermetures s'enchaînent dans les hôpitaux de France",
-   "source": "Actu.fr",
-   "date": "13 décembre 2026",
-   "sortDate": "2026-12-13",
-   "url": "https://actu.fr/societe/c-est-injuste-et-dangereux-des-urgences-aux-maternites-les-fermetures-s-enchainent-dans-les-hopitaux-de-france_65159494.html",
-   "summary": "Les hôpitaux français font face à des fermetures temporaires ou définitives de services, incluant des maternités et des unités pédiatriques, en raison de manques d'effectifs et de tensions financières. Cette situation fragilise l'organisation globale des soins et pèse lourdement sur des équipes médicales épuisées.",
+   "title": "\"Ça aurait pu être dramatique\" : une femme enceinte est percutée en voiture par un sanglier et accouche quelques heures plus tard à Auch",
+   "source": "ladepeche.fr",
+   "date": "2 janvier 2027",
+   "sortDate": "2027-01-02",
+   "url": "https://www.ladepeche.fr/2027/01/02/ca-aurait-pu-etre-dramatique-une-femme-enceinte-est-percutee-en-voiture-par-un-sanglier-et-accouche-quelques-heures-plus-tard-a-auch-13725275.php",
+   "summary": "Victime d'une collision avec un sanglier le 17 décembre alors qu'elle conduisait sur les routes du Gers, une femme de 34 ans a accouché peu après le choc à la maternité d'Auch. Si le pire a été évité, son compagnon...",
    "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Prendre en compte l'anxiété croissante des parents face à la raréfaction des structures de soins et des maternités locales.",
-    "Aider les familles à anticiper leur parcours de naissance en identifiant plusieurs options de lieux de suivi et d'accouchement.",
-    "Éviter de porter un jugement sur les choix des structures hospitalières tout en validant le ressenti des parents face aux difficultés du système."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true
   },
   {
-   "id": "a-eca4827e3b8d",
-   "category": "pol",
+   "id": "a-9419f5e4d89d",
+   "category": "soc",
    "priority": false,
-   "title": "L'Italie consacre 300 000 euros à des espaces d'allaitement dans les lieux de culture",
-   "source": "Foro3D",
-   "date": "13 décembre 2026",
-   "sortDate": "2026-12-13",
-   "url": "https://foro3d.com/fr/2026/diciembre/italia-destina-300000-euros-a-espacios-de-lactancia-en-lugares-de-cult.html",
-   "summary": "Une nouvelle loi en Italie prévoit le financement de la création d'espaces d'allaitement et de soins pour les nourrissons dans divers lieux culturels tels que les musées et les bibliothèques. Ces installations, conçues pour favoriser la parité parentale, mettront à disposition des équipements adaptés comme des tables à langer et des points d'eau potable.",
+   "title": "Allaitement : les puéricultrices pourront désormais prescrire des tire-laits",
+   "source": "Entrevue.fr",
+   "date": "2 janvier 2027",
+   "sortDate": "2027-01-02",
+   "url": "https://entrevue.fr/sante/allaitement-les-puericultrices-pourront-desormais-prescrire-des-tire-laits/",
+   "summary": "À partir de ce samedi 2 janvier 2027, les infirmières et infirmiers titulaires du diplôme d’État de puéricultrice seront autorisés à prescrire des tire-laits e…",
    "auto": true,
-   "addedAt": "2026-12-13T19:48:11+00:00",
-   "pageRead": true,
-   "points": [
-    "Sensibilise les parents à l'importance de repérer les lieux publics adaptés pour faciliter leurs sorties avec un nouveau-né.",
-    "Discute avec les familles de la place du co-parent dans les soins en-dehors du foyer, favorisée par l'aménagement de ces espaces mixtes.",
-    "Observe comment l'accessibilité des lieux publics influence l'autonomie des jeunes parents, un sujet que tu peux aborder lors de tes discussions sur le post-partum."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-db819ede2fa6",
-   "category": "pol",
-   "priority": false,
-   "title": "Une motion pour le maintien de la maternité à Sarreguemines",
-   "source": "Le Republicain Lorrain",
-   "date": "11 décembre 2026",
-   "sortDate": "2026-12-11",
-   "url": "https://www.republicain-lorrain.fr/sante/2026/12/11/une-motion-pour-le-maintien-de-la-maternite-a-sarreguemines",
-   "summary": "Des élus locaux se mobilisent et adoptent des motions pour réclamer le maintien et le renforcement des services d'obstétrique menacés dans certains hôpitaux locaux. Ces prises de position témoignent des tensions territoriales autour de l'accès aux soins périnataux et de la fermeture de structures de proximité. Les débats institutionnels soulignent les difficultés récurrentes de maintien de l'offre de soins dans les maternités régionales.",
-   "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Tiens-toi informée des évolutions de l'offre de soins locale pour orienter au mieux les familles vers les maternités réellement opérationnelles.",
-    "Accueille la colère ou l'incertitude des parents face aux mutations de l'organisation sanitaire sans porter de jugement sur les décisions administratives.",
-    "Rappelle que tes conseils sont d'ordre pratique et émotionnel, et que tu ne participes pas aux choix de politique de santé publique."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-c99fb0b7a85d",
-   "category": "pol",
-   "priority": false,
-   "title": "Sarlat : c’est l’heure de la mobilisation générale pour sauver la maternité",
-   "source": "Sud Ouest",
-   "date": "11 décembre 2026",
-   "sortDate": "2026-12-11",
-   "url": "https://www.sudouest.fr/sante/hopital/sarlat-c-est-l-heure-de-la-mobilisation-generale-pour-sauver-la-maternite-31852758.php",
-   "summary": "Plusieurs élus locaux se mobilisent et écrivent aux instances gouvernementales et sanitaires pour contester la fermeture de la maternité de Sarlat. Les autorités de santé et les rapports successifs confirment toutefois que le maintien de ce service répond à un réel besoin de continuité des soins pour les femmes enceintes de la région.",
-   "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Sois attentive aux inquiétudes des parents concernant l'accès aux structures de soins locales et aide-les à identifier les maternités de proximité encore en activité.",
-    "Rappelle aux familles que tu n'interviens pas dans l'organisation des soins hospitaliers et que tes accompagnements se concentrent sur le soutien émotionnel et pratique.",
-    "Encourage les parents à exprimer leurs craintes face à l'éloignement des structures de naissance pour mieux préparer leur projet postnatal."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-2a3db0c235d0",
-   "category": "pol",
-   "priority": false,
-   "title": "Moselle. Défense de la maternité de Sarreguemines : une manifestation prévue le 7 janvier",
-   "source": "Le Republicain Lorrain",
-   "date": "11 décembre 2026",
-   "sortDate": "2026-12-11",
-   "url": "https://www.republicain-lorrain.fr/sante/2026/12/11/defense-de-la-maternite-de-sarreguemines-une-manifestation-prevue-le-7-janvier",
-   "summary": "Les élus des territoires de Sarreguemines et de Bitche se mobilisent pour défendre le maintien de leur maternité locale face à un projet de regroupement des sites d'accouchement en Moselle-Est. Ils ont ainsi interpellé l'Agence régionale de santé et multiplié les actions pour préserver la structure.",
-   "auto": true,
-   "addedAt": "2026-12-11T21:49:23+00:00",
-   "pageRead": true,
-   "points": [
-    "Intègre dans ton écoute la possible anxiété des futurs parents liée à l'incertitude sur l'avenir de leur maternité de secteur.",
-    "Oriente les familles vers les associations locales de défense des services de santé périnatale si elles souhaitent s'informer ou s'engager.",
-    "Garde une position strictement neutre et non médicale face aux décisions administratives de fermeture ou de maintien des services."
-   ],
-   "summaryAI": true,
-   "enriched": true
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true
   },
   {
    "id": "a-c56e771f96e3",
@@ -3304,32 +3306,59 @@
    "pageRead": true
   },
   {
-   "id": "a-9479b1a71a52",
+   "id": "a-6587a15bd171",
    "category": "soc",
    "priority": false,
-   "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+   "title": "\"C'est un jour particulier, c'est le 31 décembre\" : une nuit de Réveillon très spéciale à la maternité de Poissy",
    "source": "Franceinfo Santé",
-   "date": "31 décembre 2026",
-   "sortDate": "2026-12-31",
-   "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-%5Bsante%5D",
-   "summary": "Le déficit en biotinidase et la galactosémie feront désormais partie des 18 maladies recherchées pour les enfants nés à compter du 1er septembre 2027.",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.franceinfo.fr/sante/c-est-un-jour-particulier-c-est-le-31-decembre-une-nuit-de-reveillon-tres-speciale-a-la-maternite-de-poissy_8352893.html#xtor=RSS-3-%5Bsante%5D",
+   "summary": "Certaines ont débuté 2027 avec un heureux événement. Reportage à la maternité de Poissy, la plus grande des Yvelines, dans la nuit du 31 décembre au 1er janvier.",
    "auto": true,
-   "addedAt": "2027-01-01T13:28:43+00:00",
+   "addedAt": "2027-01-02T12:00:05+00:00",
    "pageRead": true
   },
   {
-   "id": "a-5c0ec92f0d3b",
+   "id": "a-68aafad8768d",
    "category": "soc",
    "priority": false,
-   "title": "\"Ça a sauvé mon allaitement\" : Floriane, jeune maman, se fait rembourser 60 euros par mois",
-   "source": "Journal des Femmes",
-   "date": "31 décembre 2026",
-   "sortDate": "2026-12-31",
-   "url": "https://www.journaldesfemmes.fr/maman/id/3286503-aide-allaitement/",
-   "summary": "C'est un dispositif de l'Assurance maladie qui gagne à être connu. Il concerne toutes les jeunes mamans et, dans le cas de Floriane, il a été décisif dans la concrétisation de son projet d'allaitement.",
+   "title": "La première Quimpéroise de l'année 2027 s'appelle Alix, les naissances repartent à la hausse en 2026",
+   "source": "ici.fr",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.ici.fr/bretagne/finistere-29/quimper/la-premiere-quimperoise-de-l-annee-2027-s-appelle-alix-les-naissances-repartent-a-la-hausse-en-2026-4595747",
+   "summary": "Un couple partage son expérience d'une naissance prématurée inattendue par césarienne d'urgence en position de siège, survenue en pleine tempête. Malgré la surprise et une organisation matérielle bousculée, la mère exprime de l'apaisement lors des premiers moments en peau à peau.",
    "auto": true,
-   "addedAt": "2027-01-01T13:28:43+00:00",
-   "pageRead": true
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilise ce témoignage pour ouvrir le dialogue avec les parents sur l'imprévu en fin de grossesse et la flexibilité nécessaire face à l'arrivée d'un bébé.",
+    "Soutiens l'importance du peau à peau et du lien précoce, même après un accouchement médicalisé ou imprévu, en valorisant le vécu émotionnel des parents.",
+    "Ne formule aucun avis sur la gestion médicale de la césarienne ou de la présentation en siège, qui relève strictement de l'équipe obstétricale."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-6689b4d9e96b",
+   "category": "soc",
+   "priority": false,
+   "title": "\"On est arrivés avec les pompiers, mais tout s’est très bien passé\" : Ali, premier bébé Gersois de 2027, accueilli avec émotion à Auch par sa famille",
+   "source": "ladepeche.fr",
+   "date": "1 janvier 2027",
+   "sortDate": "2027-01-01",
+   "url": "https://www.ladepeche.fr/2027/01/01/on-est-arrives-avec-les-pompiers-mais-tout-sest-tres-bien-passe-ali-premier-bebe-gersois-de-2027-accueilli-avec-emotion-a-auch-par-sa-famille-13727386.php",
+   "summary": "Une famille témoigne de l'arrivée de son nouveau-né à la maternité après un transfert géré par les sapeurs-pompiers, soulignant le bon déroulement de la fin de grossesse et de l'accouchement. Les parents partagent également la joie et l'accueil chaleureux réservé au bébé par ses aînés dans la chambre d'hôpital.",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true,
+   "points": [
+    "Utilisez ce type de témoignage pour échanger avec les parents sur leur propre vécu de l'arrivée à la maternité et la place de la fratrie.",
+    "Rappelez aux parents que le recours aux services d'urgence fait partie des parcours possibles, tout en clarifiant que vous n'intervenez pas dans ces décisions médicales."
+   ],
+   "summaryAI": true,
+   "enriched": true
   },
   {
    "id": "a-61eab309ec8b",
@@ -3474,6 +3503,27 @@
     "Offrir un espace d'écoute inconditionnel et sans jugement pour repérer les signes d'épuisement ou de détresse psychologique chez les jeunes parents.",
     "Accompagner la parentalité en valorisant le droit à la vulnérabilité tout en orientant systématiquement vers des professionnels de santé qualifiés dès que la souffrance s'installe.",
     "Garder strictement à l'esprit que la doula ne pose aucun diagnostic médical et ne se substitue pas aux professionnels du droit ou de la santé en cas de litige familial."
+   ],
+   "summaryAI": true,
+   "enriched": true
+  },
+  {
+   "id": "a-db5fd1576ad9",
+   "category": "soc",
+   "priority": false,
+   "title": "Tarbes : une douzaine de bébés sont nés en 24 heures dans cette maternité pendant les fêtes de Noël",
+   "source": "Orange Actualités",
+   "date": "26 décembre 2026",
+   "sortDate": "2026-12-26",
+   "url": "https://actu.orange.fr/france/tarbes-une-douzaine-de-bebes-sont-nes-en-24-heures-dans-cette-maternite-pendant-les-fetes-de-noel-l-express-via-6medias-CNT000002ujcT2.html",
+   "summary": "La maternité de l'hôpital de Tarbes a enregistré une douzaine de naissances entre le 24 et le 25 décembre, incluant des bébés arrivés juste avant le réveillon ou peu après minuit. Ce contexte de naissance en période de fêtes peut susciter des sentiments mitigés chez les parents, comme l'appréhension d'un amalgame entre l'anniversaire de l'enfant et Noël. Le témoignage d'une mère illustre également l'urgence et le stress parfois ressentis lors du départ précipité vers la structure de soins.",
+   "auto": true,
+   "addedAt": "2027-01-02T12:00:05+00:00",
+   "pageRead": true,
+   "points": [
+    "Aborder avec les parents la gestion de la date d'anniversaire en période de fêtes et la charge émotionnelle associée à ces naissances particulières.",
+    "Valider l'intensité émotionnelle et le stress liés au trajet vers la maternité, surtout dans des situations d'urgence perçue.",
+    "R rappeler sa posture non médicale en évitant d'intervenir sur la gestion clinique du travail ou l'urgence du transport, tout en offrant un espace d'écoute bienveillant."
    ],
    "summaryAI": true,
    "enriched": true
@@ -4392,90 +4442,6 @@
     "Valider la réalité et la diversité des transformations physiques après la naissance pour aider les parents à déculpabiliser.",
     "Encourager une écoute bienveillante du corps en post-partum sans pression liée aux normes esthétiques ou au poids.",
     "Rappeler que la reprise d'une activité physique relève d'un suivi adapté et ne doit jamais se substituer aux recommandations de santé."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-eace437b7a64",
-   "category": "soc",
-   "priority": false,
-   "title": "Après l'accouchement, cet hôpital de la Sarthe propose un accompagnement aux jeunes parents \"on se sent considéré\"",
-   "source": "Actu.fr",
-   "date": "6 décembre 2026",
-   "sortDate": "2026-12-06",
-   "url": "https://actu.fr/pays-de-la-loire/sable-sur-sarthe_72264/apres-laccouchement-cet-hopital-de-la-sarthe-propose-un-accompagnement-aux-jeunes-parents-on-se-sent-considere_65122862.html",
-   "summary": "Un hôpital de la Sarthe a mis en place un dispositif de coaching parental à domicile après la naissance pour soutenir les familles. Une jeune maman témoigne des bienfaits de cet accompagnement, qui inclut un dépistage de la dépression post-partum et des conseils pratiques non médicaux comme l'emmaillotage ou le massage. Ce suivi axé sur le bien-être psychologique permet aux parents de se sentir écoutés et pris en considération hors du cadre purement médical.",
-   "auto": true,
-   "addedAt": "2026-12-06T14:16:00+00:00",
-   "pageRead": true,
-   "points": [
-    "Vous pouvez rappeler aux parents l'importance de s'intéresser à leur santé mentale et émotionnelle après la naissance, au-delà des seuls soins apportés au bébé.",
-    "Le recours à des gestes apaisants comme l'emmaillotage ou le massage est une belle piste pour renforcer le lien parent-enfant, tout en orientant vers des professionnels pour les aspects techniques.",
-    "Rappelez-vous que votre rôle d'écoute active et sans jugement complète idéalement les dispositifs de soutien à la parentalité proposés par les réseaux de santé locaux."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-aa23b79349c0",
-   "category": "soc",
-   "priority": false,
-   "title": "Accouchement critique : elles frôlent la mort mais trouvent la lumière",
-   "source": "104.7 Outaouais",
-   "date": "6 décembre 2026",
-   "sortDate": "2026-12-06",
-   "url": "https://www.fm1047.ca/audio/820139/accouchement-critique-elles-frolent-la-mort-mais-trouvent-la-lumiere",
-   "summary": "Une mère partage son parcours difficile marqué par des complications médicales graves lors de son accouchement, ayant entraîné un lourd handicap pour son enfant. Elle témoigne de l'importance de faire face à l'imprévu et de cultiver la résilience au sein de la famille malgré les épreuves.",
-   "auto": true,
-   "addedAt": "2026-12-07T16:46:37+00:00",
-   "pageRead": true,
-   "points": [
-    "Offrir un espace d'écoute sécurisant pour les parents qui gardent l'angoisse ou le traumatisme d'un accouchement difficile.",
-    "Valider la légitimité de leurs ressentis et de leur besoin de parler d'un vécu d'accouchement critique.",
-    "Éviter toute interprétation médicale et orienter vers des professionnels ou des groupes de soutien adaptés en cas de traumatisme."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-af44296a36b2",
-   "category": "soc",
-   "priority": false,
-   "title": "Maladie de Huntington : le parcours bouleversant d'Anna vers la maternité",
-   "source": "Parents.fr",
-   "date": "6 décembre 2026",
-   "sortDate": "2026-12-06",
-   "url": "https://www.parents.fr/envie-de-bebe/tomber-enceinte/le-combat-danna-pour-devenir-mere-avec-la-maladie-de-huntington-je-me-disais-que-personne-nallait-vouloir-construire-sa-vie-avec-moi-1163044",
-   "summary": "Une femme atteinte de la maladie de Huntington, une pathologie neuro-dégénérative héréditaire, partage son parcours de dépistage lourd et les répercussions de sa condition sur sa vie personnelle et son désir d'enfant. Le témoignage met en avant la complexité psychologique et médicale des démarches d'accès à la parentalité face à la maladie.",
-   "auto": true,
-   "addedAt": "2026-12-18T11:02:36+00:00",
-   "pageRead": true,
-   "points": [
-    "Faire preuve d'une grande empathie face aux parcours de procréation complexes, qui peuvent impliquer des deuils ou des peurs profondes liés à la santé.",
-    "Offrir un espace de parole bienveillant aux parents traversant des situations de handicap ou de maladies génétiques sans porter de jugement.",
-    "Reconnaître strictement les limites de son rôle d'accompagnante non médicale face à des pathologies lourdes et orienter vers les structures et spécialistes adaptés."
-   ],
-   "summaryAI": true,
-   "enriched": true
-  },
-  {
-   "id": "a-1c087f8785af",
-   "category": "soc",
-   "priority": false,
-   "title": "Fermeture de la maternité de Mont-Saint-Martin : 27 postes supprimés en Meurthe-et-Moselle",
-   "source": "Seven Radio",
-   "date": "5 décembre 2026",
-   "sortDate": "2026-12-05",
-   "url": "https://sevenradio.fr/2026/12/05/fermeture-de-la-maternite-de-mont-saint-martin-27-postes-supprimes-en-meurthe-et-moselle/",
-   "summary": "Le service obstétrique de l'établissement de santé de Mont-Saint-Martin, en Meurthe-et-Moselle, ferme définitivement ses portes pour les naissances en raison de difficultés de recrutement médical et d'un volume insuffisant. Un plan social entraîne la suppression de vingt-sept postes au sein de la structure. Un centre périnatal de proximité doit ouvrir en janvier pour assurer le suivi des grossesses, tandis que les accouchements devront être réalisés dans d'autres hôpitaux.",
-   "auto": true,
-   "addedAt": "2026-12-05T14:07:06+00:00",
-   "pageRead": true,
-   "points": [
-    "Être à l'écoute de l'anxiété des parents face à la fermeture de leur maternité de proximité et aux changements de parcours de soins que cela implique.",
-    "Aider les parents à se tourner vers les professionnels médicaux ou les structures de remplacement disponibles pour sécuriser leur fin de grossesse et leur projet de naissance.",
-    "Maintenir une posture de soutien émotionnel neutre sans prendre parti dans les débats syndicaux ou politiques locaux liés à la restructuration des soins."
    ],
    "summaryAI": true,
    "enriched": true
